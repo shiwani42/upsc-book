@@ -1,0 +1,428 @@
+{
+ "exam": "mains",
+ "paper": "GS3",
+ "set": "B",
+ "order": 41,
+ "title": "Mains 2027 · GS III · Set B",
+ "description": "20 predicted GS Paper III questions in UPSC's 2025-26 format, with answer outlines, rationale and sources.",
+ "code": "PREDICTED SET B · CSE (M) 2027",
+ "paper_title": "General Studies (Paper III)",
+ "subtitle": "Civil Services (Main) Examination, 2027 · Predicted",
+ "time": "Three Hours",
+ "max_marks": 250,
+ "instructions": [
+  "There are TWENTY questions printed both in HINDI and in ENGLISH.",
+  "All questions are compulsory.",
+  "The number of marks carried by a question/part is indicated against it.",
+  "Answers must be written in the medium authorized in the Admission Certificate which must be stated clearly on the cover of this Question-cum-Answer (QCA) Booklet in the space provided. No marks will be given for answers written in a medium other than the authorized one.",
+  "Answers to Questions No. 1 to 10 should be in 150 words, whereas answers to Questions No. 11 to 20 should be in 250 words.",
+  "Keep the word limit indicated in the questions in mind.",
+  "Any page or portion of the page left blank in the Question-cum-Answer (QCA) Booklet must be clearly struck off."
+ ],
+ "sections": [
+  {
+   "name": "",
+   "note": "",
+   "questions": [
+    {
+     "no": 1,
+     "text": "From 2026-27, India has shifted its fiscal anchor from the annual fiscal deficit to a debt-to-GDP target. Explain the rationale behind this shift. Discuss its implications for fiscal discipline and the quality of public expenditure.",
+     "marks": 10,
+     "words": 150,
+     "topic": "GS3 · Inclusive Growth & Budgeting · Fiscal anchor and Budget",
+     "confidence": "medium",
+     "answer_outline": "**Introduction:** Budget 2026-27 set the fiscal deficit at 4.3% of GDP and central debt at 55.6%, with an anchor of 50 ± 1% of GDP by 2031 replacing annual deficit targets.\n\n**Body:**\n\n- **Rationale:** debt sustainability is the end goal; deficit targets were often missed or met through off-budget borrowing; a debt path allows counter-cyclical flexibility (FRBM Review Committee, 2017, also favoured a debt anchor).\n- **Fiscal discipline:** clearer medium-term commitment, but annual slippage is harder to judge; needs credible projections of growth and interest rates.\n- **Quality of spending:** effective capex about 4.4% of GDP; the Economic Survey warns about unconditional cash transfers (about ₹1.7 lakh crore to women in FY26) crowding out investment.\n- **States:** 16th FC recommends State deficits of 3% of GSDP, an end to off-budget borrowing, and a fall in combined debt from 77.3% to 73.1% of GDP.\n- **Risks:** high interest burden, contingent liabilities of PSUs and DISCOMs, and pressure from shocks such as the 2026 oil spike.\n\n**Way forward:** An independent fiscal council, a published medium-term expenditure framework, clear escape clauses, and a rule protecting capital spending.\n\n**Conclusion:** A debt anchor can make fiscal policy both credible and flexible, but only with transparent accounting and spending quality.",
+     "why": "Budgeting questions appear regularly (2019 Q12, 2021 Q2, 2024 Q1, and the Fiscal Health Index in 2025 Q11). Budget 2026-27 adopted a debt anchor of 50 ± 1% of GDP by 2031 with a fiscal deficit of 4.3% (EC-17), and the 16th Finance Commission set a fiscal path for the Centre and States (EC-22); Budget 2027-28 is due on 1 Feb 2027 (EC-25).",
+     "related_pyq": [
+      "2021 Q2: Distinguish between Capital Budget and Revenue Budget. Explain the components of both these Budgets.",
+      "2019 Q12: The public expenditure management is a challenge to the Government of India in the context of budget making during the post-liberalization period. Clarify it.",
+      "2025 Q11: Explain how the Fiscal Health Index (FHI) can be used as a tool for assessing the fiscal performance of states in India. In what way would it encourage the states to ..."
+     ],
+     "sources": [
+      "https://www.drishtiias.com/daily-updates/daily-news-analysis/union-budget-2026-27",
+      "https://www.drishtiias.com/daily-updates/daily-news-analysis/16th-finance-commission-report",
+      "https://www.drishtiias.com/daily-updates/daily-news-analysis/economic-survey-2025-26"
+     ]
+    },
+    {
+     "no": 2,
+     "text": "With the Labour Codes coming into force in November 2025, gig and platform workers have been recognised in law for the first time. Discuss the provisions for their social security and the challenges in implementing them.",
+     "marks": 10,
+     "words": 150,
+     "topic": "GS3 · Inclusive Growth & Budgeting · Gig and platform workers",
+     "confidence": "medium",
+     "answer_outline": "**Introduction:** The four Labour Codes, in force from 21 Nov 2025, replaced 29 central laws; the Code on Social Security gives the first statutory definitions of gig worker, platform worker and aggregator.\n\n**Body:**\n\n- **Scale:** NITI Aayog (2022) estimated 77 lakh gig workers in 2020-21, rising to about 2.35 crore by 2029-30.\n- **Provisions:** aggregators contribute 1-2% of annual turnover, capped at 5% of payments to workers, into a Social Security Fund; minimum engagement days for eligibility under the 2026 Central Rules; e-Shram registration; PM-JAY health cover for platform workers.\n- **State laws:** Rajasthan's platform-based gig workers law (2023) set an early welfare-board model.\n- **Challenges:** unclear employer-employee status; workers on several apps at once; portability of benefits; algorithmic pay and deactivation without grievance redress; data on earnings held by platforms; States yet to finalise rules; women's safety.\n- **Wider issue:** minimum wage and working-hour protections do not yet clearly apply to gig work.\n\n**Way forward:** Make the fund transparent and portable through e-Shram IDs, require algorithmic transparency and grievance redress, set minimum earnings standards, coordinate Centre-State rules, and use platform data for benefit delivery.\n\n**Conclusion:** Recognising gig workers is a milestone; the test is whether benefits actually reach a mobile, multi-platform workforce.",
+     "why": "Labour Codes were asked in 2024 (Q11) and employment questions recur in the economy block (2022 Q11, 2023 Q11, 2023 Q12). All four Codes took effect on 21 Nov 2025, and the Social Security Code and its 2026 Central Rules set up aggregator-funded social security for gig workers (EC-37, EC-38).",
+     "related_pyq": [
+      "2024 Q11: Discuss the merits and demerits of the four 'Labour Codes' in the context of labour market reforms in India. What has been the progress so far in this regard?",
+      "2022 Q11: \"Economic growth in the recent past has been led by increase in labour productivity.\" Explain this statement. Suggest the growth pattern that will lead to creation of ...",
+      "2023 Q12: Distinguish between 'care economy' and 'monetized economy'. How can care economy be brought into monetized economy through women empowerment?"
+     ],
+     "sources": [
+      "https://lokvox.com/policy/four-labour-codes-explained-workers-employers/",
+      "https://kpmg.com/xx/en/our-insights/gms-flash-alert/flash-alert-2025-267.html",
+      "https://knowledge.dlapiper.com/dlapiperknowledge/globalemploymentlatestdevelopments/2025/government-of-india-notifies-the-labour-codes-ushers-a-new-era-of-compliances"
+     ]
+    },
+    {
+     "no": 3,
+     "text": "AgriStack aims to make agricultural policy evidence-based, but it rests on India's incomplete land records. Discuss the significance of digitising land records for land reforms in India. What risks does this pose for tenant farmers and sharecroppers?",
+     "marks": 10,
+     "words": 150,
+     "topic": "GS3 · Land Reforms & Liberalisation · Land records and AgriStack",
+     "confidence": "medium",
+     "answer_outline": "**Introduction:** By 3 Aug 2026 AgriStack had issued 10.31 crore Farmer IDs, linked to Aadhaar and land records, against a target of 11 crore by 2026-27.\n\n**Body:**\n\n- **Land reform agenda:** abolition of intermediaries, tenancy reform, ceilings, consolidation, and updated records; records remain the weakest link, and India still has presumptive rather than conclusive titles.\n- **Digitisation:** Digital India Land Records Modernisation Programme, Unique Land Parcel Identification Number (Bhu-Aadhaar), SVAMITVA property cards for rural homes, link with courts and registration.\n- **AgriStack:** Farmers' Registry, geo-referenced village maps and Crop Sown Registry; used for KCC loans, PM-KISAN, crop insurance and procurement, and data for Bharat-VISTAAR advisories.\n- **Benefits:** fewer disputes, easier credit, targeted subsidies, faster crop-loss verification.\n- **Risks:** tenants and sharecroppers on oral leases have no record and may be excluded; women rarely hold title; errors in old records get locked in; data privacy under the DPDP Act.\n\n**Way forward:** Adopt the Model Agricultural Land Leasing Act (2016), create a tenant and cultivator registry within AgriStack, move to conclusive titling, promote joint titles for women, and build grievance redress for record errors.\n\n**Conclusion:** Digital land records can complete the unfinished land reform agenda, but only if they record who actually farms the land.",
+     "why": "Land reforms took an agriculture slot three times in four years (2021 Q3, 2023 Q4, 2024 Q3), and e-technology for farmers was asked in 2023 Q3 and 2026 Q4. AgriStack had issued 10.31 crore Farmer IDs by Aug 2026, linked to land records and the Digital Crop Survey (AG-12), with the AI advisory Bharat-VISTAAR built on it (AG-5).",
+     "related_pyq": [
+      "2024 Q3: What were the factors responsible for the successful implementation of land reforms in some parts of the country? Elaborate.",
+      "2023 Q4: State the objectives and measures of land reforms in India. Discuss how land ceiling policy on landholding can be considered as an effective reform under economic ...",
+      "2023 Q3: How does e-Technology help farmers in production and marketing of agricultural produce? Explain it."
+     ],
+     "sources": [
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2244626&reg=48&lang=2",
+      "https://www.newsonair.gov.in/union-agriculture-minister-launches-farmers-digital-companion-bharat-vistaar",
+      "https://www.fao.org/woman-farmer-2026/en"
+     ]
+    },
+    {
+     "no": 4,
+     "text": "With poverty falling sharply, the design of India's food subsidy is under scrutiny. Examine the effectiveness of the Public Distribution System under PMGKAY and One Nation One Ration Card, and suggest reforms for better targeting and nutrition outcomes.",
+     "marks": 10,
+     "words": 150,
+     "topic": "GS3 · Agriculture, Food Security & Food Processing · PDS and food security",
+     "confidence": "medium",
+     "answer_outline": "**Introduction:** PMGKAY gives free foodgrains to about 81.35 crore NFSA beneficiaries for five years from 1 Jan 2024, at an estimated cost of ₹11.80 lakh crore.\n\n**Body:**\n\n- **Achievements:** ONORC portability in all 36 States/UTs; about 98.8% of ration cards Aadhaar-seeded; ePoS reduced leakages; PDS was a lifeline during COVID.\n- **Nutrition:** fortified rice extended to Dec 2028; but the basket is cereal-heavy, with little pulses, oils or millets.\n- **Targeting problems:** coverage based on Census 2011 excludes new households and migrants; inclusion errors (taxpayers, vehicle owners) under review.\n- **Fiscal and storage:** food subsidy above ₹2 lakh crore a year; FCI's high economic cost; record foodgrain output (376.56 MT in 2025-26) adds to stocks.\n- **Questions of design:** universal free grain versus targeted support as multidimensional poverty falls.\n\n**Way forward:** Revise coverage after the new Census, keep a dynamic beneficiary database, add millets and pulses, pilot DBT carefully (Chandigarh and Puducherry results were mixed), use grain ATMs and smart PDS, and decentralise procurement.\n\n**Conclusion:** PDS has become efficient at moving grain; its next task is to deliver nutrition to those who need it most.",
+     "why": "PDS and food security were asked in 2019 Q13, 2021 Q13 and 2022 Q3, and not since, so the topic is due. Free grain under PMGKAY runs to Dec 2028 for about 81 crore people, ONORC covers all 36 States/UTs, and the Centre is reviewing beneficiary lists as the food subsidy exceeds ₹2 lakh crore; NFSA coverage still rests on Census 2011 (AG-18).",
+     "related_pyq": [
+      "2022 Q3: What are the major challenges of Public Distribution System (PDS) in India? How can it be made effective and transparent?",
+      "2021 Q13: What are the salient features of the National Food Security Act, 2013? How has the Food Security Bill helped in eliminating hunger and malnutrition in India?",
+      "2019 Q13: What are the reformative steps taken by the Government to make food grain distribution system more effective?"
+     ],
+     "sources": [
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1980686&reg=48&lang=2",
+      "https://eng.ruralvoice.in/national/government-estimates-record-376.56-million-tonnes-foodgrain-production-in-2025-26-up-5.3pc-from-last-year.html",
+      "https://www.insightsonindia.com/2025/09/02/pradhan-mantri-garib-kalyan-anna-yojana-pmgkay-2/"
+     ]
+    },
+    {
+     "no": 5,
+     "text": "India's gross expenditure on research and development remains below 1% of GDP and is dominated by the government. Discuss the reasons for low private R&D investment. Examine how the Research, Development and Innovation (RDI) Scheme and the Anusandhan National Research Foundation seek to address this.",
+     "marks": 10,
+     "words": 150,
+     "topic": "GS3 · Science & Technology · R&D and innovation funding",
+     "confidence": "low",
+     "answer_outline": "**Introduction:** India's gross expenditure on R&D is about 0.64-0.7% of GDP, far below China, the US or South Korea, and the private sector's share is low.\n\n**Body:**\n\n- **Reasons:** risk aversion and short investment horizons; many small firms; easy import of technology; weak industry-academia links; low patent commercialisation; little public procurement of innovation; scarce patient capital for deep tech.\n- **ANRF:** set up under the ANRF Act 2023 to fund and steer research, including in State universities, with industry participation.\n- **RDI Scheme (Jul 2025):** ₹1 lakh crore corpus offering long-term low- or zero-interest loans and equity for private R&D in sunrise and strategic sectors.\n- **Structure:** a special fund within ANRF channels money through second-level fund managers; TDB and BIRAC started in Feb 2026; 19 fund managers committed ₹7,131 crore in Oct 2026.\n- **Context:** missions in semiconductors, quantum and AI need a private R&D base; India ranked 38th in the Global Innovation Index 2025.\n\n**Way forward:** Link tax incentives to R&D outcomes, use public procurement to create early demand, fund translational research centres, streamline IP filing and licensing, and track RDI outcomes transparently.\n\n**Conclusion:** Crowding in private R&D is essential for technology self-reliance; the RDI fund is a start that must be judged by outcomes.",
+     "why": "The syllabus covers 'indigenisation of technology and developing new technology', and 2024 Q5 asked why Indian patents are rarely commercialised. The ₹1 lakh crore RDI Scheme approved its first 19 fund managers with ₹7,131 crore in Oct 2026 (ST-26), and the Economic Survey 2025-26 stressed self-reliance in strategic technology (EC-6).",
+     "related_pyq": [
+      "2024 Q5: What is the present world scenario of intellectual property rights with respect to life materials? Although, India is second in the world to file patents, still only ...",
+      "2021 Q15: What are the research and developmental achievements in applied biotechnology? How will these achievements help to uplift the poorer sections of the society?",
+      "2019 Q15: How is the Government of India protecting traditional knowledge of medicine from patenting by pharmaceutical companies?"
+     ],
+     "sources": [
+      "https://inc42.com/buzz/rdi-fund-announces-first-cohort-of-19-fund-managers-eyes-deploying-%E2%82%B97131-cr-to-strengthen-deeptech-startups/",
+      "https://www.drishtiias.com/daily-updates/daily-news-analysis/economic-survey-2025-26",
+      "https://en.wikipedia.org/wiki/Global_Innovation_Index"
+     ]
+    },
+    {
+     "no": 6,
+     "text": "Operation Sindoor highlighted the centrality of air defence and counter-drone capabilities in modern warfare. Discuss the technologies involved in a multi-layered air defence shield. Explain the significance of Mission Sudarshan Chakra in this context.",
+     "marks": 10,
+     "words": 150,
+     "topic": "GS3 · Science & Technology · Air defence and counter-drone technology",
+     "confidence": "low",
+     "answer_outline": "**Introduction:** During Operation Sindoor (May 2025), Pakistan launched more than 600 drones in a single wave along the western front, testing India's integrated air defence.\n\n**Body:**\n\n- **Layers:** long-range SAMs (S-400, the planned Project Kusha), medium-range (MRSAM, Akash), short and very short range (QRSAM, VSHORADS), upgraded guns with airburst rounds.\n- **Counter-drone tools:** radars and RF detectors, jammers and spoofers, lasers and other directed-energy weapons, interceptor drones.\n- **Command and control:** IAF's IACCS and the Army's Akashteer linked networks; AI-based sensor fusion for fast decisions.\n- **IADWS:** first flight test on 23 Aug 2025 combined QRSAM, VSHORADS and a high-power laser, downing two UAVs and a multicopter.\n- **Mission Sudarshan Chakra:** announced 15 Aug 2025; a multi-layered, AI-enabled national shield for strategic, civilian and religious sites by 2035, with defensive and counter-strike elements; DRDO-led.\n- **Challenges:** very high cost, cost-exchange problem against cheap drones, integration across services, dependence on imported seekers and chips.\n\n**Way forward:** Prioritise cheap counter-drone layers and DEWs, standardise data links across services, scale indigenous production with private firms, and protect critical civilian infrastructure.\n\n**Conclusion:** Air defence has become the shield behind India's doctrine of calibrated response; Sudarshan Chakra must be built in affordable layers.",
+     "why": "Defence technology appeared in 2021 Q5 (S-400) and cross-border drones in 2023 Q10. Operation Sindoor saw waves of 600+ drones (IS-5), the Integrated Air Defence Weapon System was first tested in Aug 2025, and Mission Sudarshan Chakra aims at a nationwide AI-enabled shield by 2035 (ST-34, IS-6).",
+     "related_pyq": [
+      "2021 Q5: How is S-400 air defence system technically superior to any other system presently available in the world?",
+      "2023 Q10: The use of unmanned aerial vehicles (UAVs) by our adversaries across the borders to ferry arms/ammunitions, drugs, etc., is a serious threat to the internal security. ..."
+     ],
+     "sources": [
+      "https://en.wikipedia.org/wiki/Mission_Sudarshan_Chakra",
+      "https://carnegieendowment.org/research/2025/10/military-lessons-from-operation-sindoor",
+      "https://www.etvbharat.com/en/bharat/operation-sindoor-anniversary-experts-say-red-lines-redrawn-calls-for-stronger-air-cyber-warfare-capabilities-enn26050601687"
+     ]
+    },
+    {
+     "no": 7,
+     "text": "India has sharply reduced cyclone deaths, but economic losses from cyclones are rising. Discuss the reasons for this trend with recent examples, and suggest measures to reduce cyclone-related losses.",
+     "marks": 10,
+     "words": 150,
+     "topic": "GS3 · Disaster Management · Cyclone risk management",
+     "confidence": "medium",
+     "answer_outline": "**Introduction:** Severe cyclone Montha made landfall near Narasapuram, Andhra Pradesh, on 28 Oct 2025, and Arnab and Murasu hit the same coast in Oct-Nov 2026, causing deaths far below past storms but heavy damage.\n\n**Body:**\n\n- **Why deaths fell:** better IMD forecasts as RSMC New Delhi; mass evacuation (Odisha model since the 1999 super cyclone, Fani 2019); multipurpose cyclone shelters under NCRMP; trained community volunteers; SACHET alerts.\n- **Why losses rise:** more people and assets on the coast; ports, power lines and crops exposed; rapid intensification over warmer seas; compound effects such as floods and landslides (Odisha during Arnab).\n- **Regional dimension:** Ditwah killed more than 600 in Sri Lanka; India provided relief, showing HADR as part of policy.\n- **Gaps:** weak building codes, mangrove loss, CRZ violations, little insurance, slow restoration of livelihoods.\n\n**Way forward:** Move to impact-based forecasts, underground cabling and resilient infrastructure, restore mangroves and shelterbelts, enforce CRZ, expand parametric insurance for fishers and farmers, and use satellite data for quick damage assessment.\n\n**Conclusion:** India has largely solved cyclone mortality; the next goal is to protect livelihoods and assets.",
+     "why": "Cyclones have never been the subject of a standalone GS III disaster question, though DM policy and resilience were asked in 2020 and 2024. Cyclones Montha (Oct 2025), Arnab and Murasu (Oct-Nov 2026) struck Andhra Pradesh and Odisha, and Ditwah devastated Sri Lanka (EN-46); India is pushing early warnings for all by 2027 (EN-49).",
+     "related_pyq": [
+      "2020 Q18: Discuss the recent measures initiated in disaster management by the Government of India departing from the earlier reactive approach.",
+      "2024 Q17: What is disaster resilience? How is it determined? Describe various elements of a resilience framework. Also mention the global targets of Sendai Framework for ...",
+      "2026 Q18: \"Community participation is the cornerstone of effective disaster management\". Analyse this statement with suitable examples from India. Also discuss the challenges ..."
+     ],
+     "sources": [
+      "https://en.wikipedia.org/wiki/2025_North_Indian_Ocean_cyclone_season",
+      "https://visionias.in/current-affairs/monthly-magazine/2026-01-28/environment/localization-of-disaster-risk-reduction-drr",
+      "https://en.wikipedia.org/wiki/2026_North_Indian_Ocean_cyclone_season"
+     ]
+    },
+    {
+     "no": 8,
+     "text": "Defining ecosystems by narrow technical criteria can endanger them. Discuss this statement with reference to the Aravalli hills controversy. Explain the ecological significance of the Aravallis for north-west India.",
+     "marks": 10,
+     "words": 150,
+     "topic": "GS3 · Environment, Conservation & EIA · Aravalli and defining ecosystems",
+     "confidence": "medium",
+     "answer_outline": "**Introduction:** On 20 Nov 2025 the Supreme Court accepted a definition under which only landforms more than 100 m above the surrounding terrain count as 'Aravalli Hills'; it stayed this on 29 Dec 2025 after protests.\n\n**Body:**\n\n- **Ecological role:** barrier against the eastward spread of the Thar desert, groundwater recharge through fractured rock, wildlife corridors (Sariska to the Delhi Ridge), dust and temperature moderation for the NCR.\n- **Risk of narrow definitions:** low hills and ridges fall outside protection and open to mining and real estate; 40,175 illegal-mining cases were recorded in 2018-25.\n- **Similar cases:** Western Ghats ESA still in draft after a decade (7th draft, Jul 2026); debates on 'deemed forest' after the 2023 forest law amendment; ex post facto clearances (Vanashakti recall).\n- **Positive steps:** Aravalli Green Wall Project (Phase I from Jun 2025); SC expert committee led by ICFRE.\n\n**Way forward:** Define ecosystems on geological and ecological criteria at landscape level, notify eco-sensitive zones, map them with satellite data, involve local communities, and stop mining in recharge zones.\n\n**Conclusion:** Ecosystems work as connected landscapes; law should protect them as such, not by a single measurement.",
+     "why": "Development-versus-ecology recurs through EIA (2020, 2024), mining (2025 Q17) and fragile-area infrastructure (2026 Q7). In Nov 2025 the Supreme Court accepted a 100-metre elevation definition of the Aravallis, stayed it after protests, and set up an expert committee in Jun 2026 (EN-22); the Western Ghats ESA draft was re-issued for the seventh time (EN-24).",
+     "related_pyq": [
+      "2025 Q17: Mineral resources are fundamental to the country's economy and these are exploited by mining. Why is mining considered an environmental hazard? Explain the remedial ...",
+      "2024 Q8: What role do environmental NGOs and activists play in influencing Environmental Impact Assessment (EIA) outcomes for major projects in India? Cite four examples with ...",
+      "2019 Q17: Define the concept of carrying capacity of an ecosystem as relevant to an environment. Explain how understanding this concept is vital while planning for sustainable ..."
+     ],
+     "sources": [
+      "https://en.wikipedia.org/wiki/Aravalli_Range",
+      "https://www.drishtiias.com/current-affairs-news-analysis-editorials/news-analysis/29-07-2026",
+      "https://visionias.in/current-affairs/monthly-magazine/2025-12-23/environment/news-in-shorts"
+     ]
+    },
+    {
+     "no": 9,
+     "text": "Despite improving security indicators in the North-East, AFSPA continues in parts of Manipur, Nagaland and Arunachal Pradesh. Discuss the security challenges in Manipur after the revocation of President's Rule, and evaluate the continued relevance of AFSPA in the region.",
+     "marks": 10,
+     "words": 150,
+     "topic": "GS3 · Internal Security & Extremism · Manipur and AFSPA",
+     "confidence": "medium",
+     "answer_outline": "**Introduction:** President's Rule in Manipur (13 Feb 2025 to 4 Feb 2026) saw about 665 militants arrested and 3,134 weapons recovered, yet ambushes and IED attacks continued in 2026.\n\n**Body:**\n\n- **Challenges:** Meitei-Kuki-Zo polarisation and buffer zones; thousands of looted police weapons; Myanmar's civil war and cross-border armed groups; drugs and poppy cultivation; displaced people in camps.\n- **Border management:** Free Movement Regime ended and border fencing approved (2024), opposed by some communities with cross-border kin.\n- **AFSPA status:** extended from 1 Oct 2026 in most of Manipur (except 13 police-station areas), parts of Nagaland and three districts of Arunachal; withdrawn from Tripura (2015), Meghalaya (2018) and much of Assam.\n- **For AFSPA:** legal cover for the army in insurgency, deterrence while State police are weak or divided.\n- **Against:** alienation, human-rights concerns (Jeevan Reddy Committee 2005, 2nd ARC sought repeal or dilution), may delay political solutions.\n\n**Way forward:** Tie AFSPA withdrawal to clear security indicators, recover looted arms, start inter-community dialogue, rehabilitate the displaced, and fence the Myanmar border with local consultation.\n\n**Conclusion:** Peace in Manipur needs political reconciliation; AFSPA can only hold the line while that happens.",
+     "why": "The North-East was asked in 2025 Q19 (peace accords) and 2019 Q20 (Myanmar border). President's Rule in Manipur ended on 4 Feb 2026 but violence continued (IS-17), and the MHA extended AFSPA from 1 Oct 2026 for six months (IS-16).",
+     "related_pyq": [
+      "2025 Q19: What are the major challenges to internal security and peace process in the North-Eastern States? Map the various peace accords and agreements initiated by the ...",
+      "2019 Q20: Cross-border movement of insurgents is only one of the several security challenges facing the policing of the border in North-East India. Examine the various ..."
+     ],
+     "sources": [
+      "https://www.newsonair.gov.in/presidents-rule-revoked-in-manipur",
+      "https://newsonair.gov.in/centre-extends-afspa-in-parts-of-manipur-nagaland-arunachal-pradesh-for-six-months",
+      "https://www.eurasiareview.com/10032026-india-fragile-transition-in-manipur-analysis/"
+     ]
+    },
+    {
+     "no": 10,
+     "text": "What are integrated theatre commands? Discuss the case for creating them in India and the obstacles to their implementation, in the light of the lessons from Operation Sindoor.",
+     "marks": 10,
+     "words": 150,
+     "topic": "GS3 · Security Forces & Mandates · Theatre commands and jointness",
+     "confidence": "medium",
+     "answer_outline": "**Introduction:** India's armed forces have 17 single-service commands; the government plans three integrated theatre commands (Northern, Western and Maritime), and a new CDS took charge on 31 May 2026.\n\n**Body:**\n\n- **Concept:** one commander controls land, air and sea assets for a geographic theatre, while service chiefs raise, train and equip.\n- **Case:** unified planning and use of scarce assets, faster decisions, multi-domain operations (cyber, space, cognitive), lessons of Kargil (Kargil Review Committee) and Operation Sindoor, where IACCS and Akashteer integration mattered.\n- **Steps so far:** CDS and Department of Military Affairs (2020); Andaman & Nicobar Command (2001) as the only joint command; Inter-Services Organisations Act 2023; joint doctrines on cyber, amphibious and multi-domain operations (2025).\n- **Obstacles:** IAF concern over dividing scarce air assets; service cultures; command of air power; joint logistics and communications; budget; formal notification still pending.\n\n**Way forward:** Roll out theatres in phases (maritime first), build joint logistics and communications, train officers jointly, and settle air-power command through doctrine.\n\n**Conclusion:** Jointness cannot be legislated alone; it must be institutionalised through structures, training and trust.",
+     "why": "Security forces and their mandates have been asked only once (2023 Q19). A new CDS took charge on 31 May 2026 with three theatre commands proposed but not yet notified (IS-7), joint doctrines for multi-domain operations were released in 2025 (IS-8), and Operation Sindoor showed the value of joint air defence (IS-5).",
+     "related_pyq": [
+      "2023 Q19: What are the internal security challenges being faced by India? Give out the role of Central Intelligence and Investigative Agencies tasked to counter such threats.",
+      "2021 Q5: How is S-400 air defence system technically superior to any other system presently available in the world?"
+     ],
+     "sources": [
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2267339&reg=3&lang=1",
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2153626&reg=3&lang=2",
+      "https://carnegieendowment.org/research/2025/10/military-lessons-from-operation-sindoor"
+     ]
+    },
+    {
+     "no": 11,
+     "text": "The 2025-26 US tariff episode exposed the fragility of rules-based multilateral trade. Discuss how India has responded through a wave of bilateral trade agreements. What challenges do measures such as the EU's Carbon Border Adjustment Mechanism (CBAM) pose for Indian exports?",
+     "marks": 15,
+     "words": 250,
+     "topic": "GS3 · Land Reforms & Liberalisation · Trade strategy, FTAs and CBAM",
+     "confidence": "high",
+     "answer_outline": "**Introduction:** In Aug 2025 the US imposed a combined 50% tariff on Indian goods; after the US Supreme Court struck down the IEEPA tariffs in Feb 2026, India now faces a 10% Section 301 duty while a bilateral deal awaits signature.\n\n**Body:**\n\n- **Impact:** labour-intensive exports (textiles, gems and jewellery, shrimp, leather) and MSME clusters such as Tiruppur and Surat hit hard.\n- **FTA wave:** India-EU FTA concluded (27 Jan 2026); India-UK CETA in force (15 Jul 2026); India-Oman CEPA in force (1 Jun 2026); India-New Zealand FTA signed (27 Apr 2026); India-EFTA TEPA in force (1 Oct 2025).\n- **Safeguards:** dairy, cereals and other sensitive farm items kept out; tariff-rate quotas for some products in the US deal.\n- **CBAM:** charge on embedded carbon in steel, aluminium, cement, fertilisers, hydrogen and electricity; no exemption in the EU FTA; heavy reporting burden for MSMEs; the UK CBAM starts in 2027.\n- **Other FTA challenges:** low utilisation of past FTAs, rules of origin, non-tariff barriers, services and mobility, and investment-protection deals still pending.\n\n**Way forward:** Help exporters with carbon accounting, link the domestic carbon market (CCTS) to CBAM credit, raise product standards, diversify markets, and use the COP climate-trade dialogues to contest unilateral measures.\n\n**Conclusion:** Bilateral deals give India market access in a fragmented world, but competitiveness and green credentials will decide the gains.",
+     "why": "2025 Q2 asked about the shift from multilateralism to protectionism and bilateralism, and farm trade issues recur (2023 Q14, 2026 Q14). Since then the US tariff saga moved from 50% to a 10% Section 301 duty (EC-28, EC-29), India concluded or enforced FTAs with the EU, UK, Oman, New Zealand and EFTA (EC-30 to EC-34), and the EU CBAM's paying phase began on 1 Jan 2026 (EC-36).",
+     "related_pyq": [
+      "2025 Q2: What are the challenges before the Indian economy when the world is moving away from free trade and multilateralism to protectionism and bilateralism? How can these ...",
+      "2023 Q14: What are the direct and indirect subsidies provided to farm sector in India? Discuss the issues raised by the World Trade Organization (WTO) in relation to ...",
+      "2026 Q14: Discuss the different types of subsidies and supports provided by the Government of India to agricultural sector. Examine the related issues pertaining to Agreement ..."
+     ],
+     "sources": [
+      "https://www.whitehouse.gov/fact-sheets/2026/02/fact-sheet-the-united-states-and-india-announce-historic-trade-deal/",
+      "https://en.wikipedia.org/wiki/India%E2%80%93European_Union_Free_Trade_Agreement",
+      "https://www.economicdiplomacy.in/post/india-uk-ceta-first-three-months"
+     ]
+    },
+    {
+     "no": 12,
+     "text": "China's export curbs on rare earths in 2025 revealed the risks of supply-chain weaponisation. Discuss India's strategy to build self-reliance in critical minerals and rare-earth permanent magnets. How does this fit the Economic Survey 2025-26's idea of 'strategic indispensability'?",
+     "marks": 15,
+     "words": 250,
+     "topic": "GS3 · Land Reforms & Liberalisation · Critical minerals and rare-earth magnets",
+     "confidence": "medium",
+     "answer_outline": "**Introduction:** In April 2025 China restricted exports of rare-earth elements and magnets, disrupting EV, electronics and defence supply chains worldwide, including in India.\n\n**Body:**\n\n- **Why it matters:** NdFeB magnets drive EV motors, wind turbines, electronics and missiles; lithium, cobalt and rare earths are needed for the energy transition.\n- **Resources:** monazite-bearing coastal sands in Kerala, Tamil Nadu, Odisha and Andhra Pradesh (IREL); limited processing and magnet capacity.\n- **Policy steps:** MMDR Amendment 2023 allowed auction of critical minerals and private exploration; National Critical Mineral Mission (2025); KABIL for overseas assets; the REPM manufacturing scheme (Nov 2025); Budget 2026-27 rare-earth corridors and customs relief for processing equipment.\n- **Partnerships:** cooperation with Australia, Argentina, the US-led Minerals Security Partnership and Quad partners.\n- **Strategic indispensability:** the Survey asks India to become a node others cannot do without, not just resilient; magnets and processing are such choke points, tested by a 'disciplined Swadeshi' filter of urgency, feasibility and cost.\n- **Challenges:** processing technology, environmental impact of mining and refining, long gestation, price competition from China.\n\n**Way forward:** Fund processing and recycling (urban mining), offer offtake guarantees, speed up exploration auctions, build skills, and enforce strict environmental standards.\n\n**Conclusion:** Critical minerals are the new oil; India's goal should be to secure supply and become an indispensable processor.",
+     "why": "Industrial-policy questions are rising in the economy block (2023 Q1 manufacturing, 2025 Q12 PLI, 2026 Q12 start-ups) and mining appeared in 2025 Q17. The Cabinet approved a rare-earth permanent magnet scheme in Nov 2025 and Budget 2026-27 announced rare-earth corridors (EC-41); the Economic Survey 2025-26 made 'strategic indispensability' its theme (EC-6).",
+     "related_pyq": [
+      "2025 Q12: Discuss the rationale of the Production Linked Incentive (PLI) scheme. What are its achievements? In what way can the functioning and outcomes of the scheme be improved?",
+      "2025 Q16: India aims to become a semiconductor manufacturing hub. What are the challenges faced by the semiconductor industry in India? Mention the salient features of the ...",
+      "2025 Q17: Mineral resources are fundamental to the country's economy and these are exploited by mining. Why is mining considered an environmental hazard? Explain the remedial ..."
+     ],
+     "sources": [
+      "https://www.drishtiias.com/daily-updates/daily-news-analysis/union-budget-2026-27",
+      "https://www.drishtiias.com/daily-updates/daily-news-analysis/economic-survey-2025-26",
+      "https://vajiramandravi.com/current-affairs/economic-survey-2026/"
+     ]
+    },
+    {
+     "no": 13,
+     "text": "Record foodgrain production in India co-exists with heavy dependence on imported pulses and edible oils. Discuss the structural reasons for this imbalance. Examine how the Mission for Aatmanirbharta in Pulses and related initiatives seek to diversify Indian agriculture.",
+     "marks": 15,
+     "words": 250,
+     "topic": "GS3 · Agriculture, Food Security & Food Processing · Pulses, oilseeds and crop diversification",
+     "confidence": "high",
+     "answer_outline": "**Introduction:** India produced a record 376.56 MT of foodgrains in 2025-26 (third advance estimates), yet still imports large volumes of pulses and more than half of its edible oil.\n\n**Body:**\n\n- **Structural reasons:** MSP and procurement favour rice and wheat; irrigation is concentrated in cereal areas; pulses and oilseeds are rainfed and risky; low yields and seed replacement; price volatility and frequent changes in import duties; post-harvest and processing gaps.\n- **Pulses Mission:** Centrally Sponsored Scheme, ₹11,440 crore for 2025-26 to 2030-31; output from 242 to 350 lakh tonnes; focus on tur, urad and masoor with 100% MSP procurement for four years via NAFED/NCCF; 126 lakh quintals of certified seed; 1,000 processing units; rice-fallow expansion.\n- **Related initiatives:** National Mission on Edible Oils-Oilseeds; Mission for Cotton Productivity (May 2026); PM Dhan-Dhaanya Krishi Yojana in 100 low-productivity districts; MSP increases skewed to pulses and oilseeds.\n- **Risks:** procurement capacity, State participation, imports undercutting prices, climate shocks such as the deficient 2026 monsoon.\n\n**Way forward:** Stable trade policy, assured procurement backed by storage, better seeds and extension (Bharat-VISTAAR), crop insurance, FPO-led processing, and incentives to shift paddy area in Punjab-Haryana.\n\n**Conclusion:** Self-reliance in pulses and oils needs the same mix of price, technology and procurement support that once delivered the Green Revolution in cereals.",
+     "why": "Cropping pattern and diversification is the most repeated agriculture idea (2020 Q13, 2021 Q14, 2023 Q13, 2025 Q3, 2026 Q13). Foodgrain output hit a record 376.56 MT in 2025-26 (AG-3), while the Pulses Mission (₹11,440 crore), the Cotton Mission and PM Dhan-Dhaanya Krishi Yojana target diversification and productivity (AG-7, AG-8, AG-9).",
+     "related_pyq": [
+      "2026 Q13: How Indian agriculture has been transformed from food scarcity to food surplus level? Explain the various government policies implemented for diversification of ...",
+      "2023 Q13: Explain the changes in cropping pattern in India in the context of changes in consumption pattern and marketing conditions.",
+      "2025 Q3: Explain the factors influencing the decision of the farmers on the selection of high value crops in India."
+     ],
+     "sources": [
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2173547&reg=48&lang=2",
+      "https://eng.ruralvoice.in/national/government-estimates-record-376.56-million-tonnes-foodgrain-production-in-2025-26-up-5.3pc-from-last-year.html",
+      "https://www.business-standard.com/industry/agriculture/cabinet-approves-pmddky-to-boost-agriculture-in-100-districts-125071600985_1.html"
+     ]
+    },
+    {
+     "no": 14,
+     "text": "Post-harvest losses remain high even as India emerges as a major food producer. Discuss the role of food processing and integrated cold-chain infrastructure in reducing these losses and raising farm incomes. What upstream and downstream constraints hold back the food processing sector?",
+     "marks": 15,
+     "words": 250,
+     "topic": "GS3 · Agriculture, Food Security & Food Processing · Food processing and cold chain",
+     "confidence": "medium",
+     "answer_outline": "**Introduction:** A NABCONS study (2022) estimated post-harvest losses of about ₹1.53 lakh crore a year, highest in fruits, vegetables, fish and meat.\n\n**Body:**\n\n- **Role of processing:** value addition, longer shelf life, stable demand and prices for farmers, rural non-farm jobs (mostly MSMEs), exports and nutrition.\n- **Cold chain:** pack-houses, pre-cooling, reefer transport, ripening chambers and cold stores are the missing middle; most existing capacity is potato storage in a few States.\n- **Schemes:** PM Kisan SAMPADA Yojana (mega food parks, integrated cold chain), PLI for food processing, PM-FME for micro units, Operation Greens, Agriculture Infrastructure Fund (₹1 lakh crore facility but low use).\n- **Upstream constraints:** small and scattered holdings, varieties unsuited to processing, weak aggregation, limited contract farming.\n- **Downstream constraints:** poor logistics and power, compliance and FSSAI standards, credit for MSMEs, branding and export certification.\n\n**Way forward:** Build FPO-linked processing clusters, PPP cold chains near production zones, digital market links (e-NAM, ONDC), quality standards for exports, and convergence of AIF with State schemes.\n\n**Conclusion:** Processing and cold chains turn production into income; closing the 'farm-to-fork' gap is key to doubling farm returns.",
+     "why": "Food processing was asked in 2019, 2020, 2022 and 2025, and supply chains and marketing in 2025 Q4 and 2026 Q4; it returns about every two years. The digest has no 2026 food-processing news (its gaps section lists it as uncovered), so the stem is static; Budget 2026-27's push on high-value agriculture and the under-used Agriculture Infrastructure Fund give context (AG-6, AG-4).",
+     "related_pyq": [
+      "2025 Q14: Examine the scope of the food processing industries in India. Elaborate the measures taken by the government in the food processing industries for generating ...",
+      "2022 Q4: Elaborate the scope and significance of the food processing industry in India.",
+      "2022 Q13: What are the main bottlenecks in upstream and downstream process of marketing of agricultural products in India?"
+     ],
+     "sources": [
+      "https://upstox.com/news/business-news/latest-updates/union-budget-2026-27-major-steps-announced-by-govt-to-increase-farmers-income/article-188730/",
+      "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-agriculture-and-farmers-welfare",
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2221410&reg=3&lang=2"
+     ]
+    },
+    {
+     "no": 15,
+     "text": "The SHANTI Act, 2025 opens India's civil nuclear power sector to private players. Discuss its key provisions, especially on nuclear liability. Examine the role of Small Modular Reactors in achieving the target of 100 GW of nuclear capacity by 2047.",
+     "marks": 15,
+     "words": 250,
+     "topic": "GS3 · Science & Technology · Nuclear power: SHANTI Act and SMRs",
+     "confidence": "medium",
+     "answer_outline": "**Introduction:** The SHANTI Act, passed in Dec 2025, repeals the Atomic Energy Act 1962 and the Civil Liability for Nuclear Damage Act 2010 and lets licensed private Indian firms and JVs build and run nuclear plants.\n\n**Body:**\n\n- **Provisions:** private participation under licence; enrichment, reprocessing and heavy water stay with the Centre; AERB gets statutory status; single composite licence (draft rules Aug 2026).\n- **Liability:** operator liability capped by plant size (₹3,000 crore large, ₹1,500 crore medium, ₹100 crore SMRs); a government-backed Nuclear Liability Fund pays above the cap; the operator's right of recourse against suppliers is removed; a Nuclear Damage Claims Commission handles claims.\n- **Debate:** supplier recourse removal attracts foreign vendors but weakens accountability (Bhopal lessons); adequacy of caps for victims.\n- **SMRs:** Nuclear Energy Mission (₹20,000 crore, at least five indigenous SMRs by 2033); BSMR-200, SMR-55 and Bharat Small Reactors for captive industrial use; factory-built, smaller sites, can replace retiring coal plants.\n- **Context:** about 8.8 GW installed today; PFBR criticality (6 Apr 2026) opens stage II of the three-stage programme.\n- **Challenges:** cost and financing, uranium supply, regulatory capacity, waste, public acceptance and land.\n\n**Way forward:** Build regulatory capacity in a fully independent AERB, standardise SMR designs for fleet production, secure fuel supply, and run transparent public consultation on siting and liability.\n\n**Conclusion:** Opening nuclear power to private capital, with SMRs, could give India clean baseload power if safety and accountability stay strong.",
+     "why": "Nuclear energy was asked in 2025 (Q5, fusion and ITER) and 2026 (Q6, fast breeder reactor), showing a run on energy technology. The SHANTI Act of Dec 2025 repealed the Atomic Energy Act and the nuclear liability law, with draft rules in Aug 2026 (ST-28); the Nuclear Energy Mission funds Small Modular Reactors towards 100 GW by 2047 (ST-30), and the PFBR reached criticality on 6 Apr 2026 (ST-29).",
+     "related_pyq": [
+      "2026 Q6: Distinguish between a Fast Breeder Reactor (FBR) and a thermal nuclear reactor. In the context of first indigenously developed prototype FBR at Kalpakkam, explain the ...",
+      "2025 Q5: The fusion energy programme in India has steadily evolved over the past few decades. Mention India's contributions to the international fusion energy project - ...",
+      "2026 Q11: Explain the key challenges for India's energy security. What measures do you suggest for ensuring energy security along with economic growth and sustainability?"
+     ],
+     "sources": [
+      "https://visionias.in/current-affairs/monthly-magazine/2026-01-28/science-and-technology/the-shanti-act-2025",
+      "https://en.wikipedia.org/wiki/Bharat_Small_Modular_Reactor",
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2249581&reg=3&lang=2"
+     ]
+    },
+    {
+     "no": 16,
+     "text": "India's space sector is moving from being 'ISRO-centric' to 'ISRO-enabled'. Discuss this shift with reference to the first private orbital launch by an Indian company in 2026. What regulatory and reliability challenges must be addressed to build a competitive Indian space economy?",
+     "marks": 15,
+     "words": 250,
+     "topic": "GS3 · IT, Space, Computers, Robotics, Nano, Biotech & IPR · Private space sector",
+     "confidence": "medium",
+     "answer_outline": "**Introduction:** On 18 Jul 2026 Skyroot Aerospace's Vikram-1 reached orbit on its maiden flight, making India the third country, after the US and China, with a private orbital launch capability.\n\n**Body:**\n\n- **Reforms enabling the shift:** IN-SPACe as authoriser and promoter; Indian Space Policy 2023; NSIL for commercial services; FDI liberalised in 2024 (100% automatic for components); ₹1,000 crore space VC fund; Kulasekarapattinam spaceport.\n- **Ecosystem:** Agnikul's 3D-printed semi-cryogenic engine (2024); private Earth-observation satellites such as Mission Drishti (2026); LVM3 launching record commercial payloads.\n- **Regulatory gaps:** Space Activities Bill pending; liability and insurance rules; spectrum and orbital-slot allocation; access to launch pads and test facilities; export controls; data policy.\n- **Reliability:** PSLV-C61 (May 2025) and PSLV-C62 (Jan 2026) failures in the third stage; failure report not made public; an eight-month launch gap.\n- **Economics:** global share of the space economy still small; funding and demand for Indian launches.\n\n**Way forward:** Pass a space activities law with clear licensing and liability, publish failure analyses, open test facilities to private firms, use government as anchor customer, and support debris mitigation.\n\n**Conclusion:** The private launch milestone shows India's space economy is maturing; laws and quality assurance must now catch up.",
+     "why": "Space was asked in 5 of 8 years, and 2026 Q15 was about a private satellite (Mission Drishti). Skyroot's Vikram-1 became India's first private rocket to reach orbit on 18 Jul 2026 (ST-9), while back-to-back PSLV failures in 2025-26 raised reliability questions (ST-3); a Space Activities Bill is still pending (ST-10).",
+     "related_pyq": [
+      "2026 Q15: Mention salient features of 'Mission Drishti'. Discuss the imaging techniques used in the satellite launched on 3rd May 2026. Why it is being considered world's first ...",
+      "2019 Q6: What is India's plan to have its own space station and how will it benefit our space programme?",
+      "2023 Q16: What is the main task of India's third moon mission which could not be achieved in its earlier mission? List the countries that have achieved this task. Introduce the ..."
+     ],
+     "sources": [
+      "https://en.wikipedia.org/wiki/Vikram-1",
+      "https://en.wikipedia.org/wiki/Agnikul_Cosmos",
+      "https://en.wikipedia.org/wiki/PSLV-C62"
+     ]
+    },
+    {
+     "no": 17,
+     "text": "Adaptation remains the poor cousin of mitigation in climate finance. Discuss this statement in the light of the outcomes of COP30 at Belém. What is the significance of the Just Transition Mechanism created at COP30 for a coal-dependent economy like India?",
+     "marks": 15,
+     "words": 250,
+     "topic": "GS3 · Environment, Conservation & EIA · COP30, adaptation and just transition",
+     "confidence": "high",
+     "answer_outline": "**Introduction:** UNEP's Adaptation Gap Report 2025 puts developing countries' adaptation needs at US$310-365 billion a year by the mid-2030s, against about US$26 billion of international public adaptation finance today.\n\n**Body:**\n\n- **Why adaptation lags:** mitigation projects earn returns and attract private money; adaptation benefits are local and hard to price; finance mostly comes as loans.\n- **COP30 outcomes:** 'Global Mutirão' decision; 59 Belém Adaptation Indicators under the Global Goal on Adaptation (with no new finance obligations); a call to at least triple adaptation finance by 2035 without a clear baseline; Baku-to-Belém roadmap to $1.3 trillion only 'noted'; a two-year work programme on Article 9 finance (India wanted three years on 9.1).\n- **Just Transition Mechanism:** an institutional mechanism with rights-based language (labour rights, consent); India welcomed it as a milestone.\n- **Significance for India:** coal provides about 55% of power generation; coal districts in Jharkhand, Chhattisgarh and Odisha depend on mining jobs and royalties; transition needs reskilling, new industries and State revenue support.\n- **India's stance:** equity and CBDR, finance from developed countries, opposition to unilateral trade measures such as CBAM.\n\n**Way forward:** Push for a clear adaptation finance baseline and grants, scale the loss-and-damage fund, prepare national and State just-transition plans for coal regions, and integrate adaptation into budgets.\n\n**Conclusion:** Without fair finance for adaptation and a just transition, climate action will not be accepted by those who bear the costs.",
+     "why": "Climate conferences are asked almost every other year (2021 Q6 and Q17, 2025 Q18). COP30 adopted the Belém Adaptation Indicators, called for tripling adaptation finance by 2035 and created a Just Transition Mechanism (EN-1, EN-2, EN-3), whose operation was taken up at COP31 in Nov 2026 (EN-7, final text not yet confirmed).",
+     "related_pyq": [
+      "2021 Q17: Describe the major outcomes of the 26th session of the Conference of the Parties (COP) to the United Nations Framework Convention on Climate Change (UNFCCC). What are ...",
+      "2025 Q18: Write a review on India's climate commitments under the Paris Agreement (2015) and mention how these have been further strengthened in COP26 (2021). In this ...",
+      "2021 Q6: Explain the purpose of the Green Grid Initiative launched at World Leaders Summit of the COP26 UN Climate Change Conference in Glasgow in November, 2021. When was ..."
+     ],
+     "sources": [
+      "https://www.carbonbrief.org/cop30-key-outcomes-agreed-at-the-un-climate-talks-in-belem",
+      "https://www.clydeco.com/en/insights/2025/12/cop30-review-of-outcomes-and-the-road-to-cop31",
+      "https://visionias.in/current-affairs/monthly-magazine/2025-12-23/environment/indias-position-at-cop30"
+     ]
+    },
+    {
+     "no": 18,
+     "text": "The 2026 south-west monsoon ended at 87% of the Long Period Average, the weakest since 2015. Examine the macroeconomic and food-security implications of a deficient monsoon in an El Niño year. Discuss the adequacy of India's drought management framework.",
+     "marks": 15,
+     "words": 250,
+     "topic": "GS3 · Disaster Management · Drought and deficient monsoon",
+     "confidence": "medium",
+     "answer_outline": "**Introduction:** The 2026 south-west monsoon delivered 87% of the Long Period Average, a 'deficient' season and the weakest since 2015, with June at only 65%.\n\n**Body:**\n\n- **ENSO link:** El Niño weakens the monsoon; a positive Indian Ocean Dipole can offset it.\n- **Macroeconomic effects:** lower kharif output, weaker rural demand, food inflation (8.94% in Oct 2026), higher subsidy and relief spending, lower hydropower and reservoir levels, monetary tightening.\n- **Food security:** buffer stocks cushion cereals, but pulses, oilseeds and vegetables are exposed; livestock and fodder stress.\n- **Framework:** DM Act 2005; Manual for Drought Management (2016, updated 2020) using rainfall, vegetation, soil moisture and reservoir indicators; States declare drought; SDRF/NDRF aid; PMFBY; contingency crop plans (ICAR-CRIDA); buffer stocks and open-market sales.\n- **Gaps:** reactive and delayed declarations, slow insurance claims, groundwater over-use in dry years, weak integration of forecasts with farm advisories.\n\n**Way forward:** Drought-proof through watershed development and water harvesting, use IMD extended-range forecasts and Mission Mausam for early action, encourage drought-tolerant crops and direct-seeded rice, and expand parametric insurance.\n\n**Conclusion:** In a warming world, drought must be managed as a predictable risk, not a surprise.",
+     "why": "Drought has never been asked as a GS III disaster question, while disaster management returned with two questions in 2026. The 2026 monsoon was deficient (EN-45) amid a developing strong El Niño (EN-15), and food inflation reached 8.94% in Oct 2026, prompting an RBI rate hike (EC-5, EC-11).",
+     "related_pyq": [
+      "2026 Q18: \"Community participation is the cornerstone of effective disaster management\". Analyse this statement with suitable examples from India. Also discuss the challenges ...",
+      "2024 Q17: What is disaster resilience? How is it determined? Describe various elements of a resilience framework. Also mention the global targets of Sendai Framework for ...",
+      "2019 Q4: Elaborate the impact of National Watershed Project in increasing agricultural production from water-stressed areas."
+     ],
+     "sources": [
+      "https://mausam.imd.gov.in/Forecast/marquee_data/Salient_Features_SW_MONSOON%20_2026_30_sep.pdf",
+      "https://visionias.in/current-affairs/monthly-magazine/2026-04-30/environment/news-in-shorts",
+      "https://www.moneylife.in/article/wpi-inflation-jumps-to-1229-percentage-in-october-highest-in-new-202223-series/82192.html"
+     ]
+    },
+    {
+     "no": 19,
+     "text": "The Government declared India 'Naxal-free' in 2026 after its March 2026 deadline. Analyse the factors that led to the decline of Left Wing Extremism. What strategy is needed to consolidate these gains and prevent its resurgence?",
+     "marks": 15,
+     "words": 250,
+     "topic": "GS3 · Internal Security & Extremism · Post-LWE consolidation",
+     "confidence": "medium",
+     "answer_outline": "**Introduction:** LWE-affected districts fell from 126 in 2014 to about 7-8 in early 2026; the Home Minister declared India 'Naxal-free' at Jagdalpur on 18 May 2026.\n\n**Body:**\n\n- **Security factors:** forward operating bases and CAPF camps in core areas, CoBRA and District Reserve Guard units, better intelligence and drones, inter-State coordination, SAMADHAN strategy (2017).\n- **Decapitation:** General Secretary Basavaraju killed (May 2025); Hidma (Nov 2025) and Anal Da (Jan 2026) killed; Politburo member Bhupathi surrendered (Oct 2025) and urged cadres to give up arms.\n- **Development:** roads, mobile towers, banking and schools in former strongholds; Aspirational Districts; surrender and rehabilitation policies.\n- **Consolidation:** 'hold and dominate' until at least 2027; Shaheed Veer Gunda Dhur Seva Dera turning CAPF camps into service centres; skilling for about 3,000 surrendered cadres.\n- **Risks of resurgence:** land alienation and mining displacement, weak PESA and Forest Rights Act implementation, urban support networks, human-rights grievances, leftover arms.\n\n**Way forward:** Implement PESA and FRA fully, share mining benefits through District Mineral Foundations, hand security gradually to State police, keep rehabilitation credible, and build trust through local governance.\n\n**Conclusion:** Defeating the armed movement is not the same as removing its causes; development with rights is the real safeguard.",
+     "why": "LWE is asked every two to three years (2020 Q19, 2022 Q20, 2025 Q10, which was built on the 2026 deadline itself). The Home Minister declared India 'Naxal-free' at Jagdalpur on 18 May 2026, after the killing or surrender of most of the CPI (Maoist) leadership, and a post-conflict development push began in Bastar (IS-1, IS-2).",
+     "related_pyq": [
+      "2025 Q10: The Government of India recently stated that Left Wing Extremism (LWE) will be eliminated by 2026. What do you understand by LWE and how are the people affected by ...",
+      "2022 Q20: Naxalism is a social, economic and developmental issue manifesting as a violent internal security threat. In this context, discuss the emerging issues and suggest a ...",
+      "2020 Q19: What are the determinants of left-wing extremism in Eastern part of India? What strategy should Government of India, civil administration and security forces adopt to ..."
+     ],
+     "sources": [
+      "https://ddindia.co.in/2026/05/india-is-now-naxal-free-amit-shah-meets-martyrs-families-announces-new-development-push-for-bastar/",
+      "https://www.newsonair.gov.in/six-maoists-including-senior-leader-madvi-hidma-killed-in-andhra-pradesh-encounter/",
+      "https://www.drishtiias.com/state-pcs-current-affairs/amit-shah-declared-india-naxal-free-during-visit-to-jagdalpur"
+     ]
+    },
+    {
+     "no": 20,
+     "text": "For the first time, India's general criminal law defines 'organised crime' and 'terrorist act' in the Bharatiya Nyaya Sanhita. Discuss the linkages between organised crime and terrorism in India, including cyber-enabled crime syndicates. Examine whether the new provisions strengthen the legal response or create overlaps with special laws such as the UAPA.",
+     "marks": 15,
+     "words": 250,
+     "topic": "GS3 · Border Management & Organised Crime · Organised crime-terror nexus and new criminal laws",
+     "confidence": "medium",
+     "answer_outline": "**Introduction:** The Bharatiya Nyaya Sanhita (in force from 1 Jul 2024) defines organised crime (Section 111) and a terrorist act (Section 113) in general criminal law for the first time.\n\n**Body:**\n\n- **Linkages:** narco-terror routes from the Golden Crescent and Golden Triangle; drone-borne arms and drugs in Punjab; fake currency; gangster-terror networks used for extortion and targeted killings; hawala and crypto for laundering.\n- **Cyber syndicates:** scam compounds abroad using trafficked Indians, mule accounts and laundering that can also fund extremist groups.\n- **New provisions:** Section 111 covers continuing unlawful activity by syndicates, including cyber crime and economic offences; Section 113 mirrors the UAPA definition; BNSS allows trial in absentia and mandatory forensics; e-Sakshya for electronic evidence.\n- **Strengths:** a uniform national definition of organised crime, where earlier only some States had laws such as MCOCA.\n- **Overlaps:** the same act can fall under BNS or UAPA, giving discretion over which law and agency applies; different safeguards (bail, sanction) under each; risk of misuse.\n\n**Way forward:** Issue clear guidelines on invoking BNS versus UAPA, strengthen NIA-State coordination, use FIU and FATF tools to follow money, build cyber forensic capacity, and expand mutual legal assistance treaties.\n\n**Conclusion:** Codifying organised crime closes a gap, but outcomes depend on investigative capacity and clear, accountable use of overlapping laws.",
+     "why": "The syllabus line 'linkages of organised crime with terrorism' was asked in 2022 Q9 and 2024 Q9 (narco-terrorism), and terror finance in 2026 Q20. The new criminal laws (in force since Jul 2024) are under implementation review (IS-21), while cyber-fraud syndicates operating from abroad have become a national security concern (IS-11).",
+     "related_pyq": [
+      "2022 Q9: Discuss the types of organised crimes. Describe the linkages between terrorists and organised crime that exist at the national and transnational levels.",
+      "2024 Q9: Explain how narco-terrorism has emerged as a serious threat across the country. Suggest suitable measures to counter narco-terrorism.",
+      "2026 Q20: Discuss counterfeit currency and money laundering as major sources of terror funding in India. State the actions being taken at International level to check these ..."
+     ],
+     "sources": [
+      "https://www.mha.gov.in/en/commoncontent/new-criminal-laws",
+      "https://www.business-standard.com/industry/news/sc-orders-cbi-probe-digital-arrests-pan-india-cybercrime-125120101046_1.html",
+      "https://www.fatf-gafi.org/en/publications/Mutualevaluations/India-MER-2024.html"
+     ]
+    }
+   ]
+  }
+ ],
+ "notes": "**How this set was built.** It is one of two complementary predicted papers (Sets A and B, 40 distinct question ideas, no overlaps). Both follow the fixed template found in all eight GS III papers of 2019-2026: five blocks of 50 marks each. Q1-2 and Q11-12 are economy, Q3-4 and Q13-14 agriculture and land, Q5-6 and Q15-16 S&T, Q7-8 and Q17-18 environment and disaster management, Q9-10 and Q19-20 security.\n\n**How questions were chosen.** Each idea comes from one or more of three sources:\n\n1. **Recurring clusters and repeat cycles** in the 2019-2026 papers, such as agricultural marketing, diversification, irrigation, food processing, climate commitments, space, terrorism and Left Wing Extremism.\n2. **Overdue syllabus lines**: security forces and their mandates, economics of animal rearing, investment models, basic cyber security, and disaster types never asked (heatwaves, GLOFs, cyclones, drought).\n3. **The strongest news of Nov 2025 to Nov 2026**, from the team's current-affairs digest. Item IDs are cited in each \"Why this is predicted\" note.\n\nThe highest-probability ideas are split across the two sets so that each set is a full mock on its own.\n\n**Wording** copies the 2025-26 style: a news-based stem, two or three asks, \"Discuss ... with suitable examples\", and no \"critically\". The cover instructions match the 2026 paper word for word.\n\n**Confidence** rates the chance that the *theme* appears in some form in the 2027 paper, not the exact wording. \"High\" means a recurring cluster plus strong news, \"medium\" means one of the two, and \"low\" means an overdue syllabus line with little news.\n\nNo question rests on a fact the digest marks as unverified, in conflict, or unconfirmed. Where the digest had no coverage (food processing, livestock), the stem is static and the outline uses standard data.\n\n**How to use it.** Write the full paper in three hours under exam conditions, then compare each answer with the outline. Check that you covered every part of the question, gave one data point in the introduction, named schemes and reports, and wrote a way forward. Re-check figures against the latest Economic Survey, Budget and PIB releases before the exam, because some numbers will be updated after Nov 2026."
+}

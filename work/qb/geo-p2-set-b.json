@@ -1,0 +1,426 @@
+{
+ "exam": "mains",
+ "paper": "GeoP2",
+ "set": "B",
+ "order": 63,
+ "title": "Mains 2027 · Geography Optional Paper II · Set B",
+ "description": "Predicted Geography Optional Paper II (Geography of India), Set B: a second map question and 7 full questions covering ideas not in Set A, with outlines, maps and rationale.",
+ "code": "PREDICTED SET B · CSE (M) 2027",
+ "paper_title": "Geography (Paper II)",
+ "subtitle": "Civil Services (Main) Examination, 2027 · Predicted",
+ "time": "Three Hours",
+ "max_marks": 250,
+ "instructions": [
+  "There are **EIGHT** questions divided in **TWO SECTIONS** and printed both in **HINDI** and in **ENGLISH**.",
+  "Candidate has to attempt **FIVE** questions in all.",
+  "Questions no. **1** and **5** are compulsory and out of the remaining, any **THREE** are to be attempted choosing at least **ONE** question from each section.",
+  "The number of marks carried by a question / part is indicated against it.",
+  "Answers must be written in the medium authorized in the Admission Certificate which must be stated clearly on the cover of this Question-cum-Answer (QCA) Booklet in the space provided. No marks will be given for answers written in a medium other than the authorized one.",
+  "Word limit in questions, wherever specified, should be adhered to.",
+  "Illustrate your answers with suitable sketches /maps and diagrams, wherever considered necessary. These shall be drawn in the space provided for answering the question itself.",
+  "Attempts of questions shall be counted in sequential order. Unless struck off, attempt of a question shall be counted even if attempted partly. Any page or portion of the page left blank in the Question-cum-Answer Booklet must be clearly struck off."
+ ],
+ "notes": "**How these two sets were built.** Both sets come from a tagged analysis of all 216 Paper II sub-parts from 2019–2026, including 80 map items (see the *Geography Optional: Patterns & Trends* page).\n\n- **Format copied exactly.** Q1 is a map of 10 places at 2 marks each (≤30 words of significance per entry) plus three 10-markers with no printed word limit. Q5 has five 10-mark parts of about 150 words each. Every other question is 20 + 15 + 15. The paper prints 400 marks and you answer 250. The cover instructions follow the 2026 Paper II wording.\n- **Map lists follow the real mix.** About half the places are in the news and half are atlas classics. Each list has a river or dam, a pass or peak, a lake or wetland, a mine, a protected or heritage site, and a coastal or island item, spread from Ladakh to the Nilgiris and from Kutch to Manipur. All in-news places are taken only from the verified part of the team's digest, and none repeats a 2019–26 map item. Each outline gives the district or state, approximate latitude and longitude, and a ready ≤30-word note.\n- **Weighted to the news, as the real paper is.** 49–68% of Paper II marks (68% in 2026) link to the previous 12 months of news. The hooks used:\n  - the deficient 2026 monsoon and El Niño\n  - the 2026 east-coast cyclones (Arnab, Akvan)\n  - Himalayan cloudbursts and GLOFs\n  - the withdrawn Zone-VI seismic map\n  - Census 2027 and the defeated delimitation Bill\n  - the Indus Waters Treaty abeyance and the Ganga treaty expiry (Dec 2026)\n  - Medog vs the Siang project\n  - critical minerals and the REPM scheme\n  - semiconductors and CBAM pressure on steel\n  - the 300 GW renewables milestone and the SHANTI nuclear Act\n  - new ports, Chabahar and INSTC\n  - the Urban Challenge Fund and Ramsar sites at 103\n  - the Cotton and Pulses missions\n\n  Every one is framed geographically: distribution, regional pattern or location factors.\n- **Plus the static gaps.** These units have not been asked since at least 2019: iron & steel, cotton textiles and cement; railways and inland waterways; the Green Revolution, irrigation and fisheries; literacy, ageing and SRB patterns; desert and border-area development; the evolution of Indian planning; EIA; Weaver's crop combinations; the India–China boundary.\n- **Complementary sets.** No idea appears in both.\n  - **Set A:** monsoon and El Niño impacts, cyclones, critical minerals, steel, the Green Revolution, waterways, Himalayan hazards, nuclear siting, literacy, PRIs and DRR, delimitation, the desert, urban finance, railways, cotton textiles, heatwaves, the Indus, wetlands, fisheries.\n  - **Set B:** the Census, seismic zoning, Medog, irrigation, semiconductors, renewables, ports, urban floods, border villages, PESA, the Ganga treaty, SRB, pulses, census towns, the China boundary, ageing, cement, EIA, river linking, Chabahar, Indian planning, crop combinations, urban corridors.\n- **Confidence** is the chance that the *idea* is examined in 2027, not the exact wording. Items the digests marked unverified, Wiki-only or conflict were not used. Re-check any figure you quote before the exam.\n\n**How to use them.** Sit each set as a 3-hour mock. Practise the map question separately: mark 10 places on a blank outline in 12 minutes, then compare with the outline. Draw an India sketch map in every Paper II answer. After each mock, add one new fact or figure from the news to each answer you wrote.\n",
+ "sections": [
+  {
+   "name": "SECTION A",
+   "questions": [
+    {
+     "no": 1,
+     "text": "",
+     "marks": 50,
+     "subparts": [
+      {
+       "label": "(a)",
+       "text": "On the outline map of **India** provided to you, mark the location of all of the following. Write in your QCA Booklet the significance of these locations, whether physical / commercial / economic / ecological / environmental / cultural, in no more than 30 words for each entry : 2×10=20"
+      },
+      {
+       "label": "(i)",
+       "text": "Baratang Island",
+       "marks": 2,
+       "words": 30
+      },
+      {
+       "label": "(ii)",
+       "text": "Sukhna Lake",
+       "marks": 2,
+       "words": 30
+      },
+      {
+       "label": "(iii)",
+       "text": "Gandhi Sagar Wildlife Sanctuary",
+       "marks": 2,
+       "words": 30
+      },
+      {
+       "label": "(iv)",
+       "text": "Wular Lake",
+       "marks": 2,
+       "words": 30
+      },
+      {
+       "label": "(v)",
+       "text": "Erra Matti Dibbalu",
+       "marks": 2,
+       "words": 30
+      },
+      {
+       "label": "(vi)",
+       "text": "Jaduguda",
+       "marks": 2,
+       "words": 30
+      },
+      {
+       "label": "(vii)",
+       "text": "Majuli",
+       "marks": 2,
+       "words": 30
+      },
+      {
+       "label": "(viii)",
+       "text": "Pulicat Lake",
+       "marks": 2,
+       "words": 30
+      },
+      {
+       "label": "(ix)",
+       "text": "Khetri",
+       "marks": 2,
+       "words": 30
+      },
+      {
+       "label": "(x)",
+       "text": "Kudremukh",
+       "marks": 2,
+       "words": 30
+      },
+      {
+       "label": "(b)",
+       "text": "Describe the origin of the Deccan Traps and explain their significance for the soils and landforms of peninsular India.",
+       "marks": 10
+      },
+      {
+       "label": "(c)",
+       "text": "Why do moderate earthquakes occur in the stable peninsular shield of India? Explain with examples.",
+       "marks": 10
+      },
+      {
+       "label": "(d)",
+       "text": "Assess the potential of geothermal energy in India with reference to its major geothermal provinces.",
+       "marks": 10
+      }
+     ],
+     "topic": "GeoP2 · Map; Physical Setting; Resources",
+     "confidence": "high",
+     "answer_outline": "**Map items (location + note, ≤30 words each)**\n1. **Baratang Island**: Middle Andaman, A&N (~12.1°N, 92.75°E). Active mud volcanoes ('Jalki') in the accretionary prism of the Andaman subduction zone; limestone caves and mangrove creeks. Added to the UNESCO Tentative List (2026).\n2. **Sukhna Lake**: Chandigarh (~30.74°N, 76.81°E), Shivalik foothills. A reservoir built in 1958 by damming a seasonal stream; Chandigarh's first Ramsar site (102nd in India, Oct 2026); siltation from the Shivaliks.\n3. **Gandhi Sagar WLS**: Mandsaur–Neemuch districts, MP (~24.7°N, 75.6°E), around the Gandhi Sagar reservoir on the Chambal. The second cheetah site after Kuno (cheetahs shifted from Apr 2025); Malwa plateau grassland.\n4. **Wular Lake**: Bandipora district, J&K (~34.35°N, 74.6°E), on the Jhelum. One of India's largest freshwater lakes; a flood-absorption basin; Ramsar site; linked to the Tulbul navigation project under the Indus Waters Treaty.\n5. **Erra Matti Dibbalu**: between Visakhapatnam and Bheemunipatnam, AP (~17.85°N, 83.4°E). Red sand dunes (Late Quaternary coastal deposits); a GSI National Geological Monument; on the Tentative List (2025).\n6. **Jaduguda**: East Singhbhum, Jharkhand (~22.65°N, 86.35°E), Singhbhum shear zone. India's first uranium mine (UCIL, 1967); fuel for the nuclear programme; tailings and radiation concerns.\n7. **Majuli**: Majuli district, Assam (~26.95°N, 94.2°E), in the Brahmaputra. One of the world's largest river islands, shrinking from bank erosion; centre of neo-Vaishnavite satras; Mising tribe.\n8. **Pulicat Lake**: on the AP–TN border (~13.55°N, 80.2°E). India's second-largest brackish lagoon; separated from the sea by the Sriharikota barrier spit (ISRO launch site); flamingos; Pulicat bird sanctuary.\n9. **Khetri**: Jhunjhunu district, Rajasthan (~28°N, 75.8°E), northern Aravallis. Copper belt (Hindustan Copper, Khetri Copper Complex); Proterozoic metallogeny.\n10. **Kudremukh**: Chikkamagaluru district, Karnataka (~13.2°N, 75.25°E), Western Ghats. Former iron-ore (magnetite) mine closed in 2005 for conservation; now a National Park and the source area of the Tunga, Bhadra and Netravati.\n\n**(b) Deccan Traps**\n- Origin: Late Cretaceous–Palaeocene (~66 Ma) flood-basalt eruptions through fissures as India drifted over the Réunion hotspot; repeated flows give a stepped 'trap' topography; thickness up to ~2 km in the Western Ghats.\n- Significance: mesas and buttes (Mahabaleshwar, Panchgani tableland); the Sahyadri scarp; black cotton soils (Vertisols, self-ploughing, moisture-retentive: cotton, soybean); groundwater in vesicular basalt; building stone. Linked to the K–Pg extinction debate. Geo-heritage (Tentative List 2025).\n\n**(c) Intraplate quakes**\n- Causes: reactivation of old faults and rifts (Narmada–Son lineament, Godavari and Mahanadi grabens) under the ridge-push stress of the Indian plate; the Koyna reservoir (reservoir-induced seismicity, 1967); Latur 1993 (M6.3, about 10,000 dead in a 'stable' zone); Jabalpur 1997; Bhuj 2001 (Kutch rift, M7.7).\n- 2026: Hingoli M4.2 (Jul). Lesson: Zone III in the peninsula is not 'safe'; building codes are needed.\n\n**(d) Geothermal**\n- Provinces: the Himalaya (Puga and Chumathang in Ladakh; Manikaran in HP), Sohana (Haryana), the West Coast (Konkan hot springs), Cambay graben, the Son–Narmada–Tapi rift (Tattapani, Chhattisgarh), the Godavari basin, the Mahanadi. About 340 hot springs (GSI).\n- Potential: about 10 GW (estimated) for power and direct use (space heating in Ladakh, greenhouses).\n- Status: ONGC's pilot at Puga; constraints are remoteness, high drilling costs, low-enthalpy resources and no policy framework.",
+     "why": "**Map.** The list is half news and half atlas classics, with no overlap with Set A or with any 2019–26 map item.\n- **In news (5):** Baratang (mud volcanoes, Tentative List Oct 2026), Sukhna Lake (102nd Ramsar site, Oct 2026), Gandhi Sagar WLS (second cheetah site), Wular (the Jhelum, in the Indus Waters Treaty context), Erra Matti Dibbalu (geo-heritage, Tentative List 2025).\n- **Static (5):** Jaduguda (uranium), Majuli (river island), Pulicat (lagoon), Khetri (copper), Kudremukh (iron ore and NP).\n\n**(b)–(d).** Rock systems are now a regular Q1 10-marker: Gondwana 2023, Shiwalik 2024, Cuddapah/Dharwar 2026. The Deccan Traps were added to the Tentative List in Sept 2025.\n- **(c)** Intraplate quakes continue: Hingoli (Marathwada) M4.2 in Jul 2026.\n- **(d)** Energy is asked every year. ONGC's geothermal pilot at Puga (Ladakh) is in the news.",
+     "related_pyq": [
+      "2026 Q1(b): Cuddapah and Dharwar rock systems",
+      "2023 Q1(b): Gondwana system of rocks",
+      "2024 Q1(b): formation of Shiwalik",
+      "2020 Q7(a): seismic zones of India",
+      "2022 Q2(b): non-conventional energy"
+     ],
+     "sources": [
+      "https://www.insightsonindia.com/2026/10/21/3-new-addition-to-the-unesco-world-heritage-tentative-list/",
+      "https://www.newsonair.gov.in/indias-unesco-tentative-list-grows-to-69-with-seven-new-natural-sites",
+      "https://indianmasterminds.com/news/india-ramsar-sites-103-wetlands-2026-246612/",
+      "https://newsonair.gov.in/indias-cheetah-population-rises-to-52-four-years-after-reintroduction/",
+      "https://en.wikipedia.org/wiki/List_of_earthquakes_in_2026"
+     ]
+    },
+    {
+     "no": 2,
+     "text": "",
+     "marks": 50,
+     "subparts": [
+      {
+       "label": "(a)",
+       "text": "Census 2027 will be India's first digital census and the first since 1931 to enumerate caste. Discuss its significance for understanding the population geography of India, especially migration, urbanisation and the regional distribution of social groups.",
+       "marks": 20
+      },
+      {
+       "label": "(b)",
+       "text": "Critically examine the controversy over the revision of India's seismic zonation map in 2025–26. What are the geographical bases of seismic zoning in India?",
+       "marks": 15
+      },
+      {
+       "label": "(c)",
+       "text": "Assess the hydrological, seismic and strategic implications of China's Medog hydropower project on the Yarlung Tsangpo for India.",
+       "marks": 15
+      }
+     ],
+     "topic": "GeoP2 · Cultural Setting; Contemporary Issues; Political Aspects",
+     "confidence": "high",
+     "answer_outline": "**(a) Census 2027 (20)**\n- Design: 16th Census, 8th since Independence. Houselisting (Apr–Sep 2026) is done in all states except Manipur. Population enumeration around Feb 2027, reference date 1 Mar 2027 (1 Oct 2026 for snow-bound areas). Mobile app, self-enumeration, about 40 questions including caste, religion and migration.\n- Migration: place of last residence and duration give inter-state flows, circular migration (Bihar and UP to Punjab, Gujarat, Kerala) and urban-ward migration. The 16-year gap since 2011 has hidden post-COVID changes.\n- Urbanisation: census towns vs statutory towns; peri-urban growth; the 'degree of urbanisation' debate. India's official 31% (2011) undercounts functional urbanisation.\n- Social groups: the first full caste mapping since 1931. Regional concentration of OBCs, SCs and STs; inputs to sub-categorisation and delimitation.\n- Others: sex ratio, ageing, disability, housing amenities and GIS-enabled small-area data. Concerns: data integrity, privacy, conflict areas (Manipur), politicisation of caste.\n- Draw a map: e.g., inter-state migration streams.\n\n**(b) Seismic zoning (15)**\n- Bases: tectonics (Himalayan thrusts, the Indo-Burman arc, the Kutch rift, peninsular lineaments), the historical earthquake catalogue, soil and site amplification (alluvial basins such as the Indo-Gangetic Plain and the Bengal basin).\n- The current IS 1893:2016 has Zones II–V. Zone V covers the NE, J&K, HP, Uttarakhand, Kutch, north Bihar and the A&N Islands.\n- 2025 revision: probabilistic (PSHA) zoning with a new Zone VI covering the whole Himalayan arc; about 61% of the area moderate-to-high hazard. Withdrawn by gazette on 3 Mar 2026 because of cost increases (20%+ for housing, up to 50% for infrastructure), feasibility and consultation complaints.\n- Assessment: science vs affordability. Suggest a phased adoption, microzonation of cities, retrofitting incentives, and seismic-gap awareness in the central Himalaya. Draw a zone map.\n\n**(c) Medog (15)**\n- Facts: about 60 GW in Nyingchi; it uses the ~2,000 m drop at the Great Bend around Namcha Barwa through tunnels; operation targeted around 2033; an active Paizhen fault reported under the site (2026).\n- Hydrological: run-of-river with diversion, so flows will change in the lean season; sediment trapping affects the Brahmaputra floodplain and delta fertility; flood-release risk; lack of data-sharing (India is the lower riparian).\n- Seismic: the eastern syntaxis; the 1950 Assam–Tibet M8.6 earthquake; landslide-dam and GLOF hazards.\n- Strategic: leverage over water, Arunachal claims, infrastructure along the LAC. India's response: the 11 GW Siang Upper Multipurpose Project (NHPC, at pre-feasibility) as a buffer reservoir; local Adi opposition (Parong, Beging); diplomacy (expert-level mechanism). Draw a sketch map of the bend.",
+     "why": "- **(a)** Census years are always examined. Population questions come every year in Paper II (TFR 2022, dividend 2023, migration 2024, SC/ST distribution 2025, fertility 2026). Census 2027: the population enumeration reference date is 1 Mar 2027, it is the first digital and self-enumerated census, and it records caste as open-text jati.\n- **(b)** Seismic zones were asked in 2020 Q7a. BIS issued IS 1893:2025, with a new Zone VI covering the Himalayan arc, then withdrew it on 3 Mar 2026: a ready contemporary-issue question.\n- **(c)** Construction of the ~60 GW Medog project began on 19 Jul 2025. India's counter is the Siang Upper Multipurpose Project, with protests by the Adi community. Transboundary rivers were asked in 2022 (riparian disputes) and 2024 (water conflicts).",
+     "related_pyq": [
+      "2025 Q3(a): distribution of SC and ST population",
+      "2024 Q4(a): migration and regional disparities",
+      "2020 Q7(a): seismic zones and interventions",
+      "2021 Q2(c): river linking challenges",
+      "2022 Q3(b): water sharing disputes"
+     ],
+     "sources": [
+      "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-scheme-of-conduct-of-census-of-india-2027",
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2257366&reg=48&lang=2",
+      "https://theprint.in/india/union-census-2027-cabinet-clears-rs-11718-cr-budget-caste-to-be-recorded-for-the-first-time/2804421",
+      "https://www.insightsonindia.com/2025/11/29/india-revised-earthquake-design-code-2025/",
+      "https://visionias.in/current-affairs/upsc-daily-news-summary/article/2026-03-07/the-economic-times/environment/bis-revokes-new-seismic-map-with-high-risk-zone-vi",
+      "https://sandrp.in/2026/11/13/the-riskiest-place-to-dam-a-river-medog-sump-and-the-untamed-yarlung-tsangpo-gorge/",
+      "https://www.aljazeera.com/gallery/2025/9/30/tribesmen-in-indias-northeast-protest-mega-dam-plan-to-counter-china"
+     ]
+    },
+    {
+     "no": 3,
+     "text": "",
+     "marks": 50,
+     "subparts": [
+      {
+       "label": "(a)",
+       "text": "The gap between the irrigation potential created and the potential utilised is a major weakness of Indian agriculture. Analyse its regional dimensions and examine the measures to bridge it.",
+       "marks": 20
+      },
+      {
+       "label": "(b)",
+       "text": "Examine the locational factors behind the emerging semiconductor and electronics manufacturing clusters in India.",
+       "marks": 15
+      },
+      {
+       "label": "(c)",
+       "text": "India has crossed 300 GW of non-fossil power capacity. Discuss the spatial pattern of renewable energy development and the geographical constraints on its expansion.",
+       "marks": 15
+      }
+     ],
+     "topic": "GeoP2 · Agriculture; Industry; Resources",
+     "confidence": "high",
+     "answer_outline": "**(a) Irrigation gap (20)**\n- Concept: potential created (dams and canals completed) vs utilised (actually irrigated). The gap is large in major and medium projects.\n- Regional dimensions: high utilisation in Punjab, Haryana and western UP (tubewells); large gaps in Maharashtra, Karnataka, MP, Odisha and Bihar (incomplete distributaries, field channels); tail-end deprivation; waterlogging and salinity in IGNP and Tungabhadra commands; groundwater over-use in the NW vs under-use in eastern India. Rain-fed central and peninsular India is about half the net sown area.\n- Causes: incomplete canal networks, siltation, poor operation and maintenance, inequitable distribution, low water rates, weak water-user associations.\n- Measures: AIBP and PMKSY (Har Khet Ko Pani; Per Drop More Crop micro-irrigation); M-CADWM (piped irrigation up to 1 ha, SCADA/IoT, water-user societies); participatory irrigation management; volumetric pricing; conjunctive use; solar pumps in the east.\n- Draw a map of irrigation intensity.\n\n**(b) Semiconductor clusters (15)**\n- Factors: incentive design (50% fiscal support under ISM); state policies (Gujarat, Assam); land and very reliable power and water (fabs need ultrapure water); skilled labour and engineering colleges; ports and airports (air cargo for chips); existing electronics ecosystems; strategic diversification away from China.\n- Clusters: Sanand–Dholera, Gujarat (Micron ATMP, producing since Feb 2026; Tata–PSMC fab); Jagiroad, Assam (Tata OSAT); NCR–Noida and Sriperumbudur–Chennai (phone assembly); Bengaluru and Hyderabad (design).\n- Constraints: water stress in Gujarat, the gases and chemicals supply chain, talent depth. Weber is less relevant; agglomeration and policy matter more. Draw a map.\n\n**(c) Renewables (15)**\n- Pattern: solar is concentrated in Rajasthan and Gujarat (insolation, cheap land; Bhadla) and also Karnataka and TN; wind in Gujarat and TN (coastal winds, Muppandal) and Karnataka; hydro in the Himalaya and NE. Rooftop solar in cities.\n- Facts: 300.50 GW non-fossil out of about 552 GW total (Aug 2026); 500 GW target by 2030.\n- Constraints: land (scrubland and commons, pastoralists); conflict with the Great Indian Bustard (overhead lines in the Thar); water for panel cleaning; transmission bottlenecks (Green Energy Corridors); storage; curtailment; DISCOM finances. Offshore wind (Gujarat and TN) and pumped storage are new frontiers.",
+     "why": "- **(a)** Irrigation is a core agriculture line, asked only obliquely (canal monocropping 2020, CAD 2021 and 2023). The Modernisation of Command Area Development and Water Management (M-CADWM) sub-scheme of PMKSY (Apr 2025) and a national CADWM plan from 2026 are new hooks, and the deficient 2026 monsoon raises the stakes.\n- **(b)** Industry was the top unit in 2026 (65 marks, supply-chain framing). Micron's Sanand ATMP began commercial production in Feb 2026; the Dholera fab and Jagiroad OSAT were approved under ISM.\n- **(c)** Energy is asked every year. Non-fossil capacity reached 300.50 GW on 9 Aug 2026 (solar 164.59 GW, wind 58.14 GW).",
+     "related_pyq": [
+      "2023 Q7(c): Indira Gandhi Canal command area",
+      "2021 Q8(b): Command Area Development Programme",
+      "2020 Q5(c): canal irrigation and monocropping",
+      "2026 Q4(a): automobile clusters",
+      "2021 Q3(a): solar energy"
+     ],
+     "sources": [
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2120360",
+      "https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-micron-technologys-semiconductor-assembly-test-and-packaging-atmp-facility-in-sanandgujarat/",
+      "https://ddindia.co.in/2026/08/india-crosses-300-gw-non-fossil-fuel-power-capacity-achieves-over-60-of-2030-target/"
+     ]
+    },
+    {
+     "no": 4,
+     "text": "",
+     "marks": 50,
+     "subparts": [
+      {
+       "label": "(a)",
+       "text": "Examine the emerging hierarchy of seaports in India with reference to Vadhavan, Vizhinjam and Galathea Bay. Discuss the role of port–hinterland linkages in regional development.",
+       "marks": 20
+      },
+      {
+       "label": "(b)",
+       "text": "Urban flooding has become an annual phenomenon in Indian metropolitan cities. Analyse its causes and suggest measures for its management.",
+       "marks": 15
+      },
+      {
+       "label": "(c)",
+       "text": "Assess the significance of border area development programmes for the security and development of India's frontier regions.",
+       "marks": 15
+      }
+     ],
+     "topic": "GeoP2 · Transport, Communication & Trade; Contemporary Issues; Regional Development & Planning",
+     "confidence": "medium",
+     "answer_outline": "**(a) Ports (20)**\n- Hierarchy: 12 major ports (Vadhavan is being built by one of them, JNPA) plus about 200 non-major ports; Gujarat's private ports (Mundra) lead the non-majors. The shift to deep-draft hub ports.\n- Vizhinjam (Thiruvananthapuram): about 24 m natural draft, ~10 nautical miles from the east–west shipping route; cuts dependence on Colombo, Singapore and Salalah for transshipment.\n- Vadhavan (Palghar): about 20 m depth, offshore on reclaimed land, built for ~24,000 TEU ships; JNPA 74% and Maharashtra Maritime Board 26%.\n- Galathea Bay (Great Nicobar): an international transshipment terminal near the Six Degree Channel and Malacca; strategic; concerns over the Shompen, leatherback turtles and Zone V.\n- Hinterland: DFCs, the Delhi–Mumbai Expressway, Gati Shakti, multimodal logistics parks, coastal shipping, inland waterways. Ports as growth poles (Perroux): port-led industrialisation (Sagarmala coastal economic zones), with risks to fishers and ecology. Draw a map.\n\n**(b) Urban floods (15)**\n- Causes: extreme short-duration rain (climate change); loss of lakes and wetlands (Bengaluru's tanks, Chennai's Pallikaranai); encroachment on drains and floodplains; impervious surfaces; undersized, clogged drains; tidal backflow (Mumbai); poor dam-release coordination (Chennai 2015).\n- Pluvial vs fluvial flooding. Measures: urban flood guidelines (NDMA 2010), drain master plans, restoring blue-green infrastructure, the sponge-city approach, DEM-based early warning (Mumbai's iFLOWS), zoning, Urban Disaster Management Authorities.\n\n**(c) Border area development (15)**\n- Challenges of border regions: remoteness, terrain, out-migration ('ghost villages' in Uttarakhand), insurgency, infiltration, smuggling, cross-border influence (China's xiaokang villages).\n- Programmes: BADP (1986–87), Vibrant Villages Programme (2023) for the northern border; border roads (BRO; the Sela and Atal tunnels); 4G connectivity; fencing on the Bangladesh border; Land Ports Authority; tourism (Kibithu, Mana).\n- Assessment: infrastructure gains vs weak livelihoods; the need for local participation and environmental care in the Himalaya. Security–development nexus.",
+     "why": "- **(a)** Ports were asked in 2022 (west coast), 2024 (seaports and regional development) and 2025 (Sagarmala). New projects: Vizhinjam (inaugurated May 2025, India's first deep-water transshipment port), Vadhavan (20 m depth) and Galathea Bay (transshipment terminal; NGT upheld clearances).\n- **(b)** Urban floods (Bengaluru, Mumbai, Gurugram, Delhi) recur; the closest past question is 2022 flash floods.\n- **(c)** Border area development was asked in 2020 Q4a (a 7-year gap fits the cycle). Boundaries came in 2025 and 2026. Vibrant Villages and the post-2020 China border make it live.",
+     "related_pyq": [
+      "2025 Q6(b): Sagarmala project",
+      "2024 Q5(e): seaports and regional development",
+      "2022 Q5(c): new ports on the west coast",
+      "2022 Q4(c): extreme rainfall and flash floods",
+      "2020 Q4(a): border area development"
+     ],
+     "sources": [
+      "https://en.wikipedia.org/wiki/Vadhavan_Port",
+      "https://en.wikipedia.org/wiki/Vizhinjam_International_Seaport",
+      "https://en.wikipedia.org/wiki/Great_Nicobar_Island_Development_Project"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SECTION B",
+   "questions": [
+    {
+     "no": 5,
+     "text": "Answer the following questions in about 150 words each : 10×5=50",
+     "marks": 50,
+     "subparts": [
+      {
+       "label": "(a)",
+       "text": "Examine how the Provisions of the Panchayats (Extension to Scheduled Areas) Act, 1996 strengthens self-governance in the tribal areas of India.",
+       "marks": 10,
+       "words": 150
+      },
+      {
+       "label": "(b)",
+       "text": "The expiry of the Ganga Water Treaty in December 2026 is a test of India's neighbourhood policy. Discuss its hydrological and political dimensions.",
+       "marks": 10,
+       "words": 150
+      },
+      {
+       "label": "(c)",
+       "text": "Explain the regional pattern of the sex ratio at birth in India.",
+       "marks": 10,
+       "words": 150
+      },
+      {
+       "label": "(d)",
+       "text": "Why does India remain dependent on imports of pulses? Discuss the regional potential for raising pulse production.",
+       "marks": 10,
+       "words": 150
+      },
+      {
+       "label": "(e)",
+       "text": "Distinguish between census towns and statutory towns. What are the implications of this distinction for urban planning in India?",
+       "marks": 10,
+       "words": 150
+      }
+     ],
+     "topic": "GeoP2 · Regional Development & Planning; Political Aspects; Cultural Setting; Agriculture; Settlements",
+     "confidence": "high",
+     "answer_outline": "**(a) PESA**\n- Extends Part IX to Fifth Schedule areas in 10 states. Gram Sabha powers: approval of plans, identification of beneficiaries, ownership of minor forest produce, consultation before land acquisition, control over minor minerals, prohibition of liquor, money-lending and village markets.\n- Assessment: only some states framed rules (Maharashtra, Gujarat, Jharkhand late); conflicts with forest and mining laws; Niyamgiri (2013) as a model of Gram Sabha consent. Link with FRA 2006 and the 2025 committee recommendations.\n\n**(b) Ganga Treaty**\n- 30-year treaty (Dec 1996), lean-season sharing at Farakka (1 Jan–31 May) in 10-day blocks; 50:50 below 70,000 cusecs; guaranteed 35,000 cusecs in alternate blocks from 11 Mar to 10 May; no guarantee clause.\n- Hydrological: falling lean-season flows (climate, upstream use in UP and Bihar), salinity in the Sundarbans and Hooghly, Kolkata port siltation, Bihar's flooding and opposition.\n- Political: the BNP government in Bangladesh (2026), Teesta linkage, China's interest. Renewal with a guarantee clause and basin-wide cooperation (including Nepal storage) is the way forward.\n\n**(c) SRB**\n- SRB 918 (SRS 2022-24); the natural level is about 943–952. High: Chhattisgarh (978), Kerala, the tribal and NE states. Low: Uttarakhand (872), Haryana, Punjab, Rajasthan, Delhi, Gujarat, Maharashtra.\n- Explanations: son preference with small families (the 'squeeze'), sex-selective technology in prosperous north-western states, dowry and patrilocality vs matrilineal or tribal norms and women's autonomy in the south and NE. Draw a map.\n- PCPNDT Act, Beti Bachao Beti Padhao.\n\n**(d) Pulses**\n- Dependence: production of about 24 MT (2023-24) falls short of demand, so India imports tur, urad and masoor (Myanmar, Mozambique, Canada, Australia). Pulses are rain-fed, low-yield and risky; MSP and procurement favour rice and wheat.\n- Regional potential: MP, Rajasthan, Maharashtra, UP and Karnataka (major belts); eastern rice-fallows (about 11 million ha in Odisha, Chhattisgarh, Jharkhand, Bihar, WB) for lentil and chickpea; summer moong in the Indo-Gangetic Plain.\n- Mission (Oct 2025): ₹11,440 crore; target 350 lakh t by 2030-31; assured procurement of tur, urad and masoor through NAFED and NCCF.\n\n**(e) Census vs statutory towns**\n- Statutory: notified with a municipality, corporation, cantonment or nagar panchayat. Census town: population ≥5,000, density ≥400/sq km, ≥75% of male main workers in non-farm work, but governed as a village.\n- 2011: of the 2,576 new census towns, only 175 were later notified as statutory towns; census towns drove a large share of urban growth.\n- Implications: no urban local body, so no urban planning, building bylaws or municipal finance; services lag; 'subaltern urbanisation' (Denis); under-counting of urbanisation. The 2026 committee suggested treating them as 'transitional areas' under Art. 243Q.",
+     "why": "- **(a)** Panchayati Raj comes almost every year. PESA appears in the 2025 committee recommendations (Gram Sabha consent on land acquisition aligned with PESA and FRA).\n- **(b)** The Ganga Treaty (1996) expires on 12 Dec 2026, and renewal was not on the agenda of the Nov 2026 Dhaka talks. India–Bangladesh was asked in 2026 Q6c.\n- **(c)** SRS 2022-24 puts the SRB at 918 (Chhattisgarh highest at 978, Uttarakhand lowest at 872). The sex ratio was asked in 2025 Q6c, so a short SRB variant fits.\n- **(d)** The Mission for Aatmanirbharta in Pulses was approved in Oct 2025.\n- **(e)** A parliamentary committee (Oct 2026) urged treating census towns as transitional areas; only 175 of 2,576 new census towns of 2011 were notified as statutory towns.",
+     "related_pyq": [
+      "2026 Q5(c): PRIs and women's empowerment",
+      "2026 Q6(c): India–Bangladesh boundary",
+      "2025 Q6(c): sex ratio and child sex ratio",
+      "2020 Q3(b): oilseeds",
+      "2025 Q5(a): rural–urban fringe"
+     ],
+     "sources": [
+      "https://www.waterdiplomat.org/story/2026/04/ganges-treaty-renewal-negotiating-water-sharing-under-climate-stress",
+      "https://theprint.in/diplomacy/exclusive-clock-ticking-on-ganga-water-treaty-indian-delegation-heads-to-dhaka-but-renewal-not-on-agenda/3101531/",
+      "https://visionias.in/current-affairs/news-today/2026-05-22/society/sample-registration-system-srs-statistical-report-2024-released",
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2173547&reg=48&lang=2",
+      "https://prsindia.org/policy/monthly-policy-review/october-2026"
+     ]
+    },
+    {
+     "no": 6,
+     "text": "",
+     "marks": 50,
+     "subparts": [
+      {
+       "label": "(a)",
+       "text": "Examine the physiographic basis and the outstanding issues of the India–China boundary in its western, middle and eastern sectors.",
+       "marks": 20
+      },
+      {
+       "label": "(b)",
+       "text": "Population ageing in India is regionally uneven. Analyse its spatial pattern and the challenges it poses for the southern states.",
+       "marks": 15
+      },
+      {
+       "label": "(c)",
+       "text": "Discuss the factors influencing the location of the cement industry in India. How will carbon-intensity targets affect the industry?",
+       "marks": 15
+      }
+     ],
+     "topic": "GeoP2 · Political Aspects; Cultural Setting; Industry",
+     "confidence": "medium",
+     "answer_outline": "**(a) India–China boundary (20)**\n- Western sector (Ladakh–Aksai Chin): the Karakoram and Kunlun ranges; a high cold desert; China's road through Aksai Chin (1950s); flashpoints such as Galwan, Depsang, Pangong Tso and Demchok; buffer zones after 2020. China's He'an and Hekang counties (objected to by India).\n- Middle sector (HP–Uttarakhand): a relatively settled watershed line; passes such as Shipki La, Mana, Niti and Lipulekh (also disputed by Nepal); pilgrim and trade routes resumed in 2025.\n- Eastern sector (Arunachal): the McMahon Line (1914 Simla), based on the watershed of the Himalayan crest; Tawang; China calls the area 'Zangnan'; Medog and the Great Bend. Sikkim's boundary is settled (1890 convention) but Doklam lies at the trijunction with Bhutan.\n- Geographical bases: watershed vs customary limits; inaccessible terrain makes demarcation hard; no agreed LAC map. Way forward: Special Representatives talks, CBMs, infrastructure (roads, Vibrant Villages). Draw a sketch map of the three sectors.\n\n**(b) Ageing (15)**\n- Pattern: highest elderly share in Kerala, TN, HP, Punjab, AP and Goa (early fertility decline, high life expectancy, youth out-migration). Lowest in Bihar, UP, Jharkhand, Meghalaya. The national 60+ share is ~10%.\n- Southern challenges: a rising old-age dependency ratio, the feminisation of ageing (widows), elderly living alone in Kerala, pension and health costs, labour shortages filled by migrants from the north, and delimitation anxieties.\n- Responses: NPHCE, the Ayushman Bharat cover for 70+, the Maintenance and Welfare of Parents and Senior Citizens Act, the silver economy, a geriatric workforce. Draw a map of state ageing indices.\n\n**(c) Cement (15)**\n- Location: raw-material oriented (limestone, a weight-losing input, gypsum, coal). Clusters: the Satna–Katni–Rewa belt (MP), Chandrapur (Maharashtra), Chittorgarh–Nimbahera (Rajasthan), Gulbarga (Karnataka), Nalgonda (Telangana), Raipur–Bilaspur (Chhattisgarh), Gujarat's coastal belt. Grinding units sit near markets and ports (split location). Use fly ash and slag from power and steel plants.\n- India is the 2nd-largest producer.\n- Carbon: process CO2 from calcination plus fuel. CCTS GHG-intensity targets, the EU CBAM (cement covered), clinker substitution (PPC/PSC), alternative fuels, waste-heat recovery, CCUS (Budget 2026 scheme for steel and cement). These favour sites near fly-ash or slag sources and ports. Draw a map.",
+     "why": "- **(a)** International boundaries were asked in 2025 (general) and 2026 (Bangladesh). China is the largest unasked boundary. The 2025–26 thaw (Kailash Mansarovar Yatra resumed via Lipulekh and Nathu La; BRICS) coexists with irritants (new counties covering Aksai Chin; Medog).\n- **(b)** Ageing has been asked repeatedly in Paper I (2019, 2021, 2025), never in Paper II. The 60+ population is about 9.7% (SRS 2023). The southern states have the oldest age structures; the UNFPA 2026 report contrasts the youth bulge with ageing in the south.\n- **(c)** Cement is a classic industry never asked. India's Carbon Credit Trading Scheme set legally binding GHG-intensity targets for cement and three other sectors (Oct 2025).",
+     "related_pyq": [
+      "2026 Q6(c): India–Bangladesh boundary issues",
+      "2025 Q8(c): international boundaries",
+      "2020 Q4(a): border area development",
+      "2024 Q6(b): sex and age structure",
+      "2022 Q7(a): industrial complexes of Western India"
+     ],
+     "sources": [
+      "https://en.wikipedia.org/wiki/China%E2%80%93India_relations",
+      "https://theprint.in/india/over-one-fourth-of-indias-population-aged-10-24-years-unfpa/3103573/",
+      "https://www.economicdiplomacy.in/post/india-uk-ceta-first-three-months"
+     ]
+    },
+    {
+     "no": 7,
+     "text": "",
+     "marks": 50,
+     "subparts": [
+      {
+       "label": "(a)",
+       "text": "Critically examine the effectiveness of Environmental Impact Assessment (EIA) in India with reference to large infrastructure projects in ecologically fragile regions.",
+       "marks": 20
+      },
+      {
+       "label": "(b)",
+       "text": "Discuss the rationale and the geographical concerns of inter-basin water transfer projects in India, with reference to the Ken–Betwa and the Parbati–Kalisindh–Chambal projects.",
+       "marks": 15
+      },
+      {
+       "label": "(c)",
+       "text": "Assess the significance of Chabahar and the International North–South Transport Corridor for India's connectivity with Central Asia and Eurasia.",
+       "marks": 15
+      }
+     ],
+     "topic": "GeoP2 · Contemporary Issues; Resources; Transport, Communication & Trade",
+     "confidence": "medium",
+     "answer_outline": "**(a) EIA (20)**\n- Framework: EP Act 1986; EIA Notifications 1994 and 2006 (Category A/B; screening, scoping, public hearing, appraisal); draft EIA 2020; compliance monitoring.\n- Weaknesses: project-by-project rather than cumulative or basin-level assessment (Himalayan hydropower on the Teesta and Alaknanda); consultant-prepared, copy-paste reports; weak public hearings; post-facto clearances; exemptions (strategic or linear projects, border roads); poor monitoring; no carrying-capacity studies.\n- Cases: the Great Nicobar project (forest diversion, Shompen, Zone V; NGT upheld clearances); Char Dham roads; Ken–Betwa (Panna Tiger Reserve); coal mining in Hasdeo Arand; the Aravalli definition dispute.\n- Way forward: strategic and cumulative EIA, an independent appraisal authority, Gram Sabha consent (FRA and PESA), GIS-based baselines, post-project audits. Use a flow diagram.\n\n**(b) Inter-basin transfer (15)**\n- Rationale: the spatial mismatch between surplus basins (Brahmaputra, Mahanadi, Godavari) and deficit regions (Bundelkhand, the Deccan, Rajasthan); the National Perspective Plan (1980; Himalayan and peninsular components; 30 links).\n- Ken–Betwa: the Daudhan dam on the Ken, a link canal to the Betwa, irrigation of the drought-prone Bundelkhand, submergence of part of Panna Tiger Reserve. PKC–ERCP: the Parbati and Kalisindh (Chambal tributaries) feed eastern Rajasthan's drinking water and irrigation.\n- Concerns: is 'surplus' real when the monsoon is variable (2026 deficit); ecological flows; biodiversity (vultures and tigers at Panna; gharial in the Chambal); displacement; sediment and delta starvation; cost and evaporation; inter-state disputes; seismicity. Alternatives: watershed and tank revival, demand management. Draw a sketch map.\n\n**(c) Chabahar and INSTC (15)**\n- Geography: Chabahar is on the Gulf of Oman (Sistan-Baluchestan), outside the Strait of Hormuz, about 170 km from Gwadar. India Ports Global runs the Shahid Beheshti terminal (10-year contract, 2024). INSTC: Mumbai → Bandar Abbas/Chabahar → Caspian/Iran rail → Russia, about 7,200 km, shorter than Suez.\n- Significance: bypasses Pakistan; access to Afghanistan and Central Asia (Heartland); trade with Russia; a counter to the CPEC.\n- Constraints: US sanctions (waiver revoked Sep 2025, then a 6-month waiver), the 2026 Iran war and strikes, incomplete rail links (Chabahar–Zahedan), Afghan instability. Draw a map.",
+     "why": "- **(a)** EIA is a syllabus line ('Environmental Impact Assessment') never asked. 2025–26 news: the NGT upheld the Great Nicobar clearances; the ex post facto clearance judgment was recalled; the 7th draft of the Western Ghats ESA (Jul 2026); the Aravalli definition case.\n- **(b)** River linking was asked in 2019 Q6a and 2021 Q2c (a 6-year cycle points to 2027). Ken–Betwa construction is under way (Panna Tiger Reserve submergence) and PKC–ERCP covers eastern Rajasthan.\n- **(c)** Chabahar lost its US sanctions waiver from 29 Sep 2025, got a 6-month conditional waiver, and the port area was reportedly struck in the 2026 war. Connectivity to Central Asia is a classic political-geography item (Heartland access).",
+     "related_pyq": [
+      "2023 Q2(a): solid waste in metropolitan regions",
+      "2021 Q2(c): ecological and economic challenges of river linking",
+      "2019 Q6(a): intra-basin linkages of rivers",
+      "2026 Q3(b): maritime choke-points",
+      "2020 Q8(b): India's interests in the South China Sea"
+     ],
+     "sources": [
+      "https://en.wikipedia.org/wiki/Great_Nicobar_Island_Development_Project",
+      "https://www.etvbharat.com/en/international/chabahar-port-retains-strategic-value-for-india-despite-us-sanctions-and-airstrikes-enn26071706330",
+      "https://www.tribuneindia.com/news/world/us-revokes-sanctions-waiver-for-irans-chabahar-port-effective-september-29"
+     ]
+    },
+    {
+     "no": 8,
+     "text": "",
+     "marks": 50,
+     "subparts": [
+      {
+       "label": "(a)",
+       "text": "Trace the evolution of regional planning in India from the Five-Year Plans to the NITI Aayog era. How have district- and block-level programmes changed the approach to backward area development?",
+       "marks": 20
+      },
+      {
+       "label": "(b)",
+       "text": "Explain J. C. Weaver's crop-combination method and identify the major crop-combination regions of India.",
+       "marks": 15
+      },
+      {
+       "label": "(c)",
+       "text": "Discuss the role of industrial and transport corridors such as the Delhi–Mumbai Industrial Corridor in shaping the pattern of urbanisation in India.",
+       "marks": 15
+      }
+     ],
+     "topic": "GeoP2 · Regional Development & Planning; Agriculture; Settlements",
+     "confidence": "medium",
+     "answer_outline": "**(a) Regional planning evolution (20)**\n- Plan phases: 1st–2nd Plans (sectoral; river-valley projects such as the DVC, Bhakra; steel towns as growth poles); 3rd–5th (backward areas, the Gadgil formula, target-area programmes: DPAP 1973, CAD 1974, Hill Area and Tribal Sub-Plans, the Minimum Needs Programme); 6th–7th (IRDP, DDP, block-level planning: the Dantwala Committee, M. L. Dantwala 1978); 73rd and 74th Amendments with District Planning Committees (1992); 10th–11th (BRGF 2007).\n- NITI Aayog (2015): cooperative and competitive federalism; the end of plan grants; the Aspirational Districts Programme (2018, 112 districts, 49 indicators); Aspirational Blocks (2023, 500 blocks); PM Dhan-Dhaanya Krishi Yojana (2025, 100 districts on productivity, cropping intensity and credit); Gati Shakti GIS planning.\n- Change: from allocation to outcomes; data dashboards and ranking ('champions of change'); convergence, not new money. Critique: weak DPCs, centralisation, neglect of spatial (regional) planning, an indicator-chasing risk. Draw a timeline chart.\n\n**(b) Weaver's method (15)**\n- Weaver (1954, US Midwest): compare the actual percentage of cropped area of the leading crops with theoretical curves (monoculture 100%; two crops 50–50; three crops 33.3% each…), compute the variance (Σd²/n) for each combination, and choose the one with the lowest variance.\n- Modifications: Doi (Σd² only), Rafiullah's maximum-deviation method, Thomas's. Worked example for a district.\n- Indian regions: rice monoculture (coastal Kerala, Assam, coastal Odisha); wheat–rice (Punjab, Haryana); wheat–gram–jowar (MP, Bundelkhand); jowar–bajra–cotton (Maharashtra, Gujarat); rice–ragi–jowar (Karnataka); multi-crop combinations in the irrigated Ganga plain. Draw a map.\n\n**(c) Corridors and urbanisation (15)**\n- DMIC (about 1,500 km along the Western DFC): nodes such as Dholera, Shendra–Bidkin (AURIC), Greater Noida and Vikram Udyogpuri; smart industrial cities. Other corridors: Chennai–Bengaluru, Amritsar–Kolkata, East Coast (Vizag–Chennai), Bengaluru–Mumbai.\n- Effects: linear urbanisation, new towns, peri-urban land conversion, census towns along highways, the decline of older industrial towns; growth-pole spread vs backwash; land conflicts (farmers); water.\n- Budget 2026: City Economic Regions and the Dankuni–Surat DFC. Theory: Friedmann core–periphery; corridor development (Whebell's corridor theory). Draw a sketch map of DMIC nodes.",
+     "why": "- **(a)** 'Five-Year Plans' and 'multi-level planning' are syllabus lines never asked as such. Regional development questions recur (ADP 2022, regional disparity 2024). The convergence model (Aspirational Districts 2018, Aspirational Blocks 2023, PM Dhan-Dhaanya Krishi Yojana in 100 districts from 2025) is the new paradigm.\n- **(b)** Agricultural regionalisation is Paper II's most repeated big theme (2019, 2022, 2026), but always via agro-climatic or agro-ecological regions. Weaver's crop-combination method is the classic technique, and fits the 2026 return of measurement methods.\n- **(c)** Industrial corridors were asked in 2021 Q7b, urban sprawl in 2022 Q7c. Budget 2026's City Economic Regions and the Dankuni–Surat DFC renew the corridor–urbanisation link.",
+     "related_pyq": [
+      "2022 Q6(a): persistence of regional disparity and ADP",
+      "2019 Q7(c): incentive programmes for regional imbalance",
+      "2022 Q8(a): macro-agricultural regionalisation",
+      "2021 Q7(b): industrial corridors; Bengaluru–Mumbai",
+      "2022 Q7(c): drivers of urban sprawl"
+     ],
+     "sources": [
+      "https://www.business-standard.com/industry/agriculture/cabinet-approves-pmddky-to-boost-agriculture-in-100-districts-125071600985_1.html",
+      "https://www.drishtiias.com/daily-updates/daily-news-analysis/union-budget-2026-27"
+     ]
+    }
+   ]
+  }
+ ]
+}

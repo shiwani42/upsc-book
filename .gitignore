@@ -1,0 +1,49 @@
+# Locally sourced originals are linked from the manifests and catalogs.
+*.pdf
+
+# Video and media-editing source/output.
+/video/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+
+# Generated website and Vercel deployment staging.
+/site/
+/deploy/*
+!/deploy/.gitignore
+!/deploy/.vercelignore
+.vercel/
+
+# Environment variables and credentials.
+.env
+.env.*
+!.env.example
+
+# Python caches and virtual environments.
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Logs, temporary files, and build caches.
+*.log
+.cache/
+.tmp/
+temp/
+tmp/
+.parcel-cache/
+.turbo/
+coverage/
+dist/
+build/
+
+# OS and editor files.
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo

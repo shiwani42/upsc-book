@@ -1,0 +1,401 @@
+{
+ "exam": "mains",
+ "paper": "GS2",
+ "set": "B",
+ "order": 31,
+ "title": "Mains 2027 · GS II · Set B",
+ "description": "Second predicted GS Paper II for CSE Mains 2027, covering ideas not in Set A: 20 questions with answer outlines and reasoning.",
+ "code": "PREDICTED SET B · CSE (M) 2027",
+ "paper_title": "General Studies Paper II",
+ "subtitle": "Civil Services (Main) Examination, 2027 · Predicted",
+ "time": "Three Hours",
+ "max_marks": 250,
+ "instructions": [
+  "There are **TWENTY** questions printed both in **HINDI** and in **ENGLISH**.",
+  "**All** questions are compulsory.",
+  "The number of marks carried by a question/part is indicated against it.",
+  "Answers must be written in the medium authorized in the Admission Certificate which must be stated clearly on the cover of this Question-cum-Answer (QCA) Booklet in the space provided. No marks will be given for answers written in a medium other than the authorized one.",
+  "Answers to Questions No. **1** to **10** should be in 150 words, whereas answers to Questions No. **11** to **20** should be in 250 words.",
+  "Word limit in questions should be adhered to.",
+  "Any page or portion of the page left blank in the Question-cum-Answer (QCA) Booklet must be clearly struck off."
+ ],
+ "sections": [
+  {
+   "name": "",
+   "note": "",
+   "questions": [
+    {
+     "no": 1,
+     "text": "Should Scheduled Caste status be religion-neutral? Examine the constitutional and sociological arguments in the light of the recent judicial reaffirmation of the Constitution (Scheduled Castes) Order, 1950.",
+     "marks": 10,
+     "words": 150,
+     "topic": "Constitution & Polity · Article 341 and SC status",
+     "confidence": "medium",
+     "answer_outline": "**Intro:** Under Art 341 the President notifies Scheduled Castes, and only Parliament can amend the list. Para 3 of the 1950 Order limits SC status to Hindus, Sikhs (added 1956) and Buddhists (added 1990).\n\n**Body**\n\n- **Judicial position:** *Soosai* (1985) and the 2026 reaffirmation: conversion ends SC status, and State certificates cannot override the Order.\n- **For religion-neutrality:** Caste discrimination continues after conversion (Sachar 2006; Ranganath Misra Commission 2007 recommended delinking). Arts 14, 15 and 25 suggest the State should not penalise a change of faith. The Sikh and Buddhist inclusions already break the strict \"Hindu-only\" logic.\n- **Against:** SC identity is historically tied to untouchability within the Hindu social order. Existing SCs fear their reserved share will be diluted. There are concerns about incentives to convert. Data on converts' deprivation is limited. A commission constituted in 2022 is examining the issue.\n- **Sociological reality:** Separate burial grounds and churches; endogamy and occupational stigma persist among Dalit Christians and Muslims.\n- **Related developments:** Sub-classification allowed in *Davinder Singh* (2024); Census 2027 caste enumeration can provide evidence.\n\n**Way forward:** Decide on evidence through the commission and census data; consider a separate sub-quota so existing SC shares are protected; seek a parliamentary consensus.\n\n**Conclusion:** Social justice should follow lived discrimination, while protecting the most deprived groups' share.",
+     "why": "The 2026 paper put rights-framed social justice in the Q1–Q5 slots, and asked about SC/ST commissions (2026 Q5). In Mar 2026 the SC upheld para 3 of the SC Order 1950 (conversion to Christianity ends SC status), and the issue links to Census 2027 caste data.",
+     "related_pyq": [
+      "2026 Q5: Do NCSC and NCST possess adequate enforcement powers...?",
+      "2023 Q17: Development and welfare schemes for the vulnerable, by its nature, are discriminatory in approach."
+     ],
+     "sources": [
+      "https://prsindia.org/policy/monthly-policy-review/march-2026",
+      "https://www.lawctopus.com/academike/recent-developments-by-supreme-court-of-india-the-landmark-judgements-of-2026/"
+     ]
+    },
+    {
+     "no": 2,
+     "text": "Removal of a Minister on prolonged detention rather than on conviction may strengthen probity in public life but weaken the presumption of innocence. Critically analyse the recent constitutional proposal in this regard.",
+     "marks": 10,
+     "words": 150,
+     "topic": "Executive & Judiciary · Criminalisation of politics",
+     "confidence": "medium",
+     "answer_outline": "**Intro:** Criminalisation of politics is a long-standing concern. The 130th Amendment Bill shifts the trigger for leaving office from conviction to detention.\n\n**Body**\n\n- **Proposal:** A PM, CM or Minister detained for 30 consecutive days on charges punishable with 5+ years must be removed on the 31st day. It amends Arts 75, 164 and 239AA, with companion bills for UTs and J&K.\n- **Existing law:** RPA s.8 disqualifies on conviction (2+ years). *Lily Thomas* (2013) ended the protection of sitting members. *Manoj Narula* (2014) left the choice of ministers to PM/CM discretion. *Public Interest Foundation* (2018) asked Parliament to legislate.\n- **Probity case:** Constitutional morality; governance cannot run from jail; public trust (a large share of MPs declare criminal cases, per ADR).\n- **Presumption-of-innocence case:** Arrest is an executive act and investigative agencies have low conviction rates, so the provision could be misused, especially against opposition-ruled States. Bail delays decide outcomes, which undermines Art 21 and federal balance.\n- **Design issues:** Uses detention rather than charges framed by a court; reinstatement after release; applies only to ministers, not legislators.\n\n**Way forward:** Trigger on charges framed by a competent court; fast-track courts for legislators (*Ashwini Upadhyay* directions); independent prosecution; independent oversight of arrests of constitutional functionaries.\n\n**Conclusion:** Clean politics needs fair process. The trigger must be judicial, not executive.",
+     "why": "Probity and the RPA were asked in 2019, 2020 and 2025 (corrupt practices). The Constitution (130th Amendment) Bill 2025 would remove a PM, CM or Minister detained for 30 days on serious charges, and it is with a JPC.",
+     "related_pyq": [
+      "2025 Q1: 'corrupt practices'... disproportionate assets... 'undue influence'.",
+      "2019 Q11: On what grounds a people's representative can be disqualified under the RPA, 1951?"
+     ],
+     "sources": [
+      "https://prsindia.org/sessiontrack/winter-session-2025/session-wrap"
+     ]
+    },
+    {
+     "no": 3,
+     "text": "Repeated legislative attempts to retain executive control over tribunals have met with judicial resistance. Evaluate whether the newly created National Tribunals Commission resolves the independence deficit of tribunals in India.",
+     "marks": 10,
+     "words": 150,
+     "topic": "Constitutional & Statutory Bodies · Tribunals",
+     "confidence": "medium",
+     "answer_outline": "**Intro:** Arts 323A and 323B (42nd Amendment) allowed tribunals to reduce court delays. Their independence has been contested ever since.\n\n**Body**\n\n- **Judicial line:** *L. Chandra Kumar* (1997, HC review retained); the *Madras Bar Association* series (2010–2025: tenure, eligibility, selection); *Rojer Mathew* (2019). In Nov 2025 the provisions re-enacted in the 2021 Act were struck down and a commission was ordered.\n- **NTC under the 2026 Act:** Chaired by a former SC judge or HC Chief Justice, with 2 judicial and 2 technical members, and the CJI consulted. It handles selection, performance review, complaints and the National Tribunals Data Grid. The Centre must appoint within 3 months. It covers 16 tribunals.\n- **Gains:** One body, as the SC wanted; time-bound appointments; data transparency; uniform service rules; recruitment starting 6 months before a vacancy.\n- **Remaining gaps:** Executive role in appointments and service conditions; dependence on sponsoring ministries for budgets and infrastructure; tenure length; technical members dominating; vacancies and pendency.\n- **Test:** Whether the design satisfies \"separation of powers\" and \"independence of judiciary\" as basic features.\n\n**Way forward:** An independent budget and secretariat under the Law Ministry or NTC rather than parent ministries, 5-year tenures with reappointment only on merit, judicial primacy in selection, performance audits, and rationalising tribunals where the HC is better placed.\n\n**Conclusion:** The NTC is a structural step, but independence depends on funds, tenure and appointments, not just a new body.",
+     "why": "Tribunals and ADR were asked in 2019, 2023, 2024 and 2025 (Tribunal Reforms Act 2021). The SC struck the 2021 Act again in Nov 2025 and ordered a commission, and Parliament passed the Tribunals Reforms Act 2026 creating a National Tribunals Commission, with Rules in Oct 2026.",
+     "related_pyq": [
+      "2025 Q2: Need of administrative tribunals... impact of the tribunal reforms made in 2021.",
+      "2019 Q2: The Central Administrative Tribunal... exercising its powers as an independent judicial authority."
+     ],
+     "sources": [
+      "https://prsindia.org/policy/monthly-policy-review/november-2025",
+      "https://prsindia.org/policy/monthly-policy-review/august-2026",
+      "https://prsindia.org/policy/monthly-policy-review/october-2026"
+     ]
+    },
+    {
+     "no": 4,
+     "text": "More judges or better case management? Analyse the causes of pendency in the higher judiciary in India in the light of the recent increase in the sanctioned strength of the Supreme Court.",
+     "marks": 10,
+     "words": 150,
+     "topic": "Executive & Judiciary · Judicial pendency",
+     "confidence": "low",
+     "answer_outline": "**Intro:** Under Art 124(1), Parliament fixes the SC's strength (8 in 1950, 34 in 2019, 38 in 2026), but pendency in the SC and HCs keeps rising (NJDG).\n\n**Body**\n\n- **Causes:** Liberal admission of Special Leave Petitions (Art 136) turning the SC into a court of appeal; HC vacancies; government as the largest litigant; adjournments; backlog of constitution benches; poor court infrastructure; reserved judgments not delivered; tribunal appeals coming straight to the SC.\n- **Limits of adding judges:** Without filtering cases, more judges bring more admissions. Strength alone does not address listing and process.\n- **Case management:** Time-bound hearings and written submissions; ordering of cases by AI with safeguards (the SC has adopted zero tolerance for fake AI-generated precedents); e-filing; virtual hearings; the 3-month rule for reserved judgments.\n- **Structural options:** Constitution and appellate divisions (Law Commission 229th Report); a National Court of Appeal (debated since *Bihar Legal Support Society*, 1986); regional benches.\n- **Reducing inflow:** National Litigation Policy, ADR and Mediation Act 2023, Lok Adalats, decriminalisation (Jan Vishwas 2026).\n\n**Way forward:** Combine selective capacity growth with differentiated case-flow management, judicial-impact assessment of new laws, and AI tools with human oversight.\n\n**Conclusion:** Pendency is a management problem as much as a numbers problem.",
+     "why": "Judiciary-functioning questions recur (2021 women in judiciary, 2024 PIL growth). The SC's strength was raised to 38 (Act Aug 2026, passed in minutes), High Courts were told to deliver reserved judgments within 3 months, and AI-fabricated precedents became a concern in 2026.",
+     "related_pyq": [
+      "2024 Q14: Reasons for the growth of public interest litigation... world's most powerful judiciary?",
+      "2021 Q2: Greater representation to women in the higher judiciary."
+     ],
+     "sources": [
+      "https://prsindia.org/policy/monthly-policy-review/may-2026",
+      "https://prsindia.org/policy/monthly-policy-review/july-2026",
+      "https://www.scconline.com/blog/post/2026/08/05/supreme-court-july-2026-explore-key-judgments-and-stories/"
+     ]
+    },
+    {
+     "no": 5,
+     "text": "Can criminal law compel patriotism? Examine in the light of the recent extension of the law against insults to national honour to the National Song and the constitutional status of Fundamental Duties.",
+     "marks": 10,
+     "words": 150,
+     "topic": "Constitution & Polity · Fundamental Duties and national symbols",
+     "confidence": "low",
+     "answer_outline": "**Intro:** The Prevention of Insults to National Honour Act 1971 protects the Flag, the Constitution and the National Anthem. The 2026 amendment extends it to the National Song (up to 3 years).\n\n**Body**\n\n- **Constitutional frame:** Art 51A(a) names the Flag and Anthem, not the Song. Fundamental Duties are non-justiciable but guide interpretation (*AIIMS Students' Union*, 2001; Verma Committee 1999 on operationalising duties).\n- **Rights limits:** Arts 19(1)(a) and 25. *Bijoe Emmanuel* (1986): standing respectfully is enough and no one can be compelled to sing. *Shyam Narayan Chouksey* (2016, modified 2018): anthem in cinemas made optional.\n- **For criminal protection:** Deters deliberate disruption and protects shared symbols of nationhood and public order.\n- **Against:** Respect cannot be compelled; risk of vigilantism and misuse against minorities and dissenters; the Song's history has itself been contested; Art 19(2) grounds must be narrowly tailored.\n- **Wider pattern:** Using criminal law for symbolic offences while decriminalising economic offences (Jan Vishwas).\n\n**Way forward:** Penalise only intentional disruption, not non-participation; use civic and constitutional education; codify the *Bijoe Emmanuel* safeguard.\n\n**Conclusion:** Patriotism grows from constitutional values, not from criminal sanctions.",
+     "why": "Fundamental Duties have not been asked in GS II since 2019, so this is a deliberately low-probability coverage item. The Prevention of Insults to National Honour (Amendment) Act 2026 brought the National Song under penal provisions during the 150th-year commemoration.",
+     "related_pyq": [
+      "2023 Q11: The Constitution of India is a living instrument with capabilities of enormous dynamism.",
+      "2021 Q1: Explain the doctrine of 'Constitutional Morality'."
+     ],
+     "sources": [
+      "https://www.livelaw.in/amp/news-updates/monsoon-session-parliament-2026-12-bills-passed-lok-sabha-rajya-sabha-545997"
+     ]
+    },
+    {
+     "no": 6,
+     "text": "Care work remains largely invisible in India's labour and welfare laws. Examine the case for gender-neutral parental leave in the light of recent judicial and legislative developments.",
+     "marks": 10,
+     "words": 150,
+     "topic": "Welfare Schemes & Vulnerable Sections · Women and care economy",
+     "confidence": "medium",
+     "answer_outline": "**Intro:** Unpaid care falls mostly on women and is a key reason for India's low female labour-force participation (PLFS).\n\n**Body**\n\n- **Current law:** Maternity Benefit (Amdt) Act 2017 (26 weeks), now in the Code on Social Security 2020; crèche duty for 50+ employees; paternity leave only for central government employees (15 days, CCS rules) and some firms.\n- **2026 ruling:** Restricting adoptive mothers' leave to children under 3 months violates Arts 14 and 21. Leave now runs 12 weeks from handover, and the Court urged paternity leave.\n- **Labour Code Rules 2026:** Women may work night shifts with consent, transport and CCTV. This expands options, but the care burden remains.\n- **Case for gender-neutral leave:** Reduces employers' bias against hiring women, shares care (Art 39(a), 42), supports child development and fathers' rights, and has worked elsewhere (Nordic \"daddy quotas\").\n- **Concerns:** Cost to MSMEs, informal workers excluded, low take-up without cultural change.\n\n**Way forward:** A statutory paternity leave with a non-transferable component, funded by social insurance rather than employers, extended to informal and gig workers through welfare boards, public crèches through Anganwadi-cum-crèches, and recognition of care work in policy (Time Use Survey data).\n\n**Conclusion:** Gender justice in work needs men to share care, and law can lead that change.",
+     "why": "Women and gender questions appeared in 6 of 8 papers (2025 Q6 women's social capital, 2026 Q2). In Mar 2026 the SC struck down the adoptive-mother age limit in the Social Security Code and urged paternity leave. The 2026 Labour Code Rules allow women's night work with safeguards.",
+     "related_pyq": [
+      "2025 Q6: Women's social capital complements in advancing empowerment and gender equity. Explain.",
+      "2021 Q17: ...social attitude towards women and feminist movement has been patriarchal."
+     ],
+     "sources": [
+      "https://prsindia.org/policy/monthly-policy-review/march-2026",
+      "https://www.lawctopus.com/academike/recent-developments-by-supreme-court-of-india-the-landmark-judgements-of-2026/",
+      "https://prsindia.org/policy/monthly-policy-review/may-2026"
+     ]
+    },
+    {
+     "no": 7,
+     "text": "Self-Help Group-led women's enterprise is increasingly projected as a pathway out of poverty. Assess its potential and limitations in India.",
+     "marks": 10,
+     "words": 150,
+     "topic": "Poverty & Hunger · SHGs and livelihoods",
+     "confidence": "medium",
+     "answer_outline": "**Intro:** DAY-NRLM (2011) has organised crores of rural women into SHGs. The policy focus has moved from thrift and credit to enterprise and the income goals behind 'Lakhpati Didi'.\n\n**Body**\n\n- **Potential:** Bank linkage and lower dependence on moneylenders; social capital and voice (Kudumbashree, Jeevika); diversified incomes; women's leadership in Gram Sabhas; a channel for convergence with Poshan and WASH.\n- **Limitations:** Mostly subsistence micro-enterprises with thin margins; weak market and value-chain links; over-indebtedness and multiple borrowing; elite capture within groups; unpaid care burden; low digital and financial literacy.\n- **Skilling gap:** Weak placement records (the CAG on PMKVY found low placement). The committee recommended near-100% placement, women-only batches and an RSETI in every district.\n- **Evidence:** Gains in empowerment and consumption smoothing, but mixed results on lasting poverty exit.\n\n**Way forward:** Federate SHGs into producer companies and FPOs; ONDC and GeM market access; credit guarantees for scale-up; sector clusters; digital bookkeeping; convergence with PM-FME and MUDRA; childcare support.\n\n**Conclusion:** SHGs can lead women out of poverty if they grow from groups into enterprises linked to markets.",
+     "why": "SHG and microfinance questions came in 2020 and 2021, so this fits the 4–6-year near-repeat window. The pressure-group and development-sector slot appears every year. A Standing Committee (Aug 2026) reviewed DAY-NRLM, DDU-GKY and RSETIs and pushed SHG-led enterprise.",
+     "related_pyq": [
+      "2021 Q8: Can the vicious cycle of gender inequality, poverty and malnutrition be broken through microfinancing of women SHGs?",
+      "2020 Q17: Micro-Finance as an anti-poverty vaccine... role of SHGs."
+     ],
+     "sources": [
+      "https://prsindia.org/policy/monthly-policy-review/august-2026"
+     ]
+    },
+    {
+     "no": 8,
+     "text": "Central social pensions for the elderly, widows and persons with disabilities have stagnated in real terms. Examine the adequacy of India's non-contributory social pension system in the light of its recent restructuring.",
+     "marks": 10,
+     "words": 150,
+     "topic": "Welfare Schemes & Vulnerable Sections · Social pensions",
+     "confidence": "medium",
+     "answer_outline": "**Intro:** NSAP (1995) gives effect to Art 41 (public assistance in old age, sickness and disablement) and is now restructured for the 16th FC cycle.\n\n**Body**\n\n- **Restructuring:** Renamed PM Samajik Sahayata Yojana (₹53,428 crore, 2026–31). Disability pension raised from ₹300 to ₹375 (below 80 years) and from ₹500 to ₹625 (80+). The threshold is cut from 80% to 40%, in line with the RPwD Act benchmark, and the minimum-age criterion removed.\n- **Adequacy concerns:** The central old-age and widow components have been flat in nominal terms for over a decade, so real value is eroded. Eligibility relies on old BPL/SECC lists. Many States top up unevenly.\n- **Demographic pressure:** The elderly share is rising sharply (UNFPA India Ageing Report 2023), with feminisation of ageing and widowhood.\n- **Delivery issues:** Aadhaar authentication failures, delays, exclusion of migrants and the homeless, low awareness.\n- **Contributory complement:** Atal Pension Yojana (extended to 2030-31), the Labour Codes' social-security coverage for gig workers.\n\n**Way forward:** Index pensions to inflation, move towards a universal pension for 60+ (or exclusion-based targeting), a single social registry, doorstep delivery, convergence with Ayushman Vay Vandana, and grievance redress.\n\n**Conclusion:** A dignified minimum in old age and disability is a constitutional promise, and it needs adequate, indexed benefits.",
+     "why": "Vulnerable-section questions (disability 2022; the elderly in 2020's geriatric-care question) recur. In Oct 2026 NSAP was renamed PM Samajik Sahayata Yojana for 2026–31, with the disability threshold cut from 80% to 40% and a small rise in the disability pension.",
+     "related_pyq": [
+      "2022 Q7: The Rights of Persons with Disabilities Act, 2016 remains only a legal document...",
+      "2020 Q6: ...health care policies... particularly in the fields of geriatric and maternal health care."
+     ],
+     "sources": [
+      "https://prsindia.org/policy/monthly-policy-review/october-2026"
+     ]
+    },
+    {
+     "no": 9,
+     "text": "After staying out of the Regional Comprehensive Economic Partnership, India has pursued a wave of selective bilateral trade agreements. Evaluate this strategy as an instrument of foreign policy.",
+     "marks": 10,
+     "words": 150,
+     "topic": "Bilateral, Regional & Global Groupings · Trade agreements",
+     "confidence": "high",
+     "answer_outline": "**Intro:** India left RCEP in 2019 over its trade deficit with China, weak safeguards and agriculture concerns. It then moved to selective agreements with like-minded partners.\n\n**Body**\n\n- **The wave:** UAE CEPA and Australia ECTA (2022); EFTA TEPA (in force 2025, with an investment commitment); UK CETA (in force Jul 2026, Double Contributions Convention for workers); EU FTA concluded (Jan 2026); NZ FTA (in force Oct 2026); Oman CEPA; talks with GCC, Israel and Canada.\n- **Foreign-policy aims:** De-risking from China; anchoring partnerships with the West and Gulf; mobility for professionals; hedging against US tariff coercion; standard-setting (digital trade, sustainability).\n- **Gains:** Market access for labour-intensive sectors, investment pledges, services and mobility chapters, political signalling of reliability.\n- **Concerns:** Low use of preferences by firms; past deficits with ASEAN and Korea; CBAM and non-tariff barriers; IPR and data chapters; agriculture and dairy sensitivities; States not consulted.\n- **Strategic balance:** Keeps India out of China-centred value chains while staying in WTO-based multilateralism (supported in the BRICS 2026 declaration).\n\n**Way forward:** Competitiveness reforms (logistics, PLI), awareness of rules of origin, safeguards, State consultation, building pathways into supply-chain partnerships (IPEF pillars).\n\n**Conclusion:** Trade has become foreign policy by other means. Its success will depend on domestic competitiveness.",
+     "why": "Groupings and agreements take about 2 IR slots every year (2022 BIMSTEC; 2024 West vs China). From 2025 to 2026 India concluded the EU FTA, brought the UK CETA and NZ FTA into force, signed the Oman CEPA, and agreed terms of reference with the GCC, Israel and Canada.",
+     "related_pyq": [
+      "2022 Q10: Do you think BIMSTEC is a parallel organisation like the SAARC?",
+      "2024 Q9: The West is fostering India as an alternative to reduce dependence on China's supply chain."
+     ],
+     "sources": [
+      "https://visionias.in/current-affairs/news-today/2026-01-28/international-relations/india-and-european-union-eu-conclude-landmark-free-trade-agreement-fta",
+      "https://en.wikipedia.org/wiki/India–United_Kingdom_Comprehensive_Economic_and_Trade_Agreement",
+      "https://prsindia.org/policy/monthly-policy-review/april-2026"
+     ]
+    },
+    {
+     "no": 10,
+     "text": "Youth-led political upheavals in South Asia have altered the neighbourhood in which India's foreign policy operates. Examine their implications for India's ‘Neighbourhood First’ policy.",
+     "marks": 10,
+     "words": 150,
+     "topic": "India & Neighbourhood · Neighbourhood First",
+     "confidence": "medium",
+     "answer_outline": "**Intro:** Since 2022, mass youth movements have toppled or reshaped governments in Sri Lanka, Bangladesh and Nepal.\n\n**Body**\n\n- **Pattern:** Economic distress, unemployment, corruption, digital mobilisation (Nepal's social-media ban triggered protests), and distrust of established parties.\n- **Nepal:** A new party won the first single-party majority since 1999 and a former mayor became PM. There is talk of reviewing the currency peg, alongside the Kalapani-Lipulekh issue and hydropower trade.\n- **Bangladesh and Sri Lanka:** New governments with different priorities. Anti-India narratives sometimes rise, but India's crisis aid (Sri Lanka 2022; fuel supplies in 2026) builds goodwill.\n- **Implications:** Elite-centred diplomacy is risky; perceptions of interference are costly; China and others compete through development finance; cross-border security and migration concerns.\n- **Opportunities:** Younger leaders want jobs, digital access, connectivity and education, which suit India's strengths (UPI, DPI, scholarships, power trade).\n\n**Way forward:** Engage all parties and civil society, deliver projects quickly and visibly, respond fast to crises, maintain open-border management with Nepal, use the BBIN and BIMSTEC frameworks, and avoid public positions on domestic politics.\n\n**Conclusion:** Neighbourhood First now means building ties with societies and their young people, not only with governments.",
+     "why": "Neighbourhood questions came in 2022 (Sri Lanka crisis), 2024 and 2026, and Nepal has never been asked. Youth-led change in Sri Lanka (2022), Bangladesh (2024) and Nepal (2025 Gen-Z protests, followed by a new party winning a majority in Mar 2026) gives an obvious thematic hook.",
+     "related_pyq": [
+      "2022 Q9: India's role in the recent crisis in Sri Lanka.",
+      "2024 Q20: Geopolitical and geostrategic importance of Maldives for India."
+     ],
+     "sources": [
+      "https://en.wikipedia.org/wiki/2026_Nepalese_general_election",
+      "https://en.wikipedia.org/wiki/2026_Bangladeshi_general_election"
+     ]
+    },
+    {
+     "no": 11,
+     "text": "Passage of Bills with little or no debate erodes the deliberative function of Parliament. Examine with recent evidence and suggest institutional reforms to restore legislative scrutiny.",
+     "marks": 15,
+     "words": 250,
+     "topic": "Parliament & State Legislatures · Legislative scrutiny",
+     "confidence": "high",
+     "answer_outline": "**Intro:** Parliament legitimises law by debating it. When Bills pass in minutes, it reduces law-making to a formality.\n\n**Body**\n\n- **Evidence:** Monsoon Session 2026: LS productivity 15%, RS 33%; 9 of 12 Bills passed without debate; a judges'-strength Bill passed in about 4 minutes. Winter 2025 was productive by contrast. Bills referred to DRSCs fell sharply after the 15th Lok Sabha (PRS).\n- **Causes:** Disruptions and polarisation; executive control of the agenda; anti-defection whips stifling individual MPs; Money Bill and ordinance routes; few sittings; vacant Deputy Speaker post; weak research support.\n- **Consequences:** Poorly drafted laws, more judicial strike-downs (e.g., tribunals), loss of legitimacy, weaker executive accountability, sidelined State and stakeholder voices.\n- **Partial correctives:** JPCs on major Bills (ONOE, VBSA, FCRA amendment); the 2014 pre-legislative consultation policy, though rarely followed.\n\n**Reforms:** Minimum sittings (NCRWC: 120 for the LS); mandatory committee referral except in emergencies; opposition days (UK model); fixed Question Hour and Zero Hour; a legislative impact assessment with every Bill; scrutiny of Money Bill certification; anti-defection relaxed for non-confidence votes only; a Parliamentary Budget Office; codes of conduct with automatic sanctions for disruption.\n\n**Conclusion:** Speed is not efficiency. Deliberation is the core purpose of a parliamentary democracy.",
+     "why": "Questions on Parliament's decline, accountability and committees came in 2019, 2021, 2023 and 2024, then skipped 2025–26, so the cluster is due. In the 2026 Monsoon Session productivity was 15% in the Lok Sabha and 33% in the Rajya Sabha, and 9 of 12 Bills passed the Lok Sabha with no member other than the minister speaking.",
+     "related_pyq": [
+      "2024 Q3: The growth of cabinet system has practically resulted in the marginalisation of the parliamentary supremacy.",
+      "2021 Q15: Do Department-related Parliamentary Standing Committees keep the administration on its toes?",
+      "2019 Q15: Individual Parliamentarian's role as the national law maker is on a decline..."
+     ],
+     "sources": [
+      "https://www.livelaw.in/amp/news-updates/monsoon-session-parliament-2026-12-bills-passed-lok-sabha-rajya-sabha-545997",
+      "https://prsindia.org/policy/monthly-policy-review/august-2026",
+      "https://www.theweek.in/news/india/2026/08/13/monsoon-session-12-bills-pass-amid-disruptions-in-parliament-delimitation-fcra-shelved-as-focus-shifts-to-2027-polls.html"
+     ]
+    },
+    {
+     "no": 12,
+     "text": "“The Sixteenth Finance Commission rewards economic contribution while retaining equity.” Evaluate its recommendations in the context of the balance between efficiency and equity in India's fiscal federalism.",
+     "marks": 15,
+     "words": 250,
+     "topic": "Federalism & Local Government · Fiscal federalism",
+     "confidence": "high",
+     "answer_outline": "**Intro:** Under Art 280 the Finance Commission addresses vertical imbalance (Centre-States) and horizontal imbalance (among States). Arts 270 and 275 are the main channels.\n\n**Body**\n\n- **Vertical:** 41% retained (States sought 50%). The divisible pool is still eroded by cesses and surcharges outside it.\n- **Horizontal weights:** Income distance 42.5%, population 17.5%, demographic performance 10%, area 10%, forest 10%, **contribution to GDP 10% (new)**. Tax effort dropped.\n- **Efficiency:** Rewards States that generate growth and tax bases, responding to complaints from southern and western States that they subsidise others.\n- **Equity:** Income distance still dominates; local-body grants (₹4.35 lakh crore rural, ₹3.56 lakh crore urban, 80% basic and 20% performance); disaster funds (90:10 for NE and Himalayan States).\n- **Concerns:** Ending revenue-deficit and State-specific grants hurts fiscally weak States. The GDP criterion favours States that are already rich. The 2011 population base overlaps with the delimitation debate. Conditional transfers through CSSs and VB-G RAM G-type cost-sharing may pull in the opposite direction.\n- **Fiscal path:** Centre's deficit at 3.5% and States' at 3% of GSDP by 2030-31; closing inactive State PSEs.\n\n**Way forward:** Cap cesses and surcharges or bring them into the pool; rationalise CSSs; activate State Finance Commissions; use the GST Council for consensus; consider an independent fiscal council.\n\n**Conclusion:** The award tilts towards rewarding performance without abandoning the poorer States. Its legitimacy depends on Centre-State trust.",
+     "why": "Fiscal federalism was asked in odd years (2021 14th FC, 2023 GST, 2025 Centre-State finance), so 2027 is due. The 16th FC award (2026–31) keeps 41%, adds a 10% weight for contribution to GDP, drops tax effort and ends revenue-deficit grants. The Finance Commission also completed 75 years in 2026.",
+     "related_pyq": [
+      "2025 Q14: Evolving pattern of Centre-State financial relations... recent reforms impacted the fiscal federalism.",
+      "2021 Q3: How have the recommendations of the 14th Finance Commission enabled the States to improve their fiscal position?",
+      "2023 Q15: Significance of the 101st Constitutional Amendment Act."
+     ],
+     "sources": [
+      "https://prsindia.org/policy/report-summaries/report-of-the-16th-finance-commission-for-2026-31",
+      "https://www.newsonair.gov.in/16th-finance-commission-submits-2026-31-report-to-president-murmu"
+     ]
+    },
+    {
+     "no": 13,
+     "text": "More than three decades after the 73rd Constitutional Amendment, Panchayats remain administratively dependent and financially weak. Examine the reasons and suggest measures with reference to recent recommendations of expert and parliamentary bodies.",
+     "marks": 15,
+     "words": 250,
+     "topic": "Federalism & Local Government · Panchayati Raj",
+     "confidence": "high",
+     "answer_outline": "**Intro:** The 73rd Amendment (1992) made Panchayats constitutional (Part IX). Devolving the 3Fs (functions, funds, functionaries) was left to States.\n\n**Body**\n\n- **Functions:** The 29 Eleventh-Schedule subjects are devolved unevenly (Art 243G is discretionary). Parallel bodies and line departments dominate.\n- **Funds:** Negligible own-source revenue and weak property-tax collection. State Finance Commissions (Art 243I) are delayed and their reports ignored. Panchayats depend on tied grants.\n- **Functionaries:** Shortage of secretaries and technical staff; the committee recommended one secretary per Gram Panchayat.\n- **Political:** Proxy representation (\"sarpanch-pati\") undermines women's reservation. Elections are delayed and Panchayats superseded. Gram Sabhas are weak (and PESA rules not notified in some States).\n- **Recent support:** 16th FC grants (₹4.35 lakh crore, 80% basic and 20% performance); PM Viksit Gram Swaraj Yojana (₹7,396 crore for planning, training and finance); SVAMITVA property cards to widen the tax base; DILRMP 3.0.\n\n**Measures:** Activity mapping, binding SFC timelines, property-tax reform using SVAMITVA data, a dedicated cadre, penalties for proxy representation, e-GramSwaraj accounting, social audits, Gram Sabha consent for land acquisition (as the committee recommended), and a devolution index linked to grants.\n\n**Conclusion:** Local democracy needs autonomy as well as money. States must devolve power, not just deliver schemes through Panchayats.",
+     "why": "Local government was asked in 5 of 6 years from 2019 to 2024, then skipped 2025–26, so it is due. A Standing Committee (Aug 2026) flagged proxy representation and secretary shortages. The 16th FC gave large local-body grants, and PM Viksit Gram Swaraj Yojana (2026–31) was launched. PESA also turns 30 in Dec 2026.",
+     "related_pyq": [
+      "2024 Q5: Role of local bodies in providing good governance... merging rural local bodies with urban local bodies.",
+      "2022 Q3: Decentralisation of power... changed the governance landscape at the grassroots?",
+      "2020 Q13: From 'Functions, Functionaries and Funds' to 'Functionality'."
+     ],
+     "sources": [
+      "https://prsindia.org/policy/monthly-policy-review/august-2026",
+      "https://prsindia.org/policy/monthly-policy-review/october-2026",
+      "https://prsindia.org/policy/report-summaries/report-of-the-16th-finance-commission-for-2026-31"
+     ]
+    },
+    {
+     "no": 14,
+     "text": "Compare the constitutional position on treaty-making and its domestic implementation in India with that of the United States of America. Should Parliament have a greater role in approving India's international agreements?",
+     "marks": 15,
+     "words": 250,
+     "topic": "Constitution & Polity · Comparative constitutions (treaty power)",
+     "confidence": "medium",
+     "answer_outline": "**Intro:** In India treaty-making is an executive act. In the USA the Senate shares it.\n\n**Body**\n\n- **India:** Executive power under Art 73 extends to matters on which Parliament can legislate. Entry 14, List I covers treaties; Art 253 lets Parliament implement a treaty even on State subjects; Art 51(c) directs respect for international law. No ratification by Parliament is required. Ceding territory needs an amendment (*Berubari*, 1960; LBA via the 100th Amendment). Courts read in international norms (*Vishaka*, 1997). *Maganbhai Ishwarbhai Patel* (1969) upheld the executive's power to settle a boundary dispute.\n- **USA:** Art II s.2 requires Senate advice and consent by two-thirds. Executive agreements and congressional-executive agreements are used for trade (Trade Promotion Authority). Treaties are often non-self-executing (*Medellín*, 2008).\n- **Contrast:** India is fast and flexible but has low legitimacy and little transparency. The USA has high legitimacy but is prone to deadlock (e.g., unratified treaties).\n- **Recent practice:** EU, UK, NZ and Oman agreements; IWT held in abeyance; mobility pacts. States' interests (agriculture, water) are affected without their consultation.\n- **For a greater parliamentary role:** Democratic accountability, State interests, public scrutiny of trade-offs. NCRWC suggested a parliamentary mechanism for treaties.\n- **Against:** Need for speed, negotiation confidentiality, risk of polarised obstruction.\n\n**Way forward:** Table major treaties for a fixed period (as in the UK's CRaG Act 2010), a Standing Committee on treaties, consultation with States via the Inter-State Council, and publication of impact assessments.\n\n**Conclusion:** A middle path of scrutiny without veto would bring more legitimacy while keeping diplomatic flexibility.",
+     "why": "Comparison with another constitution appeared in all 8 years, and the USA in 6. India concluded a wave of FTAs in 2025–26 and held the Indus Waters Treaty in abeyance by executive decision. All of this happened without any parliamentary vote, which raises the question of who controls treaties.",
+     "related_pyq": [
+      "2023 Q4: Compare and contrast the British and Indian approaches to Parliamentary sovereignty.",
+      "2024 Q15: Discuss India as a secular state and compare with the secular principles of the US constitution.",
+      "2021 Q13: Right to Equality in the Constitutions of the USA and India."
+     ],
+     "sources": [
+      "https://visionias.in/current-affairs/news-today/2026-01-28/international-relations/india-and-european-union-eu-conclude-landmark-free-trade-agreement-fta",
+      "https://prsindia.org/policy/monthly-policy-review/december-2025",
+      "https://en.wikipedia.org/wiki/Indus_Waters_Treaty"
+     ]
+    },
+    {
+     "no": 15,
+     "text": "The safeguards evolved by the judiciary since the mid-1990s have curtailed the misuse of Article 356, yet prolonged spells of President's Rule raise fresh questions of democratic accountability. Discuss with recent examples.",
+     "marks": 15,
+     "words": 250,
+     "topic": "Federalism & Local Government · Emergency provisions",
+     "confidence": "medium",
+     "answer_outline": "**Intro:** Ambedkar hoped Art 356 would remain a \"dead letter\". Judicial safeguards have brought it closer to that ideal.\n\n**Body**\n\n- **Safeguards:** *S.R. Bommai* (1994: judicial review, floor test, Assembly kept in suspended animation until parliamentary approval); *Rameshwar Prasad* (2006); 44th Amendment (beyond 1 year only with a National Emergency and an EC certificate, Art 356(5)); Sarkaria (use as last resort).\n- **Result:** Use has fallen sharply since the mid-1990s, with coalition politics and judicial scrutiny reinforcing restraint.\n- **New questions (Manipur 2025–26):** A prolonged spell during ethnic conflict. Parliament legislated and passed budgets for the State under Art 357 with little debate. Governance ran through the Governor and advisers. The people's elected voice was absent while a crisis needed political reconciliation.\n- **Accountability gaps:** Art 357 delegation without a consultative committee, little scrutiny of State laws made by Parliament, no time-bound path back to elected government.\n- **Alternatives:** Directions under Art 355, targeted central deployment, an all-party process; Punchhi suggested \"localised emergency\" instead of whole-State dismissal.\n\n**Way forward:** A mandatory consultative committee of the State's MPs under Art 357, quarterly reports to Parliament, an outer time limit outside exceptional cases, and restoring the Assembly once order is restored.\n\n**Conclusion:** Even a justified use of Art 356 must keep democratic accountability. Restoring elected government is part of restoring order.",
+     "why": "This is a near-repeat of 2023 Q13 (reduced use of Art 356 since the mid-1990s) on the 4-year cycle. Manipur was under President's Rule from Feb 2025 to Feb 2026, and Parliament legislated for the State during that period (e.g., its GST amendment).",
+     "related_pyq": [
+      "2023 Q13: Legal and political factors responsible for the reduced frequency of using Article 356...",
+      "2020 Q3: How far... cooperation, competition and confrontation have shaped the nature of federation in India?"
+     ],
+     "sources": [
+      "https://prsindia.org/sessiontrack/winter-session-2025/session-wrap",
+      "https://en.wikipedia.org/wiki/2026_in_India"
+     ]
+    },
+    {
+     "no": 16,
+     "text": "Recurring failures in the conduct of national examinations reflect a deficit of institutional design rather than of penal enforcement. Examine with reference to the National Testing Agency and suggest reforms.",
+     "marks": 15,
+     "words": 250,
+     "topic": "Governance, Transparency & e-Governance · Examination governance",
+     "confidence": "high",
+     "answer_outline": "**Intro:** High-stakes national examinations decide the futures of crores of students. Repeated leaks have damaged public trust.\n\n**Body**\n\n- **2026 crisis:** NEET-UG cancelled after an overlap between a pre-circulated paper and the real one; CBI probe; political accountability (the minister resigned).\n- **Penal response:** Public Examinations (Amdt) Act 2026: 5–10 years and ₹50 lakh for individuals; ₹10 crore minimum fine for organised offences; investigation within 2 months; fast-track courts.\n- **Design deficits:** The NTA is a registered society, not a statutory body, with no parliamentary oversight. It relies on outsourced printing, logistics and centres. Pen-and-paper exams are vulnerable to leaks. There is no independent security audit, the institution is short-staffed, and it is one point of failure for many exams.\n- **Committee recommendations:** Radhakrishnan Committee (2024) and the Standing Committee (Oct 2026): parliamentary oversight, 1,000 secure CBT centres by 2030, biometrics, AI-based malpractice detection, redesign aligned to NCERT, regulation of coaching.\n- **Wider issues:** Coaching dependence, single-attempt pressure, federal objections to centralised entrance tests.\n\n**Reforms:** A statutory NTA with an expert board and an audit trail; computer-based multi-session testing with statistical equating; secure question banks; vetting and rotation of vendors; an independent security and audit body; RTI and grievance access; State options for admissions.\n\n**Conclusion:** Deterrence punishes failure. Good institutional design prevents it.",
+     "why": "2024 Q11 asked about the Public Examinations Act immediately after the NEET row. In 2026 NEET-UG was cancelled (about 22.7 lakh candidates), the Education Minister resigned, Parliament tightened the Act, and a Standing Committee recommended parliamentary oversight of the NTA.",
+     "related_pyq": [
+      "2024 Q11: Aims and objects of The Public Examination (Prevention of Unfair Means) Act, 2024.",
+      "2022 Q18: RTE Act, 2009 remains inadequate in promoting incentive-based system..."
+     ],
+     "sources": [
+      "https://en.wikipedia.org/wiki/2026_NEET_controversy",
+      "https://prsindia.org/policy/monthly-policy-review/october-2026",
+      "https://prsindia.org/policy/monthly-policy-review/july-2026"
+     ]
+    },
+    {
+     "no": 17,
+     "text": "High out-of-pocket expenditure persists in India despite the expansion of publicly funded health insurance. Examine the reasons and suggest a path to universal health coverage.",
+     "marks": 15,
+     "words": 250,
+     "topic": "Health, Education & Human Resources · Health financing",
+     "confidence": "high",
+     "answer_outline": "**Intro:** Universal health coverage means access without financial hardship. India's out-of-pocket share has fallen but remains among the highest in large economies (National Health Accounts).\n\n**Body**\n\n- **Insurance expansion:** AB-PMJAY (₹5 lakh per family; 11 crore+ treatments; extended to all 70+ under Vay Vandana); about 1.8 lakh Ayushman Arogya Mandirs; PM RAHAT for cashless accident care.\n- **Why spending stays high:** Outpatient care and medicines make up most out-of-pocket costs but insurance covers mainly hospital stays. Private providers dominate and are poorly regulated. Empanelment gaps and claim denials. Weak primary care leads to late, costly treatment. Public health spending is below 2% of GDP, missing the NHP 2017 target of 2.5% by 2025.\n- **Systemic issues:** Shortages of human resources and specialists in rural areas; State capacity varies; the non-communicable disease burden is rising.\n- **Regulation:** Commissions for the health workforce (NMC, NCAHP, National Dental Commission); the Clinical Establishments Act 2010 not adopted everywhere; prices of medicines (DPCO) and quality concerns.\n\n**Path to UHC:** Raise public spending to 2.5% then more (as the committee urged); free essential drugs and diagnostics (Tamil Nadu and Rajasthan models); cover outpatient care; strong primary care with a public health cadre; standardised rates; strategic purchasing; a digital health stack with privacy safeguards; focus on prevention.\n\n**Conclusion:** Insurance can protect people from catastrophic bills, but only strong public primary care can make universal coverage work.",
+     "why": "Health questions came in 2020, 2021 and 2024, then skipped 2025–26, so they are due. A Standing Committee (Aug 2026) recommended public health spending of 2.5% and then 5% of GDP, outpatient cover under AB-PMJAY and rate standardisation, and new commissions now regulate the health workforce.",
+     "related_pyq": [
+      "2024 Q17: Public healthcare... contain the adverse impact of marketisation... grassroots level.",
+      "2021 Q6: Primary health structure is a necessary precondition for sustainable development."
+     ],
+     "sources": [
+      "https://prsindia.org/policy/monthly-policy-review/august-2026",
+      "https://prsindia.org/policy/monthly-policy-review/january-2026"
+     ]
+    },
+    {
+     "no": 18,
+     "text": "“A caste census can make social justice evidence-based but risks entrenching identity politics.” Critically evaluate in the context of the forthcoming Census.",
+     "marks": 15,
+     "words": 250,
+     "topic": "Welfare Schemes & Vulnerable Sections · Caste enumeration",
+     "confidence": "high",
+     "answer_outline": "**Intro:** Census 2027 (Census Act 1948; Entry 69, List I) will count castes for the first time since 1931, after a Cabinet committee decision in 2025.\n\n**Body**\n\n- **Evidence for policy:** Reservation law asks for quantifiable data (*M. Nagaraj* 2006, *Jarnail Singh* 2018), and *Indra Sawhney* set the 50% cap. Caste data supports sub-classification (*Davinder Singh*, 2024; Rohini Commission on OBCs), creamy-layer calibration, and targeting of welfare.\n- **Past gaps:** SECC 2011 caste data was never released because of classification problems. State surveys (Bihar 2023) showed both the value and the controversy.\n- **Risks:** Pressure to breach the 50% cap; competitive mobilisation and new demands for inclusion; open-text jati entries are hard to classify (criticised by some States); privacy; politicisation of delimitation and women's-reservation timelines.\n- **Design questions:** Digital self-enumeration, classification by an expert committee, linking to SC/ST/OBC lists, data protection.\n- **Wider value:** Measures intersecting deprivation (caste, gender, region) for the SDGs and for evidence-based federal transfers.\n\n**Way forward:** An independent expert group to classify castes, release of anonymised aggregate data, periodic surveys, using the data for welfare targeting rather than only quotas, and broad political consensus on its use.\n\n**Conclusion:** Data does not create identity politics; how it is used decides whether caste counting leads to justice or division.",
+     "why": "Social justice took 6 questions in 2026, the most in eight years, including women's reservation, which depends on the census. Census 2027 will be the first caste enumeration since 1931 and the first digital census, with population enumeration in early 2027.",
+     "related_pyq": [
+      "2026 Q2: Women as a class neither belong to a minority group nor... backward class... evolution of women's reservation.",
+      "2023 Q17: Development and welfare schemes for the vulnerable... discriminatory in approach."
+     ],
+     "sources": [
+      "https://en.wikipedia.org/wiki/2027_census_of_India",
+      "https://aninews.in/news/national/general-news/census-2027-centre-notifies-40-questions-caste-enumeration-to-take-place-1st-time-since-independence20260814143258/",
+      "https://prsindia.org/policy/monthly-policy-review/october-2026"
+     ]
+    },
+    {
+     "no": 19,
+     "text": "The 2026 conflict in the Gulf exposed the vulnerabilities of India's West Asia policy. Examine how India can balance its relations with Iran, Israel, the Gulf monarchies and the USA while securing its energy and diaspora interests.",
+     "marks": 15,
+     "words": 250,
+     "topic": "Effect of Policies of Developed/Developing Countries & Diaspora · West Asia",
+     "confidence": "medium",
+     "answer_outline": "**Intro:** West Asia supplies most of India's oil and LPG, hosts millions of Indian workers and lies on India's key trade routes. The 2026 war tested India's de-hyphenated approach.\n\n**Body**\n\n- **Vulnerabilities exposed:** Most LPG imports transit Hormuz; price shock (Brent from about 80 to 120); Indian-flagged ships attacked; seafarers killed; risks to remittances and to the diaspora's safety.\n- **India's response:** Neutrality and a call for dialogue; calls to all parties; medical aid to Iran; Navy escorts (Operation Urja Suraksha); fuel supplies to neighbours; war-risk insurance for exporters (RELIEF); diversified crude sources (Russia, US, Africa); Iran exempted Indian ships in Nov 2026.\n- **Balancing acts:** Israel (Special Strategic Partnership, Feb 2026) vs Iran (Chabahar, INSTC); Gulf partners (UAE strategic defence framework, LNG and storage deals; India–GCC FTA talks); US sanctions on Indian firms with Iran links.\n- **Strategic constraints:** Limited ability to shape the conflict, small strategic reserves, dependence on choke points.\n\n**Way forward:** Expand strategic petroleum reserves (including storage in the UAE), diversify routes (IMEC, INSTC), maintain a standing naval presence (Operation Sankalp model), evacuation plans (lessons from Operations Ganga and Kaveri), use I2U2 and IMEC for economic interdependence, de-hyphenate consistently, and support maritime law under UNCLOS.\n\n**Conclusion:** In a volatile region, India's strengths are relations with all sides and its own resilience. The 2026 war showed both are needed.",
+     "why": "2025 Q19 asked how to integrate energy security with West Asia policy, and the 2026 Iran war has since made it urgent: Hormuz closed, Brent near USD 120, LPG shortages, Indian seafarers killed, and naval escorts under Operation Urja Suraksha. The topic was asked only two years earlier, so confidence is medium.",
+     "related_pyq": [
+      "2025 Q19: Energy security constitutes the dominant kingpin of India's foreign policy... Middle Eastern countries.",
+      "2022 Q19: How will I2U2 grouping transform India's position in global politics?"
+     ],
+     "sources": [
+      "https://en.wikipedia.org/wiki/India_in_the_2026_Iran_war",
+      "https://prsindia.org/policy/monthly-policy-review/march-2026",
+      "https://prsindia.org/policy/monthly-policy-review/may-2026"
+     ]
+    },
+    {
+     "no": 20,
+     "text": "Can a treaty without an exit clause be held ‘in abeyance’? Examine India's legal and strategic position on the Indus Waters Treaty and its implications for India-Pakistan relations.",
+     "marks": 15,
+     "words": 250,
+     "topic": "India & Neighbourhood · India-Pakistan",
+     "confidence": "high",
+     "answer_outline": "**Intro:** The 1960 Indus Waters Treaty, brokered by the World Bank, survived three wars. India's 2025 decision to hold it in abeyance is a first.\n\n**Body**\n\n- **Treaty basics:** The Eastern rivers (Ravi, Beas, Sutlej) go to India and the Western rivers (Indus, Jhelum, Chenab) to Pakistan, with limited Indian rights (run-of-river hydropower, some storage). Art XII(4) allows termination only by a new ratified treaty. There are three dispute tiers: Permanent Indus Commission, Neutral Expert, Court of Arbitration.\n- **India's legal case:** Customary international law under the VCLT (India is not a party): material breach (Art 60) and fundamental change of circumstances (Art 62), including cross-border terrorism, climate change, demographic needs and changed technology. Good faith (*pacta sunt servanda*) is reciprocal. India issued notices for modification in 2023 and 2024.\n- **Counter-arguments:** No exit clause; the World Bank is a party to parts of the treaty; the precedent upstream China could invoke on the Brahmaputra; reputational costs.\n- **Dispute forums:** India stays in the Neutral Expert track (Kishenganga and Ratle) but rejects the parallel Court of Arbitration and its 2026 rulings.\n- **Strategic angle:** Leverage on terrorism; but little storage and canal infrastructure to use the water in the short term; Pakistan's countermeasures (claimed suspension of the Simla Agreement); third-party mediation.\n\n**Way forward:** Build storage and canals in J&K and Punjab; propose an \"IWT 2.0\" with climate and data provisions; tie normalisation to verifiable action on terror; keep humanitarian data-sharing (floods); explain India's position internationally.\n\n**Conclusion:** Water is now part of India's counter-terror strategy. Legal care and capacity-building will decide whether it works.",
+     "why": "Pakistan has not been asked about bilaterally in eight years, despite the biggest shift in decades. India has held the IWT in abeyance since Apr 2025 (after Pahalgam and Operation Sindoor), said it stays suspended until terrorism ends, and on 31 Aug 2026 rejected the Court of Arbitration rulings.",
+     "related_pyq": [
+      "2024 Q20: Geopolitical and geostrategic importance of Maldives... maritime security.",
+      "2026 Q20: China's BRI has transformed South Asia... strategic implications for India."
+     ],
+     "sources": [
+      "https://en.wikipedia.org/wiki/Indus_Waters_Treaty",
+      "https://en.wikipedia.org/wiki/2026_in_India"
+     ]
+    }
+   ]
+  }
+ ],
+ "notes": "\n**How the two sets were built**\n\n- **Format:** Both sets copy the real 2019–2026 paper: 20 compulsory questions, Q1–10 at 10 marks/150 words and Q11–20 at 15 marks/250 words, 250 marks in three hours. The cover instructions are verbatim from the 2026 paper.\n- **Slots:** Each set follows the layout used in all eight years: polity in Q1–5 and Q11–15, governance and social justice in Q6–8 and Q16–18, international relations in Q9–10 and Q19–20 (always 4 questions, 50 marks).\n- **Choosing ideas:** Every idea draws on three things. (1) Recurring slots: a comparison with another constitution, pressure groups or civil society, and a commission or body appear every year. (2) The 4–6-year near-repeat cycle and the 'due' list from the 2019–2026 analysis: e-governance, local government, fiscal federalism, judicial accountability, health, Parliament's functioning, a UN question, and never-asked neighbours. (3) The strongest Nov 2025 – Nov 2026 news in the team's current-affairs digest. No question rests on a fact the digest marks unverified or in conflict.\n- **Complementary:** Sets A and B together hold 40 different question ideas with no duplicates. The highest-probability ideas are split between them. **Set A:** delimitation, judicial accountability, ECI independence, the Presidential election compared with the USA, DPDP vs RTI, the MGNREGA replacement, poverty vs hunger, FCRA, China, US tariffs, Bangladesh. **Set B:** 16th Finance Commission, Parliament's decline, Panchayats, the NEET/NTA crisis, health financing, caste census, Indus Waters Treaty, West Asia, FTAs, removal of detained ministers.\n- **Confidence labels:** These are honest estimates. *High* means a recurring slot plus a major news hook. *Medium* means the pattern or the hook is weaker. *Low* means a deliberate coverage bet.\n\n**How to use them**\n\n1. Write one set as a timed 3-hour mock: about 7 minutes per 10-marker and 11 per 15-marker. Then compare your answers with the outlines.\n2. Use the outlines as revision maps. Each lists the Articles, cases, committees and data that examiners reward.\n3. Re-check news hooks closer to Mains: the outcome of the judicial removal motion, ONOE and 130th Amendment JPC reports, the delimitation re-run, Census 2027 data and the Presidential election (Jul 2027).\n"
+}

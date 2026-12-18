@@ -1,0 +1,404 @@
+{
+ "exam": "mains",
+ "paper": "GS2",
+ "set": "A",
+ "order": 30,
+ "title": "Mains 2027 · GS II · Set A",
+ "description": "Predicted GS Paper II for CSE Mains 2027: 20 questions with answer outlines, past-paper links and the reasoning behind each pick.",
+ "code": "PREDICTED SET A · CSE (M) 2027",
+ "paper_title": "General Studies Paper II",
+ "subtitle": "Civil Services (Main) Examination, 2027 · Predicted",
+ "time": "Three Hours",
+ "max_marks": 250,
+ "instructions": [
+  "There are **TWENTY** questions printed both in **HINDI** and in **ENGLISH**.",
+  "**All** questions are compulsory.",
+  "The number of marks carried by a question/part is indicated against it.",
+  "Answers must be written in the medium authorized in the Admission Certificate which must be stated clearly on the cover of this Question-cum-Answer (QCA) Booklet in the space provided. No marks will be given for answers written in a medium other than the authorized one.",
+  "Answers to Questions No. **1** to **10** should be in 150 words, whereas answers to Questions No. **11** to **20** should be in 250 words.",
+  "Word limit in questions should be adhered to.",
+  "Any page or portion of the page left blank in the Question-cum-Answer (QCA) Booklet must be clearly struck off."
+ ],
+ "sections": [
+  {
+   "name": "",
+   "note": "",
+   "questions": [
+    {
+     "no": 1,
+     "text": "The Supreme Court has recently traced the right to receive education in one's mother tongue to Article 19(1)(a) of the Constitution. Examine the implications of this interpretation for the three-language policy and for Centre-State relations in education.",
+     "marks": 10,
+     "words": 150,
+     "topic": "Constitution & Polity · Fundamental Rights",
+     "confidence": "medium",
+     "answer_outline": "**Intro:** Courts have read new content into Art 19(1)(a) before, including the right to know. The 2026 ruling adds the right to *receive* education in one's mother tongue and directs a State to frame a mother-tongue policy.\n\n**Body**\n\n- **Constitutional anchors:** Art 29(1) (conserving language and script), Art 30, **Art 350A** (primary instruction in the mother tongue for linguistic minorities), Art 351, Art 21A, Eighth Schedule.\n- **Policy fit:** NEP 2020 prefers the mother tongue up to Grade 5, preferably Grade 8. The ruling hardens a policy preference into a rights claim.\n- **Three-language formula:** A rights framing strengthens a State's choice of medium, and conditional central funding (Samagra Shiksha, PM SHRI) becomes harder to defend. It may also support demands for languages outside the Eighth Schedule.\n- **Federal dimension:** Education is in the Concurrent List (Entry 25, List III, after the 42nd Amendment); the Union sets standards under Entry 66, List I. A rights claim narrows both levels' discretion over the medium of instruction.\n- **Practical limits:** Multilingual classrooms, migrant children, teacher supply, learning materials, and the market pull of English.\n\n**Way forward:** Mother-tongue-based multilingual education (e.g., Odisha's tribal-language programme), State-designed language plans with funding not tied to one formula, and teacher training. Policy should be negotiated in CABE or the Inter-State Council.\n\n**Conclusion:** The right protects linguistic identity. It works best as a floor for choice, not a rigid mandate, and needs cooperative federalism to implement.",
+     "why": "Rights expansion has been tested 5 times since 2022 (Art 19 in 2022; Art 21 in 2023, 2024 and 2026), and the 2026 paper opened with rights-framed questions. A May 2026 ruling locating mother-tongue education in Art 19(1)(a) comes alongside the live three-language dispute between the Centre and some States.",
+     "related_pyq": [
+      "2022 Q2: Right of movement and residence... not absolute. Comment.",
+      "2023 Q11: The Constitution of India is a living instrument... right to life and personal liberty."
+     ],
+     "sources": [
+      "https://www.scconline.com/blog/post/2026/06/03/supreme-court-may-2026-explore-key-judgments-and-stories/"
+     ]
+    },
+    {
+     "no": 2,
+     "text": "Articles 3 and 4 make India “an indestructible Union of destructible States”. Discuss in the light of recent laws altering the name and boundaries of States. Should the views of the State Legislature be made binding in such cases?",
+     "marks": 10,
+     "words": 150,
+     "topic": "Federalism & Local Government · Union and its territory",
+     "confidence": "medium",
+     "answer_outline": "**Intro:** Under Art 3(a)–(e), Parliament can form States and alter their area, boundaries or name by a simple-majority law. Art 4 says such a law is not an amendment under Art 368.\n\n**Body**\n\n- **Procedure:** Prior recommendation of the President. The bill is referred to the affected State Legislature for its views, which are **not binding** (*Babulal Parate*, 1960).\n- **Limits:** Ceding territory to a foreign State needs an Art 368 amendment (*Berubari*, 1960; LBA 2015 via the 100th Amendment).\n- **Recent use:** Kerala renamed 'Keralam' (2026); AP Reorganisation (Amdt) Act 2026; earlier Odisha (2011), Telangana (2014, over the AP Assembly's objection), and J&K converted into UTs (2019, upheld in 2023 while statehood restoration was left to the Union's assurance).\n- **'Destructible States':** States have no guaranteed territorial integrity. This reflects 'holding-together' federalism and the need to accommodate linguistic and regional demands (SRC 1955).\n- **Case for binding consent:** Federal trust, stops unilateral downgrading (as with J&K), aligns with the spirit of Arts 1 and 368(2).\n- **Case against:** A veto could block justified reorganisation (Telangana, Uttarakhand), threaten national unity in sensitive regions, and freeze boundaries.\n\n**Way forward:** A constitutional convention requiring consent for renaming and for reducing a State to a UT, plus a time-bound consultation through the Inter-State Council for boundary changes.\n\n**Conclusion:** Flexibility has kept the Union together. Consent conventions would keep it federal.",
+     "why": "Federal-structure questions appear almost every year, and 2025 asked about the J&K Reorganisation Act. In Aug 2026 Parliament renamed Kerala 'Keralam' under Arts 3 and 4, and the Andhra Pradesh Reorganisation (Amendment) Act 2026 was passed in the Budget Session.",
+     "related_pyq": [
+      "2025 Q4: Nature of J&K Legislative Assembly after the J&K Reorganisation Act, 2019.",
+      "2019 Q4: Principle of Federal Supremacy and Harmonious Construction."
+     ],
+     "sources": [
+      "https://prsindia.org/policy/monthly-policy-review/august-2026",
+      "https://www.livelaw.in/amp/news-updates/monsoon-session-parliament-2026-12-bills-passed-lok-sabha-rajya-sabha-545997",
+      "https://prsindia.org/policy/monthly-policy-review/april-2026"
+     ]
+    },
+    {
+     "no": 3,
+     "text": "The credibility of the Election Commission of India depends as much on public perception as on its legal independence. Examine the present mechanism for the appointment and removal of the Chief Election Commissioner and Election Commissioners in this light.",
+     "marks": 10,
+     "words": 150,
+     "topic": "Elections & Representation of People Act · Election Commission",
+     "confidence": "high",
+     "answer_outline": "**Intro:** Art 324 vests the \"superintendence, direction and control\" of elections in the ECI. Its legitimacy rests on being seen as neutral.\n\n**Body**\n\n- **Appointment:** Art 324(2) left the method to Parliament. *Anoop Baranwal* (2023) set an interim panel of PM, LoP and CJI. The **CEC and Other ECs Act, 2023** replaced the CJI with a Union Minister nominated by the PM, giving the executive a 2:1 majority, with a search committee under the Law Minister.\n- **Removal:** The CEC can be removed only like an SC judge (Art 324(5)). ECs can be removed on the CEC's recommendation, which makes their position asymmetric.\n- **Other features:** An immunity clause for official acts and service conditions on par with the Cabinet Secretary. Challenges to both are pending.\n- **Perception deficit:** Large deletions in roll revision, reported dissent by ECs, MCC enforcement disputes, and an expenditure budget not charged on the Consolidated Fund.\n- **Committee advice:** Dinesh Goswami Committee (1990), Law Commission 255th Report (2015), and 2nd ARC all favoured a broad-based collegium.\n\n**Way forward:** A neutral collegium (PM, LoP, CJI or Speaker), equal removal protection for all ECs, an independent secretariat, expenses charged on the Consolidated Fund, recorded reasons and dissents, and publication of roll-revision audits.\n\n**Conclusion:** An ECI that is independent but distrusted weakens universal adult franchise. Institutional design must also earn perception.",
+     "why": "Elections, the RPA and the ECI appeared in 6 of 8 papers (2022, 2024, 2025, 2026). The CEC appointment law of 2023 is under challenge. The ECI is under intense scrutiny after nationwide roll revision, and there were reports of dissent within the Commission and protests in Oct 2026.",
+     "related_pyq": [
+      "2026 Q4: Is the right to vote a fundamental right? Position of ECI while revising electoral rolls.",
+      "2022 Q15: Role of ECI in the light of the evolution of the Model Code of Conduct."
+     ],
+     "sources": [
+      "https://en.wikipedia.org/wiki/Gyanesh_Kumar",
+      "https://www.livelaw.in/top-stories/supreme-court-upholds-election-commissions-power-to-conduct-sir-of-electoral-rolls-535850",
+      "https://www.scobserver.in/reports/supreme-court-backs-bihar-sir-exercise-upholds-ecis-powers-to-purify-electoral-rolls/"
+     ]
+    },
+    {
+     "no": 4,
+     "text": "Compare and contrast the manner of election of the President in India and in the USA. Why does the value of votes in the Indian Presidential election continue to be based on the 1971 Census?",
+     "marks": 10,
+     "words": 150,
+     "topic": "Executive & Judiciary · President (comparative)",
+     "confidence": "high",
+     "answer_outline": "**Intro:** Both Presidents are elected indirectly, but India elects a constitutional head and the USA a real executive.\n\n**Body**\n\n- **India (Arts 54, 55, 62, 71):** The electoral college is elected MPs plus elected MLAs of States, Delhi and Puducherry (70th Amdt). It excludes nominated members and MLCs. Voting is by proportional representation through single transferable vote and secret ballot. Disputes go to the SC.\n- **Vote value:** Arts 55(1)–(2) require uniformity among States and parity between States and the Union. MLA vote = State population ÷ elected MLAs ÷ 1000. MP vote = total MLA votes ÷ elected MPs.\n- **USA (Art II, 12th Amdt):** 538 electors allocated by House and Senate seats. Winner-take-all in 48 States. The winner can lose the popular vote (2000, 2016). A deadlock goes to a contingent election in the House.\n- **Contrasts:** Parity formula vs State-weighted allocation; PR-STV vs plurality; constitutional head vs head of government; both hold the federation together.\n- **Why 1971:** The **42nd Amendment** froze the population base to reward population control, and the **84th Amendment (2001)** extended the freeze to the first census after 2026. This keeps the presidential vote aligned with frozen Lok Sabha seat shares and avoids penalising States that controlled population.\n- **2027 relevance:** Census 2027 will end the freeze for future elections, linking this issue to the delimitation debate.\n\n**Way forward:** Any revision should move together with the delimitation settlement, possibly with degressive weights.\n\n**Conclusion:** India's design favours federal balance over pure majoritarianism. The USA's favours States as units.",
+     "why": "A comparison with another constitution appeared in all 8 years, and the USA in 6 of those 9 questions. 2022 asked about electing the Presidents of India and France in an election year. The President's term ends on 24 Jul 2027, so the election falls just before Mains, and Census 2027 reopens the 1971 population freeze.",
+     "related_pyq": [
+      "2022 Q14: Critically examine the procedures through which the Presidents of India and France are elected.",
+      "2025 Q3: Compare and contrast the President's power to pardon in India and in the USA."
+     ],
+     "sources": [
+      "https://en.wikipedia.org/wiki/2027_census_of_India",
+      "https://pressnewsagency.org/census-2027-self-enumeration-begins-in-four-states-house-to-house-count-from-december-1/"
+     ]
+    },
+    {
+     "no": 5,
+     "text": "Discuss the scope and binding value of the advisory jurisdiction of the Supreme Court under Article 143. Has its recent exercise clarified or complicated the constitutional position on timelines for gubernatorial assent?",
+     "marks": 10,
+     "words": 150,
+     "topic": "Executive & Judiciary · Supreme Court advisory jurisdiction",
+     "confidence": "medium",
+     "answer_outline": "**Intro:** Art 143 lets the President seek the SC's opinion on questions of law or fact of public importance. It is a consultative jurisdiction modelled on the GoI Act 1935.\n\n**Body**\n\n- **Scope:** Art 143(1) is discretionary: the Court \"may\" answer, and declined in the Ayodhya reference (1993). Art 143(2) concerns pre-constitutional treaties, and the Court \"shall\" answer.\n- **Past references:** Kerala Education Bill (1958), Berubari (1960), Keshav Singh (1964), Cauvery (1991: a reference cannot sit in appeal over a judgment), Special Reference 2012 (2G and natural resources).\n- **Binding value:** An opinion is not a \"law declared\" under Art 141 in the strict sense. In practice it is highly persuasive and usually followed.\n- **2025 opinion:** No judicially imposed timelines under Arts 200 and 201, no \"deemed assent\", the merits of Art 200 decisions are non-justiciable, and the Governor is not bound by advice here. This diluted the Apr 2025 two-judge ruling.\n- **Clarified:** It settles the text-based limits and restores the President's and Governor's constitutional discretion.\n- **Complicated:** It raises the question of whether the executive can use Art 143 to revisit a binding judgment. \"Pocket veto\" disputes still have no remedy, and federal friction stays unresolved.\n\n**Way forward:** Codify reasonable time limits by amendment or convention (Sarkaria; Punchhi suggested 6 months for reserved bills). Issue guidelines through the Inter-State Council and adopt a Governor's code of conduct.\n\n**Conclusion:** The opinion clarified the law but left the politics unsettled. Only federal conventions can fill that gap.",
+     "why": "Governor questions (2022, 2026) and judiciary-executive questions recur. The Nov 2025 opinion on Special Reference No. 1 of 2025 reversed parts of a two-judge ruling through Art 143. This new angle avoids repeating 2026's direct Governor question.",
+     "related_pyq": [
+      "2026 Q11: Position of the Governor; nature of his power while giving assent to a bill.",
+      "2022 Q12: Legislative powers of the Governor; re-promulgation of ordinances."
+     ],
+     "sources": [
+      "https://api.sci.gov.in/supremecourt/2025/39157/39157_2025_1_1501_66169_Judgement_20-Nov-2025.pdf",
+      "https://www.barandbench.com/news/governor-verdict-the-11-questions-supreme-court-answered-and-the-3-it-didnt",
+      "https://www.scobserver.in/cases/presidential-reference-on-powers-of-the-governor-and-president/amp/"
+     ]
+    },
+    {
+     "no": 6,
+     "text": "India's official estimates show a sharp decline in multidimensional poverty, while international hunger indices continue to place it in the ‘serious’ category. Reconcile these contrasting assessments and bring out their implications for nutrition policy.",
+     "marks": 10,
+     "words": 150,
+     "topic": "Poverty & Hunger · Poverty and nutrition measurement",
+     "confidence": "high",
+     "answer_outline": "**Intro:** The two measures look at different things. One counts deprivations, the other outcomes for children.\n\n**Body**\n\n- **MPI (NITI, 12 indicators):** Health, education and living standards, plus bank accounts and maternal health. Gains come from housing, sanitation, cooking fuel, electricity and accounts, reflecting scheme saturation.\n- **GHI (4 indicators):** Undernourishment, child stunting, child wasting and under-5 mortality. Three of the four concern children, so it is sensitive to child nutrition outcomes.\n- **Reconciliation:** Asset and service access can improve faster than biological outcomes. NFHS-5 still shows stunting at 35.5%, wasting at 19.3%, and high anaemia. India also contests the methodology (survey-based undernourishment estimate).\n- **Drivers of persistent malnutrition:** Diet diversity, maternal health and age at marriage, WASH, care practices, women's status, and inflation in protein-rich foods.\n- **Policy implications:** Move from calorie security (NFSA, PMGKAY) to nutrition security: Poshan 2.0, Saksham Anganwadi, fortified rice, millets and pulses in PDS, the first 1,000 days, convergence with Jal Jeevan Mission and Swachh Bharat, and better data (NFHS-6, Poshan Tracker).\n\n**Way forward:** Use outcome-based targets for stunting and anaemia, district nutrition plans, and independent measurement.\n\n**Conclusion:** Lower deprivation is necessary but not sufficient. Nutrition outcomes are the real test of welfare governance.",
+     "why": "Poverty, hunger and malnutrition appeared in 7 of 8 papers (2024 Q7 and 2026 Q7 were both 10-markers). The government reports 25 crore people exiting multidimensional poverty, while GHI 2026 again rated India 'serious'.",
+     "related_pyq": [
+      "2026 Q7: Malnutrition... a challenge of social equity, human development and welfare governance.",
+      "2024 Q7: Poverty and malnutrition create a vicious cycle...",
+      "2020 Q16: Analyse the latest UN Multidimensional Poverty Index Report."
+     ],
+     "sources": [
+      "https://prsindia.org/policy/monthly-policy-review/january-2026",
+      "https://en.wikipedia.org/wiki/Global_Hunger_Index"
+     ]
+    },
+    {
+     "no": 7,
+     "text": "Digital public infrastructure in the social sectors must be consent-based and purpose-limited. Examine with reference to the creation of unique academic identities for school students.",
+     "marks": 10,
+     "words": 150,
+     "topic": "Governance, Transparency & e-Governance · Digital governance",
+     "confidence": "medium",
+     "answer_outline": "**Intro:** APAAR (\"One Nation One Student ID\") is a lifelong academic ID linked to DigiLocker and the Academic Bank of Credits.\n\n**Body**\n\n- **Benefits:** Portability across schools and States, tracking of dropouts and learning, credit transfer, fewer fake certificates, evidence-based planning.\n- **Concerns:** Consent obtained in an unequal school setting, profiling, function creep (linking to welfare or policing), breaches, exclusion when Aadhaar authentication fails.\n- **Legal frame:** *Puttaswamy* (2017) proportionality test; DPDP Act 2023 (verifiable parental consent for under-18s, purpose limitation, Data Protection Board). Rules phase in through 2027.\n- **2026 ruling:** APAAR survives, but the consent form must offer an opt-out, and data cannot go to private parties except as the law permits.\n- **Design lessons:** Consent must be real, data minimal, retention limited, and access to services must not depend on enrolment.\n\n**Way forward:** Opt-in by default, independent audits, a grievance redress mechanism, privacy impact assessments, DPB oversight, and parent awareness through School Management Committees.\n\n**Conclusion:** DPI earns trust when it is built around citizens' rights, not administrative convenience.",
+     "why": "e-Governance appeared every year from 2019 to 2025 and was skipped in 2026, so it is due. In Jul 2026 the SC required an opt-out in the APAAR consent form and restricted sharing of student data, which links e-governance, privacy (Art 21) and the DPDP Act.",
+     "related_pyq": [
+      "2025 Q7: e-governance projects have a built-in bias towards technology... than user-centric designs.",
+      "2024 Q18: 'Interactive Service Model' of e-governance."
+     ],
+     "sources": [
+      "https://www.scconline.com/blog/post/2026/08/05/supreme-court-july-2026-explore-key-judgments-and-stories/"
+     ]
+    },
+    {
+     "no": 8,
+     "text": "Balancing national security with the autonomy of civil society has been the stated objective of recent changes to the foreign contribution regulation regime. Critically evaluate.",
+     "marks": 10,
+     "words": 150,
+     "topic": "Pressure Groups, NGOs & Civil Society · FCRA",
+     "confidence": "high",
+     "answer_outline": "**Intro:** FCRA 2010 regulates foreign contributions to protect national interest and the integrity of public life.\n\n**Body**\n\n- **Evolution:** The 2020 amendment banned sub-granting, required an SBI New Delhi account and capped admin expenses at 20%. It was upheld in *Noel Harper* (2022), which held there is no fundamental right to receive foreign funds.\n- **2026 changes:** NGOs must classify their activities. Proselytisation is excluded. The next instalment needs 75% utilisation of the previous one, verified by field inquiry. Social-media handles must be disclosed. The Bill would vest assets in a Designated Authority on cancellation.\n- **Security rationale:** Diversion of funds, foreign influence on protests, conversion concerns, money laundering.\n- **Autonomy concerns:** Art 19(1)(c) (association), chilling effect, an onerous burden on small grassroots NGOs, licence cancellations, vague grounds and executive discretion.\n- **Development cost:** Gaps in health, education and relief work. Weaker accountability actors such as watchdogs and research bodies.\n\n**Way forward:** Risk-based compliance, graded penalties, reasoned orders with appeal to an independent tribunal, sunset reviews, digital transparency instead of physical controls, and encouraging domestic philanthropy and CSR.\n\n**Conclusion:** Regulation should target misuse, not dissent. A trusted civil society also strengthens national security.",
+     "why": "A pressure-group, NGO or civil-society question appeared in all 8 papers (2025: CSOs as anti-State actors). The FCRA Amendment Bill 2026 (assets vest in a Designated Authority) is with a JPC, and the FCRA Rules 2026 add utilisation and disclosure conditions.",
+     "related_pyq": [
+      "2025 Q8: Civil Society Organizations are often perceived as being anti-State actors... Do you agree?",
+      "2021 Q18: Can Civil Society and NGOs present an alternative model of public service delivery?"
+     ],
+     "sources": [
+      "https://prsindia.org/policy/monthly-policy-review/march-2026",
+      "https://prsindia.org/policy/monthly-policy-review/june-2026"
+     ]
+    },
+    {
+     "no": 9,
+     "text": "India's China policy has oscillated between deterrence and engagement. Assess the recent thaw in India-China relations and its limits.",
+     "marks": 10,
+     "words": 150,
+     "topic": "India & Neighbourhood · India-China",
+     "confidence": "high",
+     "answer_outline": "**Intro:** After the 2020 Galwan clash, India tied normal ties to border peace. Since late 2024 it has managed a calibrated thaw.\n\n**Body**\n\n- **Signs of the thaw:** Patrolling arrangements in Depsang and Demchok (Oct 2024); Kailash Mansarovar Yatra and direct flights resumed (2025); summits at SCO Tianjin (2025) and BRICS New Delhi (2026); Press Note 3 eased for FDI from land-border countries.\n- **Drivers:** US tariff pressure and uncertainty, supply-chain needs (APIs, electronics), the Global South agenda, and the economic cost of a freeze.\n- **Limits: security:** Forward deployments and infrastructure on the LAC, no agreed alignment, China-Pakistan collusion (seen in May 2025), the Yarlung Tsangpo (Medog) dam.\n- **Limits: economic and strategic:** Trade deficit and dependence, rare-earth export curbs, BRI in the neighbourhood, Dalai Lama succession, opposition to India's UNSC/NSG bids.\n- **India's approach:** \"Three mutuals\" (respect, sensitivity, interest), de-risking rather than decoupling, and multi-alignment through the Quad, BRICS and SCO.\n\n**Way forward:** Use the Special Representatives mechanism for boundary clarification, CBMs, screened investment in non-sensitive sectors, diversified critical-mineral sources, and stronger deterrence along the LAC.\n\n**Conclusion:** The thaw is tactical. Structural rivalry remains, so engagement needs a base of deterrence.",
+     "why": "China appeared in 2021, 2024 and 2026 (BRI). Since 2024 there has been disengagement at Depsang and Demchok, the PM's 2025 visit to the SCO summit in Tianjin, the Chinese President's first India visit in 7 years for the BRICS summit (Sep 2026), and easing of Press Note 3 (Mar 2026).",
+     "related_pyq": [
+      "2026 Q20: China's BRI has transformed South Asia... strategic implications for India.",
+      "2024 Q9: The West is fostering India as an alternative to reduce dependence on China's supply chain."
+     ],
+     "sources": [
+      "https://en.wikipedia.org/wiki/18th_BRICS_summit",
+      "https://prsindia.org/policy/monthly-policy-review/march-2026",
+      "https://en.wikipedia.org/wiki/Shanghai_Cooperation_Organisation"
+     ]
+    },
+    {
+     "no": 10,
+     "text": "The process of selecting the United Nations Secretary-General reflects the wider crisis of multilateralism. Examine with reference to India's call for ‘reformed multilateralism’.",
+     "marks": 10,
+     "words": 150,
+     "topic": "International Institutions · United Nations",
+     "confidence": "medium",
+     "answer_outline": "**Intro:** Under Art 97 of the UN Charter, the General Assembly appoints the SG on the Security Council's recommendation, so the P5 veto decides the outcome.\n\n**Body**\n\n- **Process:** Reforms in 2016 (GA Res 69/321) brought public candidacies and interactive dialogues, but the outcome is still decided in colour-coded straw polls (red for a P5 \"discourage\").\n- **2026 stalemate:** Every candidate drew at least two vetoes. There has been no woman SG in 80 years, and regional rotation is informal. This reflects P5 polarisation (US vs Russia-China).\n- **Wider crisis:** UNSC paralysis on Ukraine and Gaza, funding cuts, unilateral sanctions and tariffs, and the rise of minilaterals.\n- **India's 'reformed multilateralism':** Expansion of both UNSC categories (G4, L.69 group), IGN text-based negotiations, Global South voice (G20 AU membership), and the BRICS 2026 declaration backing reform.\n- **Obstacles:** Charter Arts 108 and 109 need a two-thirds GA vote plus ratification by all P5. The Uniting for Consensus group opposes new permanent seats.\n\n**Way forward:** A single non-renewable 7-year SG term, a GA vote on multiple nominees, gender and regional fairness norms, time-bound IGN text, and building coalitions with the AU (Ezulwini Consensus).\n\n**Conclusion:** How the UN chooses its leader is a test case for its legitimacy. India's agenda links reform of the process to reform of power.",
+     "why": "International institutions appeared in 6 of 8 papers but were skipped in 2026, so they are due (UN reform was asked in 2025). The 2026 Secretary-General selection stalled, with vetoes against every candidate in the Oct straw poll, and the new SG takes office on 1 Jan 2027.",
+     "related_pyq": [
+      "2025 Q20: The reform process in the United Nations remains unresolved...",
+      "2024 Q19: Effectiveness of the UNSC Counter Terrorism Committee."
+     ],
+     "sources": [
+      "https://en.wikipedia.org/wiki/2026_United_Nations_Secretary-General_selection",
+      "https://en.wikipedia.org/wiki/18th_BRICS_summit"
+     ]
+    },
+    {
+     "no": 11,
+     "text": "“Delimitation based on population alone penalises States that succeeded in controlling population.” Critically examine this statement in the light of the defeat of the Constitution (131st Amendment) Bill, 2026 in the Lok Sabha. Suggest a federally balanced formula for the allocation of seats.",
+     "marks": 15,
+     "words": 250,
+     "topic": "Constitution & Polity · Delimitation and Article 368",
+     "confidence": "high",
+     "answer_outline": "**Intro:** Arts 81, 82 and 170 tie seats to population. The 42nd Amendment froze seat allocation at the 1971 Census, and the 84th Amendment extended the freeze until the first census after 2026.\n\n**Body**\n\n- **The 2026 Bill:** It would have raised the LS cap from 550 to 850 (815 States + 35 UTs), restored population-based readjustment on a census chosen by Parliament (2011 implied), and delinked women's reservation from the census condition. It failed to get two-thirds of members present and voting under Art 368(2).\n- **For population-based delimitation:** \"One person, one vote\" (Art 81(2)(a) uniformity). Constituencies in populous States are badly under-represented.\n- **Against (the statement):** Southern and some smaller States that reached replacement fertility would lose relative weight. This adds to their loss in fiscal devolution, where population is a criterion, and deepens the North-South divide and the sense that good governance is punished.\n- **Federal stakes:** The Rajya Sabha is also population-weighted (Fourth Schedule). There is no second chamber with equal State representation to balance it.\n- **Women's reservation:** Arts 330A, 332A and 334A wait on delimitation, so the Bill's defeat delays implementation.\n- **Balanced formulas:** (a) Enlarge the House with a guarantee that no State loses seats. (b) **Degressive proportionality** (as in the European Parliament). (c) Weight demographic performance, as Finance Commissions do. (d) Cap any State's change in share. (e) Make the Rajya Sabha more equal across States.\n\n**Way forward:** Build consensus through the Inter-State Council or an all-party process before a new Delimitation Commission, delink women's reservation, and phase in changes.\n\n**Conclusion:** Representation must reconcile equality of citizens with the equality of States that the federation rests on.",
+     "why": "This was the top federal news of 2026: a constitutional amendment bill was defeated in the Lok Sabha (298–230 against the required special majority). Federalism appeared 2–3 times every year, and Art 368 limits were asked in 2019 and 2025. Census 2027 now triggers delimitation, and women's reservation (asked in 2026) depends on it.",
+     "related_pyq": [
+      "2026 Q13: How far has the Indian federal framework been successful in accommodating regional and cultural diversities?",
+      "2026 Q2: Evolution of women's reservation from local bodies to Parliament.",
+      "2025 Q12: Procedural and substantive limitations on the amending power of Parliament."
+     ],
+     "sources": [
+      "https://www.livelaw.in/top-stories/lok-sabha-rejects-constitution-131st-bill-2026-on-delimitation-530736",
+      "https://prsindia.org/policy/monthly-policy-review/april-2026",
+      "https://en.wikipedia.org/wiki/Constitution_(131st_Amendment)_Bill,_2026"
+     ]
+    },
+    {
+     "no": 12,
+     "text": "Prolonged pre-trial detention under special laws has made the process itself the punishment. In the light of recent judicial reiteration that ‘bail is the rule’ even under stringent statutes, examine how Article 21 is being balanced against the demands of national security.",
+     "marks": 15,
+     "words": 250,
+     "topic": "Constitution & Polity · Fundamental Rights (Article 21)",
+     "confidence": "medium",
+     "answer_outline": "**Intro:** Most prisoners in India are undertrials, about three-fourths according to NCRB Prison Statistics. Under special laws, bail bars turn detention into punishment before trial.\n\n**Body**\n\n- **Statutory bar:** UAPA s.43-D(5) denies bail if accusations appear \"prima facie true\", read strictly in *Watali* (2019). PMLA s.45 has twin conditions.\n- **Liberty jurisprudence:** *Hussainara Khatoon* (1979, speedy trial), *Maneka Gandhi* (fair procedure), *K.A. Najeeb* (2021, delay overrides the statutory bar), *Satender Kumar Antil* (2022, bail guidelines). The 2026 rulings held that a smaller bench cannot dilute *Najeeb* and that delay must weigh in bail.\n- **Security concerns:** Terror networks, witness intimidation, cross-border links (e.g., the Pahalgam case), the complexity of evidence.\n- **Imbalance:** Low conviction rates and long trials under special laws, overcrowded prisons, the poor lacking surety and legal aid.\n- **Procedural safeguards:** BNSS provision for release after serving part of the maximum sentence, legal aid under Art 39A, and the Review Committee under UAPA.\n\n**Way forward:** Time-bound trials in dedicated courts, periodic review of detention, a comprehensive Bail Act (recommended in *Antil*), better forensics and investigation, legal-aid defence counsel, and accountability for malicious prosecution.\n\n**Conclusion:** Security laws gain legitimacy when liberty stays the norm and detention the exception.",
+     "why": "Art 21 is the most-tested provision (2022, 2023, 2024, 2026). In May 2026 the SC reaffirmed that delay can justify bail even under UAPA s.43-D(5), and prison and undertrial reform keep coming up in Court directions.",
+     "related_pyq": [
+      "2023 Q11: Expanding horizons of the right to life and personal liberty.",
+      "2024 Q12: Right to privacy is intrinsic to life and personal liberty..."
+     ],
+     "sources": [
+      "https://www.scconline.com/blog/post/2026/06/03/supreme-court-may-2026-explore-key-judgments-and-stories/"
+     ]
+    },
+    {
+     "no": 13,
+     "text": "Neither the in-house procedure nor the process of removal under Article 124(4) has so far delivered effective judicial accountability in India. Critically examine this statement in the light of recent developments and suggest reforms that also preserve judicial independence.",
+     "marks": 15,
+     "words": 250,
+     "topic": "Executive & Judiciary · Judicial accountability",
+     "confidence": "high",
+     "answer_outline": "**Intro:** Judicial independence was designed to protect judges from the executive, not to shield them from accountability.\n\n**Body**\n\n- **Removal (Arts 124(4)–(5), 217(1)(b), 218):** \"Proved misbehaviour or incapacity\". A motion needs 100 LS or 50 RS members. A three-member committee inquires under the Judges (Inquiry) Act 1968, then a special majority in each House. No judge has ever been removed (V. Ramaswami 1993; others resigned first).\n- **In-house procedure (1999, after *Ravichandran Iyer* 1995):** Peer inquiry and confidential reports. Its only outcome is advice to resign or the withdrawal of judicial work.\n- **Recent case:** The 2025 cash-at-residence episode. An in-house panel, then a statutory committee that found all charges proved (2026). The case shows both how slow the process is and that it can work.\n- **Structural gaps:** Politicised numbers in Parliament, resignation ends the process, no graded penalties, opacity, voluntary asset declarations, no mechanism for complaints about conduct short of removal.\n- **Independence risks:** Parliamentary scrutiny or a complaints body could be used to intimidate judges (cf. the NJAC debate, 2015).\n\n**Reforms:** Revive a Judicial Standards and Accountability law (2010 Bill) with a peer-led oversight body, graded sanctions, time limits, publish in-house outcomes, mandatory asset disclosure, codify the Restatement of Values (1997), and retain the Art 121 bar on discussing a judge's conduct.\n\n**Conclusion:** Credible accountability strengthens independence. Silence weakens public trust in both.",
+     "why": "Judicial independence and appointments have come up in odd years (2021, 2023, 2025), so 2027 is due. A Judges (Inquiry) Act committee found all charges proved against a High Court judge (report tabled Aug 2026), and the removal process is now before Parliament.",
+     "related_pyq": [
+      "2025 Q11: Constitutional morality... balance between judicial independence and judicial accountability.",
+      "2023 Q1: Constitutionally guaranteed judicial independence is a prerequisite of democracy.",
+      "2025 Q13: Evolution of the collegium system..."
+     ],
+     "sources": [
+      "https://www.scconline.com/blog/post/2026/08/13/justice-yashwant-varma-inquiry-report-all-three-charges-proved/",
+      "https://www.livelaw.in/amp/top-stories/inquiry-committee-submits-report-to-lok-sabha-speaker-in-justice-yashwant-varma-matter-534708",
+      "https://www.theweek.in/news/india/2026/08/12/justice-varma-impeachment-inquiry.html"
+     ]
+    },
+    {
+     "no": 14,
+     "text": "Legislative overrides of judicial decisions have become a recurring feature of Indian law-making. Examine the constitutional limits on such overrides with reference to recent legislation governing the services of Central Armed Police Forces and tribunals.",
+     "marks": 15,
+     "words": 250,
+     "topic": "Executive & Judiciary · Separation of powers",
+     "confidence": "medium",
+     "answer_outline": "**Intro:** Parliament may change the law a judgment rests on, but it cannot overrule the judgment itself.\n\n**Body**\n\n- **Permissible validation:** Remove the *basis* of the judgment by curing the defect retrospectively (*Indian Aluminium Co.* 1996; *S.R. Bhagwat* 1995).\n- **Impermissible override:** Directly nullifying a decision or ordering non-compliance (*Madan Mohan Pathak* 1978; *Cauvery* ordinance 1991). Re-enacting struck-down provisions in a new form (*Madras Bar Assn* 2021; the Tribunals Act provisions struck again Nov 2025).\n- **CAPF Act 2026:** Guarantees IPS deputation quotas (50% of IG, 67%+ of ADG, all DG posts) and allows rules \"notwithstanding court orders\". This tests the line between policy-making and defeating adjudication.\n- **Basic-structure limits:** Judicial review and the rule of law (*Kesavananda*, *Minerva Mills*, *L. Chandra Kumar*), Arts 141 and 144, separation of powers as an implied basic feature (*Indira Gandhi v. Raj Narain*).\n- **Consequences:** Litigation cycles, policy uncertainty, erosion of institutional comity, and cadre morale issues in CAPFs.\n\n**Way forward:** Pre-legislative scrutiny for constitutional compliance, mandatory committee referral of override bills, a Law Ministry opinion tabled with the bill, and dialogue (reasoned legislative responses rather than blanket non-obstante clauses).\n\n**Conclusion:** Checks and balances need both branches to show restraint. Overrides should correct the law, not override justice.",
+     "why": "Separation of powers, judicial legislation and PIL were asked 6 times (2019, 2020, 2022, 2024, 2026 ×2). The CAPF (General Administration) Act 2026 lets rules be made 'notwithstanding court orders', and the Tribunals Reforms Act 2021 re-enacted struck-down provisions before being struck down again in Nov 2025.",
+     "related_pyq": [
+      "2026 Q14: Separation of powers in India compared to the presidential model of the USA.",
+      "2019 Q1: Constitution... based on the principle of 'checks and balance'?",
+      "2020 Q12: Judicial Legislation is antithetical to the doctrine of separation of powers..."
+     ],
+     "sources": [
+      "https://prsindia.org/policy/monthly-policy-review/march-2026",
+      "https://prsindia.org/policy/monthly-policy-review/april-2026",
+      "https://prsindia.org/policy/monthly-policy-review/november-2025"
+     ]
+    },
+    {
+     "no": 15,
+     "text": "Regulation of online real-money gaming has tested the boundaries of Union and State legislative competence. Analyse the constitutional scheme and the judicial doctrines that guide the resolution of such conflicts.",
+     "marks": 15,
+     "words": 250,
+     "topic": "Federalism & Local Government · Distribution of legislative powers",
+     "confidence": "medium",
+     "answer_outline": "**Intro:** Arts 245–254 and the Seventh Schedule divide legislative power. New technologies blur the entries.\n\n**Body**\n\n- **Competing entries:** States have Entry 34, List II (betting and gambling) and Entry 62 (taxes on betting). The Union has Entry 31, List I (communications), the IT Act, Entry 97/Art 248 (residuary), and inter-state trade (Entry 42).\n- **2026 ruling:** Once money is staked, the skill-versus-chance distinction does not matter. Such games are gambling and are not protected under Art 19(1)(g). Contrary High Court views were overruled.\n- **Union law:** The Promotion and Regulation of Online Gaming Act 2025 bans real-money games, and its 2026 Rules set up an Online Gaming Authority, creating overlap with State bans.\n- **Doctrines:** Pith and substance (*Prafulla Kumar*, 1947); incidental encroachment; colourable legislation; harmonious construction; federal supremacy under Art 246(1); repugnancy under Art 254 (Concurrent List only); occupied field.\n- **Wider pattern:** Similar disputes over cooperatives (*Rajendra Shah*, 2021), mining royalty (2024), and AI and data regulation.\n\n**Way forward:** Model laws through the Inter-State Council, cooperative regulation (shared authority), clearer entries (Sarkaria and Punchhi suggestions on residuary powers), and consultation before Union laws that touch State subjects.\n\n**Conclusion:** Doctrines settle cases, but only cooperative design can govern borderless technologies.",
+     "why": "This is a near-repeat of 2019 Q4 (federal supremacy, harmonious construction) on the 4–8-year cycle. In Jul 2026 the SC held that stakes make a game 'betting and gambling' (Entry 34, List II), while the Union's Online Gaming Act 2025 and its 2026 Rules created a parallel national regime.",
+     "related_pyq": [
+      "2019 Q4: Principle of Federal Supremacy and Harmonious Construction have emerged...",
+      "2020 Q11: Indian Constitution exhibits centralising tendencies..."
+     ],
+     "sources": [
+      "https://www.scconline.com/blog/post/2026/08/05/supreme-court-july-2026-explore-key-judgments-and-stories/",
+      "https://prsindia.org/policy/monthly-policy-review/april-2026"
+     ]
+    },
+    {
+     "no": 16,
+     "text": "The Digital Personal Data Protection framework protects privacy but may erode the right to information. Examine this tension and suggest a balance that serves both accountability and individual dignity.",
+     "marks": 15,
+     "words": 250,
+     "topic": "Governance, Transparency & e-Governance · RTI and data protection",
+     "confidence": "high",
+     "answer_outline": "**Intro:** Privacy (*Puttaswamy*, 2017) and the right to know (*Raj Narain*, 1975; RTI Act 2005) both come from Arts 19 and 21, and they must be reconciled.\n\n**Body**\n\n- **Original RTI s.8(1)(j):** Personal information was exempt unless larger public interest justified disclosure. Information that could not be denied to Parliament could not be denied to citizens.\n- **Change:** DPDP s.44(3) exempts all personal information and drops the public-interest override and the proviso.\n- **Accountability impact:** Social audits, beneficiary lists, officials' assets and service records, MPLADS works, and electoral-roll scrutiny all rely on disclosing personal information. CPIOs may now refuse more often (*Girish Deshpande*, 2012, already narrowed access).\n- **Privacy gains:** DPDP Rules 2025 bring consent, purpose limitation, protection of children's data, the Data Protection Board, and penalties.\n- **Governance gaps:** Wide exemptions for the State (s.17), a government-appointed Board, Information Commission vacancies, and weak proactive disclosure under s.4.\n\n**Balance:** Restore a public-interest and harm test, treat public functionaries' official information as public, strengthen s.4 suo motu disclosure, issue joint guidelines from the CIC and DPB, use redaction rather than refusal, and keep a journalistic and research exemption.\n\n**Way forward:** Parliamentary review of the RTI Act and CIC (a 2026-27 committee subject), and timely appointments.\n\n**Conclusion:** Privacy should protect citizens from the State, not the State from citizens.",
+     "why": "Transparency and RTI questions came in 2020, 2024 and 2026, and e-governance is due after skipping 2026. The DPDP Rules 2025 phase in by mid-2027, and s.44(3) of the DPDP Act amended RTI s.8(1)(j) to exempt all personal information without a public-interest override.",
+     "related_pyq": [
+      "2020 Q2: Recent amendments to the RTI Act... autonomy and independence of the Information Commission.",
+      "2026 Q16: Transparency and accountability... trust of stakeholders... Comment."
+     ],
+     "sources": [
+      "https://prsindia.org/policy/monthly-policy-review/november-2025",
+      "https://prsindia.org/policy/monthly-policy-review/october-2026"
+     ]
+    },
+    {
+     "no": 17,
+     "text": "Converting a demand-driven employment guarantee into a normatively capped centrally sponsored scheme changes its essential character. Critically examine with reference to the law that has replaced the Mahatma Gandhi National Rural Employment Guarantee Act, 2005.",
+     "marks": 15,
+     "words": 250,
+     "topic": "Welfare Schemes & Vulnerable Sections · Rural employment guarantee",
+     "confidence": "high",
+     "answer_outline": "**Intro:** MGNREGA (2005) gave Art 41 (right to work) the force of law as a demand-driven, self-targeting entitlement.\n\n**Body**\n\n- **New Act:** 125 days per household; the unemployment allowance is retained; a CSS cost-share of 60:40 (90:10 for NE and Himalayan States); States bear spending above normative allocations. From year 2, allocations are performance-linked using 16th FC parameters. Work may pause for up to 60 days in peak farm season. Wages are DBT-only with biometric authentication. Social audit every 6 months.\n- **What improves:** More days of work, geospatial planning, asset quality, accountability metrics, reduced leakage.\n- **What changes in character:** A normative cap makes the entitlement depend on the budget, so demand can be rationed. States now carry fiscal risk, which may suppress demand in poorer States. The seasonal pause weakens the bargaining power of landless labour. Biometric-only payment can exclude people.\n- **Federal angle:** States get more say in scheme design but take on more liability. They were partly consulted, and the change follows the end of revenue-deficit grants.\n- **Evidence from MGNREGA:** It cushioned shocks (COVID-19), raised rural wages and women's participation, but wage delays and pending liabilities persisted.\n\n**Way forward:** A floor guarantee not capped by allocation, compensation for wage delays, inflation-indexed wages, flexibility for States on the pause, independent social-audit units, and a grievance mechanism.\n\n**Conclusion:** Efficiency reforms should not turn a right into a scheme. Design must keep the guarantee real.",
+     "why": "2026 Q17 asked whether rights-based welfare can work under fragmented governance, and welfare design appears regularly. The VB-G RAM G Act 2025 (in force 1 Jul 2026) is the biggest welfare-law change in two decades: 125 days, a 60:40 cost-share, normative allocations and a 60-day seasonal pause.",
+     "related_pyq": [
+      "2026 Q17: Can the constitutional mandate of rights-based welfare be effectively realised...?",
+      "2019 Q18: Performance of welfare schemes... absence of awareness and active involvement."
+     ],
+     "sources": [
+      "https://prsindia.org/policy/monthly-policy-review/december-2025",
+      "https://prsindia.org/policy/monthly-policy-review/july-2026",
+      "https://www.newsonair.gov.in/winter-session-of-parliament-concludes-after-passing-8-bills-including-viksit-bharat-g-ram-g-bill"
+     ]
+    },
+    {
+     "no": 18,
+     "text": "A single regulator for higher education promises coherence but risks over-centralisation. Critically examine the proposed restructuring of higher education regulation in India with reference to the constitutional distribution of powers over education.",
+     "marks": 15,
+     "words": 250,
+     "topic": "Health, Education & Human Resources · Higher education regulation",
+     "confidence": "medium",
+     "answer_outline": "**Intro:** India's higher education has been governed by many overlapping regulators. NEP 2020 proposed \"light but tight\" regulation through a single body (HECI).\n\n**Body**\n\n- **Bill:** A single Adhishthan with councils replaces UGC, AICTE and NCTE. It has no grant-making powers, so funding stays with the Ministry. Penalties range from ₹10–70 lakh. Medical and legal education are excluded.\n- **Earlier recommendations:** Yash Pal Committee (2009) and the Knowledge Commission (2006) proposed an independent overarching regulator (NCHER).\n- **Constitutional frame:** Entry 66, List I (coordination and determination of standards); Entry 25, List III (education); Entry 32, List II (universities). State universities enrol most students.\n- **Coherence gains:** Ends duplication and inspection-raj, allows outcome-based accreditation and easier multidisciplinarity.\n- **Centralisation risks:** Ministry control of funds and rules, limited State representation, uniform templates for diverse systems, threat to university autonomy. The stayed equity regulations show the risk of top-down rules.\n\n**Way forward:** Statutory independence, State representation and concurrence on matters affecting State universities, funding through an arm's-length body, transparent rule-making with consultation, phased transition, and graded rather than punitive enforcement.\n\n**Conclusion:** One regulator can raise quality only if it is independent of government and respects federal diversity.",
+     "why": "Education or skills questions appeared in 7 of 8 papers (2026 Q18: education as welfare vs strategic investment). The Viksit Bharat Shiksha Adhishthan Bill 2025, which would replace UGC, AICTE and NCTE, is with a JPC. The SC also stayed the UGC Equity Regulations 2026.",
+     "related_pyq": [
+      "2026 Q18: Should education be treated primarily as a welfare obligation... or as a strategic investment?",
+      "2020 Q18: National Education Policy 2020 is in conformity with SDG-4..."
+     ],
+     "sources": [
+      "https://prsindia.org/policy/monthly-policy-review/december-2025",
+      "https://prsindia.org/sessiontrack/winter-session-2025/session-wrap",
+      "https://prsindia.org/policy/monthly-policy-review/january-2026"
+     ]
+    },
+    {
+     "no": 19,
+     "text": "Strategic autonomy is tested most when a strategic partner resorts to economic coercion. Critically examine India's response to recent tariff measures by the USA while maintaining its energy ties with other countries.",
+     "marks": 15,
+     "words": 250,
+     "topic": "Effect of Policies of Developed/Developing Countries & Diaspora · India-USA",
+     "confidence": "high",
+     "answer_outline": "**Intro:** Strategic autonomy means India decides its interests itself, even with partners. US tariff coercion in 2025–26 tested this.\n\n**Body**\n\n- **Measures:** A 25% \"reciprocal\" tariff plus a 25% Russian-oil penalty (2025). A framework for an interim trade agreement (Feb 2026: 18% rate, penalty removed, large Indian purchase commitments). The US Supreme Court held IEEPA tariffs illegal (Feb 2026). A Section 301 tariff of 10% followed (Jul 2026), and sanctions on Indian firms with Iran links.\n- **India's response:** Negotiation rather than retaliation, keeping energy diversified (Russia became the top crude supplier during the Hormuz crisis), an FTA wave (EU, UK, NZ, Oman), export relief (RELIEF scheme), and tech and minerals cooperation with the US (critical-minerals framework, Quad).\n- **Assessment (gains):** Kept the strategic partnership and Quad intact, preserved energy security, diversified markets, and stayed in WTO-consistent diplomacy.\n- **Assessment (costs):** Labour-intensive exports such as textiles and gems were hurt, uncertainty deterred investment, purchase commitments limit policy space, and sanctions expose Indian firms.\n- **Multi-alignment:** BRICS chairship (\"not against anyone\"), G7 Evian partner, Quad foreign ministers' meeting in New Delhi.\n\n**Way forward:** Conclude a balanced BTA, diversify energy (US LNG, Africa, strategic reserves), invest in domestic competitiveness, use dispute mechanisms, and keep technology partnerships (TRUST) separate from trade quarrels.\n\n**Conclusion:** Autonomy is preserved not by rhetoric but by economic resilience and a wide set of partners.",
+     "why": "The 'effect of developed countries' policies' heading appears almost every year, and US questions came in 2019, 2020, 2021, 2023 and 2024 but not in 2025–26. Since 2025 the US has imposed a 50% tariff including a Russian-oil penalty, agreed a Feb 2026 interim framework, seen its Supreme Court strike down IEEPA tariffs, and added a Section 301 levy in Jul 2026.",
+     "related_pyq": [
+      "2025 Q10: With the waning of globalization, post-Cold War world is becoming a site of sovereign nationalism.",
+      "2019 Q20: What introduces friction into the ties between India and the United States...",
+      "2024 Q9: The West is fostering India as an alternative to reduce dependence on China's supply chain."
+     ],
+     "sources": [
+      "https://www.whitehouse.gov/fact-sheets/2026/02/fact-sheet-the-united-states-and-india-announce-historic-trade-deal/",
+      "https://prsindia.org/policy/monthly-policy-review/february-2026",
+      "https://prsindia.org/policy/monthly-policy-review/may-2026"
+     ]
+    },
+    {
+     "no": 20,
+     "text": "Political transition in Bangladesh has coincided with the expiry of a key water-sharing arrangement with India. Examine the challenges in India-Bangladesh relations and suggest a basin-level approach for the renewal of the Ganga Water Treaty.",
+     "marks": 15,
+     "words": 250,
+     "topic": "India & Neighbourhood · India-Bangladesh",
+     "confidence": "high",
+     "answer_outline": "**Intro:** Bangladesh is central to India's Neighbourhood First and Act East policies, and to the security of its North-East. The 2024–26 political change has tested this relationship.\n\n**Body**\n\n- **Political:** A new government after the Feb 2026 election; an extradition demand concerning the former PM (Extradition Treaty 2013 has a political-offence exception); anti-India mobilisation; high-level visits made conditional; Dhaka declined the BRICS summit invitation.\n- **Security and border:** 4,096 km border with about 689 km unfenced; migration; radical groups; LBA 2015 demarcation still to be completed.\n- **Water:** The Ganga (Farakka) Treaty of 1996 sets 30-year lean-season (Jan–May) sharing and is expiring. The Teesta agreement is still unsigned, with West Bengal's objections. The Joint Rivers Commission meets irregularly.\n- **External actors:** China's role in the Teesta project and ports; Pakistan outreach.\n- **Continuing cooperation:** Fuel supplies during the Hormuz crisis, power and rail links, trade (India's largest South Asian trade partner).\n\n**Basin-level approach:** Augment lean flows with storage in upstream Nepal and Bhutan (Kosi, Sapta Kosi); joint data-sharing and flood forecasting; climate-variability clauses and review every 5–10 years; package the Ganga, Teesta and common rivers together; involve riparian States (West Bengal, Bihar) through federal consultation; use BBIN and BIMSTEC frameworks.\n\n**Way forward:** Engage all political parties, deliver people-centric projects, manage the border humanely, and stay patient on sensitive bilateral issues.\n\n**Conclusion:** Shared rivers can be the strongest anchor of ties if renewal is treated as cooperation, not concession.",
+     "why": "The immediate neighbourhood was asked in 2022, 2024 and 2026 (Q20 slot), but Bangladesh has never been asked bilaterally. A BNP-led government took office after the Feb 2026 election, ties are strained over an extradition demand, and the 1996 Ganga Treaty expires in Dec 2026.",
+     "related_pyq": [
+      "2022 Q9: India is an age-old friend of Sri Lanka... India's role in the recent crisis.",
+      "2024 Q20: Geopolitical and geostrategic importance of Maldives for India..."
+     ],
+     "sources": [
+      "https://en.wikipedia.org/wiki/2026_Bangladeshi_general_election",
+      "https://en.wikipedia.org/wiki/Bangladesh–India_relations",
+      "https://prsindia.org/policy/monthly-policy-review/december-2025"
+     ]
+    }
+   ]
+  }
+ ],
+ "notes": "\n**How the two sets were built**\n\n- **Format:** Both sets copy the real 2019–2026 paper: 20 compulsory questions, Q1–10 at 10 marks/150 words and Q11–20 at 15 marks/250 words, 250 marks in three hours. The cover instructions are verbatim from the 2026 paper.\n- **Slots:** Each set follows the layout used in all eight years: polity in Q1–5 and Q11–15, governance and social justice in Q6–8 and Q16–18, international relations in Q9–10 and Q19–20 (always 4 questions, 50 marks).\n- **Choosing ideas:** Every idea draws on three things. (1) Recurring slots: a comparison with another constitution, pressure groups or civil society, and a commission or body appear every year. (2) The 4–6-year near-repeat cycle and the 'due' list from the 2019–2026 analysis: e-governance, local government, fiscal federalism, judicial accountability, health, Parliament's functioning, a UN question, and never-asked neighbours. (3) The strongest Nov 2025 – Nov 2026 news in the team's current-affairs digest. No question rests on a fact the digest marks unverified or in conflict.\n- **Complementary:** Sets A and B together hold 40 different question ideas with no duplicates. The highest-probability ideas are split between them. **Set A:** delimitation, judicial accountability, ECI independence, the Presidential election compared with the USA, DPDP vs RTI, the MGNREGA replacement, poverty vs hunger, FCRA, China, US tariffs, Bangladesh. **Set B:** 16th Finance Commission, Parliament's decline, Panchayats, the NEET/NTA crisis, health financing, caste census, Indus Waters Treaty, West Asia, FTAs, removal of detained ministers.\n- **Confidence labels:** These are honest estimates. *High* means a recurring slot plus a major news hook. *Medium* means the pattern or the hook is weaker. *Low* means a deliberate coverage bet.\n\n**How to use them**\n\n1. Write one set as a timed 3-hour mock: about 7 minutes per 10-marker and 11 per 15-marker. Then compare your answers with the outlines.\n2. Use the outlines as revision maps. Each lists the Articles, cases, committees and data that examiners reward.\n3. Re-check news hooks closer to Mains: the outcome of the judicial removal motion, ONOE and 130th Amendment JPC reports, the delimitation re-run, Census 2027 data and the Presidential election (Jul 2027).\n"
+}

@@ -1,0 +1,1066 @@
+{
+ "mains-essay-set-a": {
+  "1": [
+   {
+    "id": "ins_essay_air99_tejasvi-deshpande_py-updated#e3",
+    "level": "close"
+   }
+  ],
+  "2": [
+   {
+    "id": "next_2024_essay_t02_air1_shakti-dubey#e21",
+    "level": "related"
+   }
+  ],
+  "3": [
+   {
+    "id": "ins_essay_air8_raj-krishna-jha_py-updated#e18",
+    "level": "related"
+   }
+  ],
+  "4": [
+   {
+    "id": "next_2025_essay_anu-t01_air9_astha-jain#e19",
+    "level": "related"
+   }
+  ],
+  "5": [
+   {
+    "id": "next_2023_essay_t04_air5_ruhani#e13",
+    "level": "related"
+   }
+  ],
+  "6": [
+   {
+    "id": "next_2024_essay_t03_air1_shakti-dubey#e9",
+    "level": "area"
+   }
+  ],
+  "7": [
+   {
+    "id": "next_2025_essay_anu-t05_air27_vikas#e7",
+    "level": "area"
+   }
+  ],
+  "8": [
+   {
+    "id": "next_2024_essay_t04_air1_shakti-dubey#e8",
+    "level": "related"
+   }
+  ]
+ },
+ "mains-essay-set-b": {
+  "1": [
+   {
+    "id": "next_2025_essay_t01_air8_pakshal-secretry#e7",
+    "level": "related"
+   }
+  ],
+  "2": [
+   {
+    "id": "ins_essay_air8_raj-krishna-jha_py-updated#e18",
+    "level": "close"
+   }
+  ],
+  "3": [
+   {
+    "id": "next_2024_essay_t05_air1_shakti-dubey#e21",
+    "level": "close"
+   }
+  ],
+  "4": [
+   {
+    "id": "next_2023_essay_t02_air1_aditya-srivastava#e17",
+    "level": "area"
+   }
+  ],
+  "5": [
+   {
+    "id": "next_2024_essay_t06_air78_abhishek-singh#e6",
+    "level": "area"
+   }
+  ],
+  "6": [
+   {
+    "id": "ins_essay_air446_madhavi_ers-copy-2#e17",
+    "level": "area"
+   }
+  ],
+  "7": [
+   {
+    "id": "ins_essay_air9_kanika_goyal_ries_essay#e2",
+    "level": "area"
+   }
+  ],
+  "8": [
+   {
+    "id": "next_2023_essay_t04_air5_ruhani#e1",
+    "level": "related"
+   }
+  ]
+ },
+ "mains-gs1-set-a": {
+  "1": [
+   {
+    "id": "next_2023_gs1_t05_air9_nausheen#10",
+    "level": "related"
+   }
+  ],
+  "2": [
+   {
+    "id": "next_2023_gs1_t01_air5_ruhani#13",
+    "level": "area"
+   }
+  ],
+  "3": [
+   {
+    "id": "next_2024_gs1_t09_air121_priyanshu-mishra#3",
+    "level": "related"
+   }
+  ],
+  "4": [
+   {
+    "id": "next_2025_gs1_t01_air3_akansh-dhull#17",
+    "level": "related"
+   }
+  ],
+  "5": [
+   {
+    "id": "next_2023_gs1_t05_air9_nausheen#7",
+    "level": "related"
+   }
+  ],
+  "6": [
+   {
+    "id": "next_2025_gs1_t01_air3_akansh-dhull#5",
+    "level": "area"
+   }
+  ],
+  "7": [
+   {
+    "id": "next_2024_gs1_t09_air121_priyanshu-mishra#14",
+    "level": "related"
+   }
+  ],
+  "8": [
+   {
+    "id": "next_2025_gs1_t01_air3_akansh-dhull#10",
+    "level": "related"
+   }
+  ],
+  "9": [
+   {
+    "id": "next_2025_gs1_t16_air44_deeksha-chourasiya#7",
+    "level": "close"
+   }
+  ],
+  "10": [
+   {
+    "id": "next_2025_gs3_t17_air351_aditi-arora#4",
+    "level": "close"
+   }
+  ],
+  "11": [
+   {
+    "id": "next_2025_gs1_t05_air8_pakshal-secretry#1",
+    "level": "area"
+   }
+  ],
+  "12": [
+   {
+    "id": "ins_gs1_air446_madhavi_py-updated#9",
+    "level": "related"
+   }
+  ],
+  "13": [
+   {
+    "id": "next_2024_gs1_t02_air55_ritika-chitlangia#9",
+    "level": "area"
+   }
+  ],
+  "14": [
+   {
+    "id": "next_2023_gs1_t05_air9_nausheen#5",
+    "level": "area"
+   }
+  ],
+  "15": [
+   {
+    "id": "next_2025_gs1_t05_air8_pakshal-secretry#6",
+    "level": "area"
+   }
+  ],
+  "16": [
+   {
+    "id": "next_2023_gs1_t05_air9_nausheen#13",
+    "level": "related"
+   }
+  ],
+  "17": [
+   {
+    "id": "next_2024_gs1_t09_air121_priyanshu-mishra#5",
+    "level": "related"
+   }
+  ],
+  "18": [
+   {
+    "id": "next_2024_gs1_t09_air121_priyanshu-mishra#13",
+    "level": "related"
+   }
+  ],
+  "19": [
+   {
+    "id": "next_2024_gs1_t09_air121_priyanshu-mishra#19",
+    "level": "area"
+   }
+  ],
+  "20": [
+   {
+    "id": "next_2025_gs2_t16_air44_deeksha-chourasiya#1",
+    "level": "related"
+   }
+  ]
+ },
+ "mains-gs1-set-b": {
+  "1": [
+   {
+    "id": "next_2024_gs1_t09_air121_priyanshu-mishra#2",
+    "level": "related"
+   }
+  ],
+  "2": [
+   {
+    "id": "next_2024_gs1_t09_air121_priyanshu-mishra#12",
+    "level": "area"
+   }
+  ],
+  "3": [
+   {
+    "id": "next_2025_gs1_t01_air3_akansh-dhull#2",
+    "level": "area"
+   }
+  ],
+  "4": [
+   {
+    "id": "ins_gs1_air446_madhavi_py-updated#10",
+    "level": "related"
+   }
+  ],
+  "5": [
+   {
+    "id": "next_2025_gs1_t01_air3_akansh-dhull#5",
+    "level": "related"
+   }
+  ],
+  "6": [
+   {
+    "id": "next_2024_gs1_t05_air12_ashi-sharma#4",
+    "level": "area"
+   }
+  ],
+  "7": [
+   {
+    "id": "next_2024_gs1_t02_air55_ritika-chitlangia#14",
+    "level": "related"
+   }
+  ],
+  "8": [
+   {
+    "id": "ins_gs1_air446_madhavi_ers-copy-2#9",
+    "level": "related"
+   }
+  ],
+  "9": [
+   {
+    "id": "next_2025_gs2_t16_air44_deeksha-chourasiya#8",
+    "level": "area"
+   }
+  ],
+  "10": [
+   {
+    "id": "next_2023_gs1_t05_air9_nausheen#15",
+    "level": "related"
+   }
+  ],
+  "11": [
+   {
+    "id": "ins_gs1_air446_madhavi_ers-copy-2#1",
+    "level": "close"
+   }
+  ],
+  "12": [
+   {
+    "id": "next_2025_gs1_t01_air3_akansh-dhull#6",
+    "level": "area"
+   }
+  ],
+  "13": [
+   {
+    "id": "next_2025_gs1_t01_air3_akansh-dhull#11",
+    "level": "related"
+   }
+  ],
+  "14": [
+   {
+    "id": "next_2024_gs1_t09_air121_priyanshu-mishra#14",
+    "level": "close"
+   }
+  ],
+  "15": [
+   {
+    "id": "next_2025_gs1_t01_air3_akansh-dhull#17",
+    "level": "close"
+   }
+  ],
+  "16": [
+   {
+    "id": "next_2023_gs1_t05_air9_nausheen#13",
+    "level": "area"
+   }
+  ],
+  "17": [
+   {
+    "id": "next_2024_gs1_t02_air55_ritika-chitlangia#8",
+    "level": "related"
+   }
+  ],
+  "18": [
+   {
+    "id": "next_2025_gs1_t16_air44_deeksha-chourasiya#7",
+    "level": "related"
+   }
+  ],
+  "19": [
+   {
+    "id": "next_2025_gs1_t01_air3_akansh-dhull#8",
+    "level": "close"
+   }
+  ],
+  "20": [
+   {
+    "id": "ins_gs1_air446_madhavi_py-updated#6",
+    "level": "related"
+   }
+  ]
+ },
+ "mains-gs2-set-a": {
+  "1": [
+   {
+    "id": "next_2024_gs2_t10_air121_priyanshu-mishra#3",
+    "level": "related"
+   }
+  ],
+  "2": [
+   {
+    "id": "ins_gs2_air446_madhavi_ers-copy-2#10",
+    "level": "related"
+   }
+  ],
+  "3": [
+   {
+    "id": "next_2025_gs2_t06_air8_pakshal-secretry#9",
+    "level": "close"
+   }
+  ],
+  "4": [
+   {
+    "id": "next_2024_gs2_t06_air12_ashi-sharma#13",
+    "level": "related"
+   }
+  ],
+  "5": [
+   {
+    "id": "next_2025_gs2_t06_air8_pakshal-secretry#2",
+    "level": "close"
+   }
+  ],
+  "6": [
+   {
+    "id": "next_2023_gs2_t06_air9_nausheen#6",
+    "level": "related"
+   }
+  ],
+  "7": [
+   {
+    "id": "next_2024_gs2_t06_air12_ashi-sharma#7",
+    "level": "related"
+   }
+  ],
+  "8": [
+   {
+    "id": "ins_gs2_air446_madhavi_ppers-copy#11",
+    "level": "close"
+   }
+  ],
+  "9": [
+   {
+    "id": "next_2023_gs2_t02_air5_ruhani#19",
+    "level": "close"
+   }
+  ],
+  "10": [
+   {
+    "id": "ins_gs2_air446_madhavi_ppers-copy#6",
+    "level": "related"
+   }
+  ],
+  "11": [
+   {
+    "id": "next_2023_gs2_t06_air9_nausheen#11",
+    "level": "close"
+   }
+  ],
+  "12": [
+   {
+    "id": "next_2023_gs2_t02_air5_ruhani#13",
+    "level": "related"
+   }
+  ],
+  "13": [
+   {
+    "id": "next_2023_gs2_t06_air9_nausheen#10",
+    "level": "area"
+   }
+  ],
+  "14": [
+   {
+    "id": "next_2025_gs2_t02_air4_raghav-jhunjhunwala#4",
+    "level": "related"
+   }
+  ],
+  "15": [
+   {
+    "id": "next_2024_gs2_t03_air55_ritika-chitlangia#17",
+    "level": "related"
+   }
+  ],
+  "16": [
+   {
+    "id": "ins_gs2_air192_apsara_opper-copy#11",
+    "level": "close"
+   }
+  ],
+  "17": [
+   {
+    "id": "next_2025_gs3_t02_air21_shubham-singh#3",
+    "level": "related"
+   }
+  ],
+  "18": [
+   {
+    "id": "next_2024_gs2_t06_air12_ashi-sharma#15",
+    "level": "related"
+   }
+  ],
+  "19": [
+   {
+    "id": "next_2025_gs2_anv-t02_air281_mohit-aggarwal-nadbaiwalla#16",
+    "level": "related"
+   }
+  ],
+  "20": [
+   {
+    "id": "next_2024_gs2_t02_air9_aditya-vikram-agarwal#20",
+    "level": "related"
+   }
+  ]
+ },
+ "mains-gs2-set-b": {
+  "1": [
+   {
+    "id": "next_2024_gs2_t03_air55_ritika-chitlangia#7",
+    "level": "related"
+   }
+  ],
+  "2": [
+   {
+    "id": "next_2023_gs2_t02_air5_ruhani#13",
+    "level": "area"
+   }
+  ],
+  "3": [
+   {
+    "id": "next_2025_gs2_anv-t02_air281_mohit-aggarwal-nadbaiwalla#10",
+    "level": "related"
+   }
+  ],
+  "4": [
+   {
+    "id": "next_2025_gs2_t06_air8_pakshal-secretry#2",
+    "level": "area"
+   }
+  ],
+  "5": [
+   {
+    "id": "ins_gs2_air446_madhavi_ppers-copy#8",
+    "level": "related"
+   }
+  ],
+  "6": [
+   {
+    "id": "next_2025_gs2_t04_air53_kiran-kamate#8",
+    "level": "related"
+   }
+  ],
+  "7": [
+   {
+    "id": "next_2025_gs2_t17_air44_deeksha-chourasiya#10",
+    "level": "close"
+   }
+  ],
+  "8": [
+   {
+    "id": "next_2025_gs3_t02_air21_shubham-singh#3",
+    "level": "related"
+   }
+  ],
+  "9": [
+   {
+    "id": "next_2024_gs1_t04_air55_ritika-chitlangia#19",
+    "level": "related"
+   }
+  ],
+  "10": [
+   {
+    "id": "next_2024_gs2_t02_air9_aditya-vikram-agarwal#20",
+    "level": "related"
+   }
+  ],
+  "11": [
+   {
+    "id": "next_2025_gs2_anv-t02_air281_mohit-aggarwal-nadbaiwalla#7",
+    "level": "close"
+   }
+  ],
+  "12": [
+   {
+    "id": "next_2025_gs2_t02_air4_raghav-jhunjhunwala#10",
+    "level": "close"
+   }
+  ],
+  "13": [
+   {
+    "id": "next_2024_gs2_t10_air121_priyanshu-mishra#14",
+    "level": "close"
+   }
+  ],
+  "14": [
+   {
+    "id": "next_2024_gs2_t02_air9_aditya-vikram-agarwal#4",
+    "level": "related"
+   }
+  ],
+  "15": [
+   {
+    "id": "next_2025_gs3_t02_air21_shubham-singh#7",
+    "level": "close"
+   }
+  ],
+  "16": [
+   {
+    "id": "next_2023_gs2_t02_air5_ruhani#6",
+    "level": "area"
+   }
+  ],
+  "17": [
+   {
+    "id": "next_2024_gs2_t02_air9_aditya-vikram-agarwal#16",
+    "level": "close"
+   }
+  ],
+  "18": [
+   {
+    "id": "next_2025_gs2_anv-t02_air281_mohit-aggarwal-nadbaiwalla#13",
+    "level": "close"
+   }
+  ],
+  "19": [
+   {
+    "id": "next_2025_gs2_anv-t02_air281_mohit-aggarwal-nadbaiwalla#6",
+    "level": "close"
+   }
+  ],
+  "20": [
+   {
+    "id": "next_2023_gs2_t04_air106_mahi-sharma#10",
+    "level": "close"
+   }
+  ]
+ },
+ "mains-gs3-set-a": {
+  "1": [
+   {
+    "id": "next_2024_gs3_t12_air41_sachin-basavaraj-guttur#3",
+    "level": "related"
+   }
+  ],
+  "2": [
+   {
+    "id": "ins_gs3_air192_apsara_opper-copy#17",
+    "level": "related"
+   }
+  ],
+  "3": [
+   {
+    "id": "next_2024_gs3_t03_air6_komal-punia#6",
+    "level": "related"
+   }
+  ],
+  "4": [
+   {
+    "id": "next_2024_gs3_t05_air55_ritika-chitlangia#8",
+    "level": "close"
+   }
+  ],
+  "5": [
+   {
+    "id": "next_2023_gs3_t07_air9_nausheen#11",
+    "level": "close"
+   }
+  ],
+  "6": [
+   {
+    "id": "next_2025_gs3_t06_air58_mohit-gupta#6",
+    "level": "close"
+   }
+  ],
+  "7": [
+   {
+    "id": "next_2025_gs3_t26_air44_deeksha-chourasiya#5",
+    "level": "close"
+   }
+  ],
+  "8": [
+   {
+    "id": "next_2025_gs3_t07_air4_raghav-jhunjhunwala#5",
+    "level": "related"
+   }
+  ],
+  "9": [
+   {
+    "id": "next_2025_gs3_t01_air21_shubham-singh#3",
+    "level": "close"
+   }
+  ],
+  "10": [
+   {
+    "id": "next_2025_gs3_t07_air4_raghav-jhunjhunwala#7",
+    "level": "related"
+   }
+  ],
+  "11": [
+   {
+    "id": "next_2023_gs3_t03_air5_ruhani#2",
+    "level": "close"
+   }
+  ],
+  "12": [
+   {
+    "id": "ins_gs3_air192_apsara_per-copy-2#1",
+    "level": "close"
+   }
+  ],
+  "13": [
+   {
+    "id": "next_2025_gs3_t05_air53_kiran-kamate#7",
+    "level": "close"
+   }
+  ],
+  "14": [
+   {
+    "id": "next_2025_gs3_anv-t03_air281_mohit-aggarwal-nadbaiwalla#11",
+    "level": "close"
+   }
+  ],
+  "15": [
+   {
+    "id": "next_2025_gs3_t07_air4_raghav-jhunjhunwala#11",
+    "level": "close"
+   }
+  ],
+  "16": [
+   {
+    "id": "next_2024_gs3_t07_air77_neelesh-goyal#16",
+    "level": "related"
+   }
+  ],
+  "17": [
+   {
+    "id": "next_2025_gs3_t03_air4_raghav-jhunjhunwala#6",
+    "level": "related"
+   }
+  ],
+  "18": [
+   {
+    "id": "next_2025_gs3_t03_air4_raghav-jhunjhunwala#7",
+    "level": "close"
+   }
+  ],
+  "19": [
+   {
+    "id": "next_2024_gs3_t24_air41_sachin-basavaraj-guttur#8",
+    "level": "related"
+   }
+  ],
+  "20": [
+   {
+    "id": "next_2025_gs3_anv-t03_air281_mohit-aggarwal-nadbaiwalla#9",
+    "level": "related"
+   }
+  ]
+ },
+ "mains-gs3-set-b": {
+  "1": [
+   {
+    "id": "next_2025_gs3_t03_air4_raghav-jhunjhunwala#1",
+    "level": "related"
+   }
+  ],
+  "2": [
+   {
+    "id": "next_2025_gs3_t03_air4_raghav-jhunjhunwala#10",
+    "level": "area"
+   }
+  ],
+  "3": [
+   {
+    "id": "ins_gs3_air192_apsara_per-copy-2#16",
+    "level": "close"
+   }
+  ],
+  "4": [
+   {
+    "id": "next_2025_gs3_t03_air4_raghav-jhunjhunwala#12",
+    "level": "related"
+   }
+  ],
+  "5": [
+   {
+    "id": "next_2025_gs3_t06_air58_mohit-gupta#6",
+    "level": "area"
+   }
+  ],
+  "6": [
+   {
+    "id": "next_2025_gs3_anv-t03_air281_mohit-aggarwal-nadbaiwalla#5",
+    "level": "close"
+   }
+  ],
+  "7": [
+   {
+    "id": "next_2023_gs3_t03_air5_ruhani#15",
+    "level": "related"
+   }
+  ],
+  "8": [
+   {
+    "id": "next_2025_gs3_t03_air4_raghav-jhunjhunwala#14",
+    "level": "related"
+   }
+  ],
+  "9": [
+   {
+    "id": "next_2024_gs3_t24_air41_sachin-basavaraj-guttur#4",
+    "level": "close"
+   }
+  ],
+  "10": [
+   {
+    "id": "next_2024_gs3_t24_air41_sachin-basavaraj-guttur#9",
+    "level": "related"
+   }
+  ],
+  "11": [
+   {
+    "id": "next_2023_gs3_t07_air9_nausheen#9",
+    "level": "area"
+   }
+  ],
+  "12": [
+   {
+    "id": "next_2025_gs3_t05_air53_kiran-kamate#6",
+    "level": "area"
+   }
+  ],
+  "13": [
+   {
+    "id": "next_2024_gs3_t05_air55_ritika-chitlangia#6",
+    "level": "close"
+   }
+  ],
+  "14": [
+   {
+    "id": "next_2024_gs3_t07_air77_neelesh-goyal#14",
+    "level": "close"
+   }
+  ],
+  "15": [
+   {
+    "id": "next_2024_gs3_t07_air77_neelesh-goyal#5",
+    "level": "related"
+   }
+  ],
+  "16": [
+   {
+    "id": "next_2025_gs3_t03_air4_raghav-jhunjhunwala#5",
+    "level": "related"
+   }
+  ],
+  "17": [
+   {
+    "id": "next_2024_gs3_t07_air77_neelesh-goyal#18",
+    "level": "related"
+   }
+  ],
+  "18": [
+   {
+    "id": "next_2025_gs3_t03_air4_raghav-jhunjhunwala#7",
+    "level": "area"
+   }
+  ],
+  "19": [
+   {
+    "id": "next_2024_gs3_t24_air41_sachin-basavaraj-guttur#10",
+    "level": "close"
+   }
+  ],
+  "20": [
+   {
+    "id": "next_2024_gs3_t24_air41_sachin-basavaraj-guttur#5",
+    "level": "close"
+   }
+  ]
+ },
+ "mains-gs4-set-a": {
+  "1a": [
+   {
+    "id": "next_2023_gs4_t12_air95_srishti-mishra#7",
+    "level": "related"
+   }
+  ],
+  "1b": [
+   {
+    "id": "next_2023_gs4_t08_air9_nausheen#8",
+    "level": "area"
+   }
+  ],
+  "2a": [
+   {
+    "id": "next_2025_gs4_t01_air4_raghav-jhunjhunwala#5",
+    "level": "area"
+   }
+  ],
+  "2b": [
+   {
+    "id": "next_2025_gs4_anv-t04_air211_tanisha-mishra#3",
+    "level": "area"
+   }
+  ],
+  "3a": [
+   {
+    "id": "next_2025_gs4_t04_air3_akansh-dhull#12",
+    "level": "related"
+   }
+  ],
+  "3b": [
+   {
+    "id": "next_2024_gs4_t18_air41_sachin-basavaraj-guttur#5",
+    "level": "related"
+   }
+  ],
+  "3c": [
+   {
+    "id": "next_2025_gs4_anv-t04_air211_tanisha-mishra#7",
+    "level": "area"
+   }
+  ],
+  "4a": [
+   {
+    "id": "next_2023_gs4_t08_air9_nausheen#3",
+    "level": "related"
+   }
+  ],
+  "4b": [
+   {
+    "id": "next_2025_gs4_t01_air4_raghav-jhunjhunwala#9",
+    "level": "area"
+   }
+  ],
+  "5a": [
+   {
+    "id": "ins_gs4_air446_madhavi_ers-copy-2#1",
+    "level": "related"
+   }
+  ],
+  "5b": [
+   {
+    "id": "next_2025_gs4_t14_air44_deeksha-chourasiya#7",
+    "level": "related"
+   }
+  ],
+  "6a": [
+   {
+    "id": "next_2024_gs4_mac-t04_air77_neelesh-goyal#7",
+    "level": "close"
+   }
+  ],
+  "6b": [
+   {
+    "id": "next_2023_gs4_t08_air9_nausheen#2",
+    "level": "related"
+   }
+  ],
+  "7": [
+   {
+    "id": "next_2025_gs4_t01_air4_raghav-jhunjhunwala#16",
+    "level": "related"
+   }
+  ],
+  "8": [
+   {
+    "id": "ins_gs4_air446_madhavi_ppers-copy#9",
+    "level": "area"
+   }
+  ],
+  "9": [
+   {
+    "id": "next_2025_gs4_t03_air4_raghav-jhunjhunwala#6",
+    "level": "area"
+   }
+  ],
+  "10": [
+   {
+    "id": "next_2023_gs4_t01_air331_akhil-t#14",
+    "level": "area"
+   }
+  ],
+  "11": [
+   {
+    "id": "next_2023_gs4_t08_air9_nausheen#13",
+    "level": "related"
+   }
+  ],
+  "12": [
+   {
+    "id": "next_2025_gs4_t13_air44_deeksha-chourasiya#6",
+    "level": "area"
+   }
+  ]
+ },
+ "mains-gs4-set-b": {
+  "1a": [
+   {
+    "id": "next_2025_gs4_anv-t04_air211_tanisha-mishra#9",
+    "level": "area"
+   }
+  ],
+  "1b": [
+   {
+    "id": "next_2024_gs4_mac-t04_air77_neelesh-goyal#4",
+    "level": "related"
+   }
+  ],
+  "2a": [
+   {
+    "id": "next_2025_gs4_t01_air4_raghav-jhunjhunwala#10",
+    "level": "close"
+   }
+  ],
+  "2b": [
+   {
+    "id": "next_2024_gs4_t04_air6_komal-punia#1",
+    "level": "area"
+   }
+  ],
+  "3a": [
+   {
+    "id": "next_2025_gs4_t04_air3_akansh-dhull#5",
+    "level": "related"
+   }
+  ],
+  "3b": [
+   {
+    "id": "ins_gs4_air446_madhavi_ppers-copy#4",
+    "level": "close"
+   }
+  ],
+  "3c": [
+   {
+    "id": "next_2025_gs4_anv-t04_air211_tanisha-mishra#8",
+    "level": "related"
+   }
+  ],
+  "4a": [
+   {
+    "id": "next_2025_gs4_t02_air34_nancy-singh#12",
+    "level": "related"
+   }
+  ],
+  "4b": [
+   {
+    "id": "next_2025_gs4_t01_air4_raghav-jhunjhunwala#9",
+    "level": "area"
+   }
+  ],
+  "5a": [
+   {
+    "id": "next_2025_gs4_anv-t04_air211_tanisha-mishra#1",
+    "level": "related"
+   }
+  ],
+  "5b": [
+   {
+    "id": "next_2025_gs4_anv-t04_air211_tanisha-mishra#6",
+    "level": "close"
+   }
+  ],
+  "6a": [
+   {
+    "id": "next_2024_gs4_mac-t04_air77_neelesh-goyal#9",
+    "level": "related"
+   }
+  ],
+  "6b": [
+   {
+    "id": "next_2024_gs4_mac-t04_air77_neelesh-goyal#10",
+    "level": "related"
+   }
+  ],
+  "7": [
+   {
+    "id": "next_2025_gs4_t03_air4_raghav-jhunjhunwala#6",
+    "level": "area"
+   }
+  ],
+  "8": [
+   {
+    "id": "next_2025_gs4_t03_air4_raghav-jhunjhunwala#5",
+    "level": "area"
+   }
+  ],
+  "9": [
+   {
+    "id": "next_2025_gs4_t01_air4_raghav-jhunjhunwala#15",
+    "level": "related"
+   }
+  ],
+  "10": [
+   {
+    "id": "next_2024_gs4_t02_air30_panchal-smit#12",
+    "level": "area"
+   }
+  ],
+  "11": [
+   {
+    "id": "next_2023_gs4_t08_air9_nausheen#13",
+    "level": "area"
+   }
+  ],
+  "12": [
+   {
+    "id": "next_2025_gs4_t04_air3_akansh-dhull#14",
+    "level": "related"
+   }
+  ]
+ }
+}

@@ -1,0 +1,105 @@
+year,category,paper,filename,source_url,official_yes_no,bytes
+2022,compulsory_language,Assamese (Compulsory),compulsory_language/2022_Compulsory_Assamese.pdf,https://www.upsc.gov.in/uploads/2026/07/assamese-compulsory-3-1.pdf,yes,2684241
+2022,compulsory_language,Bengali (Compulsory),compulsory_language/2022_Compulsory_Bengali.pdf,https://www.upsc.gov.in/uploads/2026/07/bengali-compulsory-3-1.pdf,yes,2179546
+2022,compulsory_language,English (Compulsory),compulsory_language/2022_Compulsory_English.pdf,https://www.upsc.gov.in/uploads/2026/07/english-compulsory-3-1.pdf,yes,5658198
+2022,compulsory_language,Gujarati (Compulsory),compulsory_language/2022_Compulsory_Gujarati.pdf,https://www.upsc.gov.in/uploads/2026/07/gujarati-compulsory-3-1.pdf,yes,4114133
+2022,compulsory_language,Hindi (Compulsory),compulsory_language/2022_Compulsory_Hindi.pdf,https://www.upsc.gov.in/uploads/2026/07/QP-CSM-22-HINDI-Compl-280922.pdf,yes,2094820
+2022,compulsory_language,Kannada (Compulsory),compulsory_language/2022_Compulsory_Kannada.pdf,https://www.upsc.gov.in/uploads/2026/07/kannada-compulsory-3-1.pdf,yes,5958278
+2022,compulsory_language,Kashmiri (Compulsory),compulsory_language/2022_Compulsory_Kashmiri.pdf,https://www.upsc.gov.in/uploads/2026/07/kashmiri-compulsory-1.pdf,yes,5380912
+2022,compulsory_language,Malayalam (Compulsory),compulsory_language/2022_Compulsory_Malayalam.pdf,https://www.upsc.gov.in/uploads/2026/07/malayalam-compulsory-3-1.pdf,yes,5904012
+2022,compulsory_language,Marathi (Compulsory),compulsory_language/2022_Compulsory_Marathi.pdf,https://www.upsc.gov.in/uploads/2026/07/marathi-compulsory-3-1.pdf,yes,5436887
+2022,compulsory_language,Nepali (Compulsory),compulsory_language/2022_Compulsory_Nepali.pdf,https://www.upsc.gov.in/uploads/2026/07/nepali-compulsory-3-1.pdf,yes,2216188
+2022,compulsory_language,Odia (Compulsory),compulsory_language/2022_Compulsory_Odia.pdf,https://www.upsc.gov.in/uploads/2026/07/odia-compulsory-3-1.pdf,yes,2259207
+2022,compulsory_language,Punjabi (Compulsory),compulsory_language/2022_Compulsory_Punjabi.pdf,https://www.upsc.gov.in/uploads/2026/07/punjabi-compulsory-3-1.pdf,yes,4502160
+2022,compulsory_language,Sanskrit (Compulsory),compulsory_language/2022_Compulsory_Sanskrit.pdf,https://www.upsc.gov.in/uploads/2026/07/sanskrit-compulsory-3-1.pdf,yes,2172615
+2022,compulsory_language,Sindhi (Compulsory),compulsory_language/2022_Compulsory_Sindhi.pdf,https://www.upsc.gov.in/uploads/2026/07/sindhi-compulsory-1-1.pdf,yes,3646320
+2022,compulsory_language,Tamil (Compulsory),compulsory_language/2022_Compulsory_Tamil.pdf,https://www.upsc.gov.in/uploads/2026/07/tamil-compulsory-3-1.pdf,yes,8521470
+2022,compulsory_language,Telugu (Compulsory),compulsory_language/2022_Compulsory_Telugu.pdf,https://www.upsc.gov.in/uploads/2026/07/telugu-compulsory-3-1.pdf,yes,6028595
+2022,compulsory_language,Urdu (Compulsory),compulsory_language/2022_Compulsory_Urdu.pdf,https://www.upsc.gov.in/uploads/2026/07/urdu-compulsory-3-1.pdf,yes,2400406
+2022,essay,Essay,essay/2022_Essay.pdf,https://www.upsc.gov.in/uploads/2026/07/essay-3-1.pdf,yes,665911
+2022,gs,General Studies - I,gs/2022_GS1.pdf,https://www.upsc.gov.in/uploads/2026/07/general-studies-i-1.pdf,yes,2993370
+2022,gs,General Studies - II,gs/2022_GS2.pdf,https://www.upsc.gov.in/uploads/2026/07/general-studies-ii-1.pdf,yes,4220346
+2022,gs,General Studies - III,gs/2022_GS3.pdf,https://www.upsc.gov.in/uploads/2026/07/general-studies-iii-1.pdf,yes,4239734
+2022,gs,General Studies - IV,gs/2022_GS4.pdf,https://www.upsc.gov.in/uploads/2026/07/general-studies-iv-1.pdf,yes,7736816
+2022,optional,Agriculture Paper - I,optional/2022_Optional_Agriculture_P1.pdf,https://www.upsc.gov.in/uploads/2026/07/agriculture-paper-i-6-1.pdf,yes,2490258
+2022,optional,Agriculture Paper - II,optional/2022_Optional_Agriculture_P2.pdf,https://www.upsc.gov.in/uploads/2026/07/agriculture-paper-ii-6-1.pdf,yes,1842146
+2022,optional,Animal Hus. and Vet. Sc. Paper - I,optional/2022_Optional_Animal_Husbandry_and_Veterinary_Science_P1.pdf,https://www.upsc.gov.in/uploads/2026/07/animal-hus-and-vet-sc-paper-i-1-1.pdf,yes,1720388
+2022,optional,Animal Hus. and Vet. Sc. Paper - II,optional/2022_Optional_Animal_Husbandry_and_Veterinary_Science_P2.pdf,https://www.upsc.gov.in/uploads/2026/07/animal-hus-and-vet-sc-paper-ii-1-1.pdf,yes,2167188
+2022,optional,Anthropology Paper - I,optional/2022_Optional_Anthropology_P1.pdf,https://www.upsc.gov.in/uploads/2026/07/anthropology-paper-i-3-1.pdf,yes,2417910
+2022,optional,Anthropology Paper - II,optional/2022_Optional_Anthropology_P2.pdf,https://www.upsc.gov.in/uploads/2026/07/anthropology-paper-ii-3-1.pdf,yes,1680946
+2022,optional,Assamese Literature Paper - I,optional/2022_Optional_Assamese_Literature_P1.pdf,https://www.upsc.gov.in/uploads/2026/07/assamese-literature-paper-i-2-1.pdf,yes,1230042
+2022,optional,Assamese Literature Paper - II,optional/2022_Optional_Assamese_Literature_P2.pdf,https://www.upsc.gov.in/uploads/2026/07/assamese-literature-paper-ii-2-1.pdf,yes,1329754
+2022,optional,Bengali Literature Paper - I,optional/2022_Optional_Bengali_Literature_P1.pdf,https://www.upsc.gov.in/uploads/2026/07/bengali-literature-paper-i-2-1.pdf,yes,1361409
+2022,optional,Bengali Literature Paper - II,optional/2022_Optional_Bengali_Literature_P2.pdf,https://www.upsc.gov.in/uploads/2026/07/bengali-literature-paper-ii-2-1.pdf,yes,1424556
+2022,optional,Botany Paper - I,optional/2022_Optional_Botany_P1.pdf,https://www.upsc.gov.in/uploads/2026/07/botany-paper-i-7-1.pdf,yes,2265072
+2022,optional,Botany Paper - II,optional/2022_Optional_Botany_P2.pdf,https://www.upsc.gov.in/uploads/2026/07/botany-paper-ii-7-1.pdf,yes,2111086
+2022,optional,Chemistry Paper - I,optional/2022_Optional_Chemistry_P1.pdf,https://www.upsc.gov.in/uploads/2026/07/chemistry-paper-i-11-1.pdf,yes,6561688
+2022,optional,Chemistry Paper - II,optional/2022_Optional_Chemistry_P2.pdf,https://www.upsc.gov.in/uploads/2026/07/chemistry-paper-ii-11-1.pdf,yes,5198734
+2022,optional,Civil Engineering Paper - I,optional/2022_Optional_Civil_Engineering_P1.pdf,https://www.upsc.gov.in/uploads/2026/07/civil-engineering-paper-i-11-1.pdf,yes,5568120
+2022,optional,Civil Engineering Paper - II,optional/2022_Optional_Civil_Engineering_P2.pdf,https://www.upsc.gov.in/uploads/2026/07/civil-engineering-paper-ii-11-1.pdf,yes,6542477
+2022,optional,Commerce and Accountancy Paper - I,optional/2022_Optional_Commerce_and_Accountancy_P1.pdf,https://www.upsc.gov.in/uploads/2026/07/commerce-and-accountancy-paper-i-3-1.pdf,yes,11756223
+2022,optional,Commerce and Accountancy Paper - II,optional/2022_Optional_Commerce_and_Accountancy_P2.pdf,https://www.upsc.gov.in/uploads/2026/07/commerce-and-accountancy-paper-ii-3-1.pdf,yes,1960089
+2022,optional,Economics Paper - I,optional/2022_Optional_Economics_P1.pdf,https://www.upsc.gov.in/uploads/2026/07/economics-paper-i-3-1.pdf,yes,5638689
+2022,optional,Economics Paper - II,optional/2022_Optional_Economics_P2.pdf,https://www.upsc.gov.in/uploads/2026/07/economics-paper-ii-3-1.pdf,yes,3011782
+2022,optional,Electrical Engineering Paper - I,optional/2022_Optional_Electrical_Engineering_P1.pdf,https://www.upsc.gov.in/uploads/2026/07/electrical-engineering-paper-i-7-1.pdf,yes,7033205
+2022,optional,Electrical Engineering Paper - II,optional/2022_Optional_Electrical_Engineering_P2.pdf,https://www.upsc.gov.in/uploads/2026/07/electrical-engineering-paper-ii-7-1.pdf,yes,4876552
+2022,optional,English Literature Paper - I,optional/2022_Optional_English_Literature_P1.pdf,https://www.upsc.gov.in/uploads/2026/07/english-literature-paper-i-3-1.pdf,yes,1968393
+2022,optional,English Literature Paper - II,optional/2022_Optional_English_Literature_P2.pdf,https://www.upsc.gov.in/uploads/2026/07/english-literature-paper-ii-3-1.pdf,yes,1380304
+2022,optional,Geography Paper - I,optional/2022_Optional_Geography_P1.pdf,https://www.upsc.gov.in/uploads/2026/07/geography-paper-i-3-1.pdf,yes,2952553
+2022,optional,Geography Paper - II,optional/2022_Optional_Geography_P2.pdf,https://www.upsc.gov.in/uploads/2026/07/geography-paper-ii-3-1.pdf,yes,5449532
+2022,optional,Geology Paper - I,optional/2022_Optional_Geology_P1.pdf,https://www.upsc.gov.in/uploads/2026/07/geology-paper-i-11-1.pdf,yes,1763689
+2022,optional,Geology Paper - II,optional/2022_Optional_Geology_P2.pdf,https://www.upsc.gov.in/uploads/2026/07/geology-paper-ii-11-1.pdf,yes,4808138
+2022,optional,Gujarati Literature Paper - I,optional/2022_Optional_Gujarati_Literature_P1.pdf,https://www.upsc.gov.in/uploads/2026/07/gujarati-literature-paper-i-3-1.pdf,yes,1865000
+2022,optional,Gujarati Literature Paper - II,optional/2022_Optional_Gujarati_Literature_P2.pdf,https://www.upsc.gov.in/uploads/2026/07/gujarati-literature-paper-ii-3-1.pdf,yes,1836236
+2022,optional,Hindi Literature Paper - I,optional/2022_Optional_Hindi_Literature_P1.pdf,https://www.upsc.gov.in/uploads/2026/07/QP-CSM-22-HINDI-PAPER-I-Lit-280922.pdf,yes,1300019
+2022,optional,Hindi Literature Paper - II,optional/2022_Optional_Hindi_Literature_P2.pdf,https://www.upsc.gov.in/uploads/2026/07/QP-CSM-22-HINDI-PAPER-II-Lit-280922-1.pdf,yes,3204339
+2022,optional,History Paper - I,optional/2022_Optional_History_P1.pdf,https://www.upsc.gov.in/uploads/2026/07/history-paper-i-3-1.pdf,yes,2658212
+2022,optional,History Paper - II,optional/2022_Optional_History_P2.pdf,https://www.upsc.gov.in/uploads/2026/07/history-paper-ii-3-1.pdf,yes,2740816
+2022,optional,Kannada Literature Paper - I,optional/2022_Optional_Kannada_Literature_P1.pdf,https://www.upsc.gov.in/uploads/2026/07/kannada-literature-paper-i-3-1.pdf,yes,1241275
+2022,optional,Kannada Literature Paper - II,optional/2022_Optional_Kannada_Literature_P2.pdf,https://www.upsc.gov.in/uploads/2026/07/kannada-literature-paper-ii-3-1.pdf,yes,1504963
+2022,optional,Law Paper - I,optional/2022_Optional_Law_P1.pdf,https://www.upsc.gov.in/uploads/2026/07/law-paper-i-3-1.pdf,yes,4483995
+2022,optional,Law Paper - II,optional/2022_Optional_Law_P2.pdf,https://www.upsc.gov.in/uploads/2026/07/law-paper-ii-3-1.pdf,yes,2644009
+2022,optional,Maithili Literature Paper - I,optional/2022_Optional_Maithili_Literature_P1.pdf,https://www.upsc.gov.in/uploads/2026/07/maithili-literature-paper-i-3-1.pdf,yes,985675
+2022,optional,Maithili Literature Paper - II,optional/2022_Optional_Maithili_Literature_P2.pdf,https://www.upsc.gov.in/uploads/2026/07/maithili-literature-paper-ii-3-1.pdf,yes,2421044
+2022,optional,Malayalam Literature Paper - I,optional/2022_Optional_Malayalam_Literature_P1.pdf,https://www.upsc.gov.in/uploads/2026/07/malayalam-literature-paper-i-3-1.pdf,yes,1768567
+2022,optional,Malayalam Literature Paper - II,optional/2022_Optional_Malayalam_Literature_P2.pdf,https://www.upsc.gov.in/uploads/2026/07/malayalam-literature-paper-ii-3-1.pdf,yes,2151590
+2022,optional,Management Paper - I,optional/2022_Optional_Management_P1.pdf,https://www.upsc.gov.in/uploads/2026/07/management-paper-i-3-1.pdf,yes,4355869
+2022,optional,Management Paper - II,optional/2022_Optional_Management_P2.pdf,https://www.upsc.gov.in/uploads/2026/07/management-paper-ii-3-1.pdf,yes,5306868
+2022,optional,Manipuri Literature Paper - I,optional/2022_Optional_Manipuri_Literature_P1.pdf,https://www.upsc.gov.in/uploads/2026/07/manipuri-literature-paper-i-3-1.pdf,yes,1332333
+2022,optional,Manipuri Literature Paper - II,optional/2022_Optional_Manipuri_Literature_P2.pdf,https://www.upsc.gov.in/uploads/2026/07/manipuri-literature-paper-ii-3-1.pdf,yes,1423750
+2022,optional,Marathi Literature Paper - I,optional/2022_Optional_Marathi_Literature_P1.pdf,https://www.upsc.gov.in/uploads/2026/07/marathi-literature-paper-i-3-1.pdf,yes,1091372
+2022,optional,Marathi Literature Paper - II,optional/2022_Optional_Marathi_Literature_P2.pdf,https://www.upsc.gov.in/uploads/2026/07/marathi-literature-paper-ii-3-1.pdf,yes,1487880
+2022,optional,Mathematics Paper - I,optional/2022_Optional_Mathematics_P1.pdf,https://www.upsc.gov.in/uploads/2026/07/mathematics-paper-i-7-1.pdf,yes,6552157
+2022,optional,Mathematics Paper - II,optional/2022_Optional_Mathematics_P2.pdf,https://www.upsc.gov.in/uploads/2026/07/mathematics-paper-ii-7-1.pdf,yes,2776147
+2022,optional,Mechanical Engineering Paper - I,optional/2022_Optional_Mechanical_Engineering_P1.pdf,https://www.upsc.gov.in/uploads/2026/07/mechanical-engineering-paper-i-11-1.pdf,yes,11543173
+2022,optional,Mechanical Engineering Paper - II,optional/2022_Optional_Mechanical_Engineering_P2.pdf,https://www.upsc.gov.in/uploads/2026/07/mechanical-engineering-paper-ii-11-1.pdf,yes,11043784
+2022,optional,Medical Science Paper - I,optional/2022_Optional_Medical_Science_P1.pdf,https://www.upsc.gov.in/uploads/2026/07/medical-science-paper-i-3-1.pdf,yes,2802012
+2022,optional,Medical Science Paper - II,optional/2022_Optional_Medical_Science_P2.pdf,https://www.upsc.gov.in/uploads/2026/07/medical-science-paper-ii-3-1.pdf,yes,5796394
+2022,optional,Philosophy Paper - I,optional/2022_Optional_Philosophy_P1.pdf,https://www.upsc.gov.in/uploads/2026/07/philosophy-paper-i-3-1.pdf,yes,2992518
+2022,optional,Philosophy Paper - II,optional/2022_Optional_Philosophy_P2.pdf,https://www.upsc.gov.in/uploads/2026/07/philosophy-paper-ii-3-1.pdf,yes,2140307
+2022,optional,Physics Paper - I,optional/2022_Optional_Physics_P1.pdf,https://www.upsc.gov.in/uploads/2026/07/physics-paper-i-7-1.pdf,yes,3842618
+2022,optional,Physics Paper - II,optional/2022_Optional_Physics_P2.pdf,https://www.upsc.gov.in/uploads/2026/07/physics-paper-ii-7-1.pdf,yes,5335619
+2022,optional,Political Science and IR Paper - I,optional/2022_Optional_Political_Science_and_International_Relations_P1.pdf,https://www.upsc.gov.in/uploads/2026/07/political-science-and-ir-paper-i-1-1.pdf,yes,1883099
+2022,optional,Political Science and IR Paper - II,optional/2022_Optional_Political_Science_and_International_Relations_P2.pdf,https://www.upsc.gov.in/uploads/2026/07/political-science-and-ir-paper-ii-1-1.pdf,yes,2745157
+2022,optional,Psychology Paper - I,optional/2022_Optional_Psychology_P1.pdf,https://www.upsc.gov.in/uploads/2026/07/psychology-paper-i-3-1.pdf,yes,1987975
+2022,optional,Psychology Paper - II,optional/2022_Optional_Psychology_P2.pdf,https://www.upsc.gov.in/uploads/2026/07/psychology-paper-ii-3-1.pdf,yes,4254099
+2022,optional,Public Administration Paper - I,optional/2022_Optional_Public_Administration_P1.pdf,https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-i-3-1.pdf,yes,5508533
+2022,optional,Public Administration Paper - II,optional/2022_Optional_Public_Administration_P2.pdf,https://www.upsc.gov.in/uploads/2026/07/public-administration-paper-ii-3-1.pdf,yes,2852702
+2022,optional,Punjabi Literature Paper - I,optional/2022_Optional_Punjabi_Literature_P1.pdf,https://www.upsc.gov.in/uploads/2026/07/punjabi-literature-paper-i-3-1.pdf,yes,1881397
+2022,optional,Punjabi Literature Paper - II,optional/2022_Optional_Punjabi_Literature_P2.pdf,https://www.upsc.gov.in/uploads/2026/07/punjabi-literature-paper-ii-3-1.pdf,yes,2364904
+2022,optional,Sanskrit Literature Paper - I,optional/2022_Optional_Sanskrit_Literature_P1.pdf,https://www.upsc.gov.in/uploads/2026/07/sanskrit-literature-paper-i-3-1.pdf,yes,1965241
+2022,optional,Sanskrit Literature Paper - II,optional/2022_Optional_Sanskrit_Literature_P2.pdf,https://www.upsc.gov.in/uploads/2026/07/sanskrit-literature-paper-ii-3-1.pdf,yes,1360276
+2022,optional,Sindhi Literature Paper - I (Devanagari),optional/2022_Optional_Sindhi_Literature_Devanagari_P1.pdf,https://www.upsc.gov.in/uploads/2026/07/sindhi-literature-paper-i-devanagari-1.pdf,yes,1763294
+2022,optional,Sindhi Literature Paper - II (Devanagari),optional/2022_Optional_Sindhi_Literature_Devanagari_P2.pdf,https://www.upsc.gov.in/uploads/2026/07/sindhi-literature-paper-ii-devanagari-1.pdf,yes,1832467
+2022,optional,Sociology Paper - I,optional/2022_Optional_Sociology_P1.pdf,https://www.upsc.gov.in/uploads/2026/07/sociology-paper-i-3-1.pdf,yes,2430597
+2022,optional,Sociology Paper - II,optional/2022_Optional_Sociology_P2.pdf,https://www.upsc.gov.in/uploads/2026/07/sociology-paper-ii-3-1.pdf,yes,3919237
+2022,optional,Statistics Paper - I,optional/2022_Optional_Statistics_P1.pdf,https://www.upsc.gov.in/uploads/2026/07/statistics-paper-i-10-1.pdf,yes,4865623
+2022,optional,Statistics Paper - II,optional/2022_Optional_Statistics_P2.pdf,https://www.upsc.gov.in/uploads/2026/07/statistics-paper-ii-11-1.pdf,yes,4257276
+2022,optional,Tamil Literature Paper - I,optional/2022_Optional_Tamil_Literature_P1.pdf,https://www.upsc.gov.in/uploads/2026/07/tamil-literature-paper-i-3-1.pdf,yes,1361729
+2022,optional,Tamil Literature Paper - II,optional/2022_Optional_Tamil_Literature_P2.pdf,https://www.upsc.gov.in/uploads/2026/07/tamil-literature-paper-ii-3-1.pdf,yes,1734269
+2022,optional,Telugu Literature Paper - I,optional/2022_Optional_Telugu_Literature_P1.pdf,https://www.upsc.gov.in/uploads/2026/07/telugu-literature-paper-i-3-1.pdf,yes,1226282
+2022,optional,Telugu Literature Paper - II,optional/2022_Optional_Telugu_Literature_P2.pdf,https://www.upsc.gov.in/uploads/2026/07/telugu-literature-paper-ii-3-1.pdf,yes,2339675
+2022,optional,Urdu Literature Paper - I,optional/2022_Optional_Urdu_Literature_P1.pdf,https://www.upsc.gov.in/uploads/2026/07/urdu-literature-paper-i-3-1.pdf,yes,1102014
+2022,optional,Urdu Literature Paper - II,optional/2022_Optional_Urdu_Literature_P2.pdf,https://www.upsc.gov.in/uploads/2026/07/urdu-literature-paper-ii-3-1.pdf,yes,3007590
+2022,optional,Zoology Paper - I,optional/2022_Optional_Zoology_P1.pdf,https://www.upsc.gov.in/uploads/2026/07/zoology-paper-i-7-1.pdf,yes,2699635
+2022,optional,Zoology Paper - II,optional/2022_Optional_Zoology_P2.pdf,https://www.upsc.gov.in/uploads/2026/07/zoology-paper-ii-7-1.pdf,yes,1806327

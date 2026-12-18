@@ -1,0 +1,359 @@
+{
+ "exam": "mains",
+ "paper": "GeoP1",
+ "set": "A",
+ "order": 60,
+ "title": "Mains 2027 · Geography Optional Paper I · Set A",
+ "description": "Predicted Geography Optional Paper I (Principles of Geography), Set A: full 8-question paper with sub-parts, outlines, models, diagrams and rationale. Complements Set B.",
+ "code": "PREDICTED SET A · CSE (M) 2027",
+ "paper_title": "Geography (Paper I)",
+ "subtitle": "Civil Services (Main) Examination, 2027 · Predicted",
+ "time": "Three Hours",
+ "max_marks": 250,
+ "instructions": [
+  "There are **EIGHT** questions divided in **TWO SECTIONS** and printed both in **HINDI** and in **ENGLISH**.",
+  "Candidate has to attempt **FIVE** questions in all.",
+  "Question Nos. **1** and **5** are compulsory and out of the remaining, **THREE** are to be attempted choosing at least **ONE** question from each Section.",
+  "The number of marks carried by a question/part is indicated against it.",
+  "Answers must be written in the medium authorized in the Admission Certificate which must be stated clearly on the cover of this Question-cum-Answer (QCA) Booklet in the space provided. No marks will be given for answers written in a medium other than the authorized one.",
+  "Word limit in questions, wherever specified, should be adhered to.",
+  "Illustrate your answers with suitable sketches/maps and diagrams, wherever considered necessary. These shall be drawn in the space provided for answering the question itself.",
+  "Attempts of questions shall be counted in sequential order. Unless struck off, attempt of a question shall be counted even if attempted partly. Any page or portion of the page left blank in the Question-cum-Answer Booklet must be clearly struck off."
+ ],
+ "notes": "**How these two sets were built.** Both sets come from a tagged analysis of all 224 sub-parts of Paper I from 2019–2026 (see the *Geography Optional: Patterns & Trends* page).\n\n- **Format copied exactly.** There are 8 questions in two sections. Q1 and Q5 are compulsory and each has five 10-mark parts of about 150 words. Every other question is 20 + 15 + 15. The paper prints 400 marks and you answer 250. The cover instructions are verbatim from the 2025–26 papers.\n- **Section A is physical; Section B is human.** In each set, Section A spreads its 200 marks across Geomorphology, Climatology, Oceanography, Biogeography and Environmental Geography, the way the real paper does (Climatology and Geomorphology about 45–50 marks each).\n- **Weighted by the patterns.** About half the parts come from the \"due\" list: syllabus items not asked in 2019–26 or missing for 3+ years.\n  - Weber (absent since 2021)\n  - boundaries (asked every year 2019–23, absent since)\n  - Atlantic floor (Pacific and Indian already asked)\n  - salinity and ocean temperature\n  - jet streams and ENSO\n  - Trewartha\n  - Marx on population\n  - determinism, humanistic, feminist and post-modern approaches\n  - ocean deposits, tides, biomes\n  - functional classification of towns, satellite towns, sphere of influence\n  - famine, Boudeville, multi-level planning\n\n  The rest follow the 2–7-year repeat cycle: DTM, Davis vs Penck, Heartland, Myrdal and Hirschman, Rostow, coral reefs, air masses and the heat budget, and tropical vs temperate cyclones.\n- **Theory in every question.** Every 2026 question had a model or thinker. So almost every sub-part here names one: Weber, Hartshorne, Burgess/Hoyt/Harris–Ullman, Zelinsky, Reilly, Sen, Howard, Jenny, MacArthur–Wilson, Myers, King and others. Population and settlement *measurement* (Lorenz curve, LQ, population potential, Reilly's breaking point, Harris and Nelson) follows the 2026 shift to quantitative techniques.\n- **Complementary, not overlapping.** Set A and Set B share no idea. A takes ENSO, salinity, the Atlantic floor, Davis–Penck, arid landforms, soil classification, hazard paradigms, Köppen–Trewartha, coral reefs and Wallace's Line. B takes ophiolites, heat domes, ocean deposits, island biogeography, the Himalayan orogen, Earth's Energy Imbalance, ocean temperature, tropical cyclones, paraglacial fans, Jenny, hotspots, tides and biomes. Section B is split the same way.\n- **Current affairs as hooks, not as content.** Paper I takes only 11–35% of its marks from news, so news appears only as an illustration: Tibet M7.0 normal-fault quake, El Niño 2026, cyclones Senyar and Arnab, the Dharali debris flow, WMO's Energy Imbalance indicator, Census 2027, SRS 2024, the Hormuz closure, the Greenland deal and CBAM. They come from the team's verified digests; items marked unverified, Wiki-only or conflict were not used.\n- **Confidence** is the chance that the *idea* is examined in 2027, not these exact words.\n\n**How to use them.** Sit each set as a 3-hour mock: Q1, Q5 and any three others, with at least one from each section. Draw at least one diagram per answer. Then compare with the outline: did you name the model, draw the diagram and give one world and one Indian example? Afterwards, write the questions you skipped as 20-minute practice answers.\n",
+ "sections": [
+  {
+   "name": "SECTION A",
+   "questions": [
+    {
+     "no": 1,
+     "text": "Answer the following in about 150 words each : 10×5=50",
+     "marks": 50,
+     "subparts": [
+      {
+       "label": "(a)",
+       "text": "Distinguish between normal, reverse and strike-slip faulting. Why do normal-fault earthquakes occur on the Tibetan Plateau in spite of continental collision?",
+       "marks": 10,
+       "words": 150
+      },
+      {
+       "label": "(b)",
+       "text": "What are jet streams? Explain the role of the subtropical westerly jet and the tropical easterly jet in the onset and withdrawal of the Indian monsoon.",
+       "marks": 10,
+       "words": 150
+      },
+      {
+       "label": "(c)",
+       "text": "Explain the factors that control the horizontal and vertical distribution of salinity in the oceans.",
+       "marks": 10,
+       "words": 150
+      },
+      {
+       "label": "(d)",
+       "text": "What is a soil catena? Explain its significance in understanding the spatial variation of soils on a slope.",
+       "marks": 10,
+       "words": 150
+      },
+      {
+       "label": "(e)",
+       "text": "What is geo-heritage? Discuss the need for its conservation with suitable examples from India.",
+       "marks": 10,
+       "words": 150
+      }
+     ],
+     "topic": "GeoP1 · Geomorphology, Climatology, Oceanography, Biogeography, Environmental Geography",
+     "confidence": "high",
+     "answer_outline": "**(a) Faults and Tibet**\n- Normal fault: tension, the hanging wall moves down (rift valleys, East African Rift). Reverse/thrust fault: compression (Himalayan MCT/MBT/MFT). Strike-slip: lateral shear (San Andreas). Sketch three block diagrams.\n- Tibet: the crust is doubly thickened (~70 km). Gravitational potential energy makes the high plateau spread east–west, so N–S trending grabens (rifts) and **E–W extension** develop on top of a plateau under N–S compression.\n- Hook: Baqên (Nagqu) M7.0, 22 Oct 2026, on a normal fault.\n\n**(b) Jet streams**\n- Definition: narrow, fast, upper-tropospheric (9–14 km) westerly or easterly cores, >90 km/h. Main types: polar front jet, subtropical westerly jet (STJ), tropical easterly jet (TEJ). Rossby waves.\n- Onset: the STJ sits south of the Himalaya in winter and jumps north of the Tibetan Plateau in late May–June. This lets the TEJ (~15°N) and the monsoon trough form, and the SW monsoon bursts. Withdrawal is the reverse.\n- Diagram: winter vs summer jet positions over South Asia. Mention Yin, Koteswaram and the Tibetan heat source.\n\n**(c) Salinity**\n- Average 35‰. Controls: evaporation vs precipitation, river inflow, freezing and melting of ice, mixing by currents, upwelling.\n- Horizontal pattern: maximum in the subtropics (~20–30° latitude, not at the equator). Enclosed seas: Red Sea ~40‰, Baltic <10‰. Arabian Sea is saltier than the Bay of Bengal (river inflow).\n- Vertical: halocline. Low-latitude surface water is saltier than deep water; at high latitudes the reverse. Draw a latitude–salinity graph.\n\n**(d) Catena**\n- Milne (1935): a repeating sequence of soils down a slope, from one parent material, differing because of drainage, erosion and deposition.\n- Crest (thin, well-drained) → mid-slope (colluvial) → foot-slope (deep) → valley floor (waterlogged, gleyed). Sketch a slope profile.\n- Uses: land capability, watershed planning. Indian example: red soil (upland) to black or alluvial soil in the valleys of the peninsula.\n\n**(e) Geo-heritage**\n- Definition: geological features of scientific, educational or aesthetic value (rocks, fossils, landforms).\n- Indian examples: Deccan Traps (Panchgani–Mahabaleshwar), Naga Hill ophiolite, Varkala cliffs, Erra Matti Dibbalu (red sand dunes, Visakhapatnam), St Mary's Island columnar basalt (all added to the Tentative List, 2025). Also the Lonar crater and the Siwalik fossil park.\n- Threats: quarrying, urban sprawl. Needs: a geo-heritage law, GSI national geological monuments, UNESCO Global Geoparks (India has none). Conclude with geotourism.",
+     "why": "Q1 always spreads its five 10-markers across the five physical units (2019–2026, every year).\n\n- **(a)** 2026 had a 'definition + process' pattern (helical flow, guyots, solum vs pedon). The Tibet M7.0 *normal-fault* earthquake (22 Oct 2026) is a textbook plate-tectonics puzzle.\n- **(b)** Jet streams have never been asked by name in 2019–26, though they underlie the monsoon (2020 Q3a) and cyclone (2024 Q1b, 2026 Q4b) questions. The 2026 monsoon onset was delayed in an El Niño year.\n- **(c)** Ocean salinity has never been asked in eight years: a 'due' item.\n- **(d)** Soil questions are a steady Q1 slot (2022 Q1e profile, 2023 Q4b horizons, 2026 Q1d solum/pedon). Catena is the next logical concept.\n- **(e)** Seven geo-heritage sites joined India's Tentative List in Sept 2025 (Deccan Traps, Naga Hill ophiolite, Varkala cliffs, Erra Matti Dibbalu and others).",
+     "related_pyq": [
+      "2026 Q1(c): seamounts and guyots",
+      "2026 Q1(d): Solum vs Pedon",
+      "2025 Q1(c): nappes in orogenic belts",
+      "2023 Q1(e): environmental implications of economic geology",
+      "2020 Q3(a): Indian monsoon system"
+     ],
+     "sources": [
+      "https://en.wikipedia.org/wiki/2026_Tibet_earthquake",
+      "https://www.newsonair.gov.in/indias-unesco-tentative-list-grows-to-69-with-seven-new-natural-sites"
+     ]
+    },
+    {
+     "no": 2,
+     "text": "",
+     "marks": 50,
+     "subparts": [
+      {
+       "label": "(a)",
+       "text": "Explain the mechanism of the El Niño–Southern Oscillation (ENSO) with suitable diagrams. Discuss its global teleconnections with reference to the El Niño of 2026.",
+       "marks": 20
+      },
+      {
+       "label": "(b)",
+       "text": "Describe the bottom relief of the Atlantic Ocean with the help of a suitable sketch.",
+       "marks": 15
+      },
+      {
+       "label": "(c)",
+       "text": "Compare and contrast the views of W. M. Davis and W. Penck on the development of slopes.",
+       "marks": 15
+      }
+     ],
+     "topic": "GeoP1 · Climatology, Oceanography, Geomorphology",
+     "confidence": "high",
+     "answer_outline": "**(a) ENSO (20)**\n- Normal (Walker) circulation: easterly trades, warm pool in the west Pacific, thermocline deep in the west and shallow in the east, upwelling off Peru.\n- El Niño: trades weaken, Kelvin waves carry warm water east, the thermocline flattens, convection shifts east. Southern Oscillation: SOI (Tahiti minus Darwin) turns negative. Bjerknes feedback. La Niña is the opposite.\n- Draw three Walker-cell cross-sections (normal, El Niño, La Niña).\n- Teleconnections in 2026: deficient Indian monsoon (87% of LPA; E & NE India lowest since 1901), suppressed Atlantic hurricanes (only one hurricane), hyperactive West Pacific typhoons, global temperature records. Usual effects: drought in Australia and Indonesia, wet Peru and Ecuador, warm winter in North America.\n- Add IOD and MJO modulation, and NOAA's shift to a 'relative' index because the tropical oceans are warming as a whole. Conclude with forecasting value and the post-El Niño 'capacitor effect' of the Indian Ocean.\n\n**(b) Atlantic floor (15)**\n- S-shaped Mid-Atlantic Ridge from Iceland to Bouvet. Rift valley, transform faults; islands such as the Azores, Ascension and Tristan da Cunha.\n- Basins: North American, Brazilian, Argentine (west); Canary, Guinea, Angola, Cape (east). Cross ridges: Walvis and Rio Grande.\n- Shelves are wide (Grand Banks, Patagonia, North Sea) and narrow off Africa. Deeps: Puerto Rico Trench (~8.4 km), South Sandwich Trench. Few trenches overall, because the Atlantic is a passive-margin ocean.\n- Draw a sketch map plus a W–E profile at about 30°S.\n\n**(c) Davis vs Penck (15)**\n- Davis: uplift is rapid and then stops; slopes decline (slope decline). Stages: youth, maturity, old age, peneplain. 'Structure, process, stage'.\n- Penck: uplift and erosion run together. Slopes are shaped by the rate of uplift: waxing (convex), uniform (straight), waning (concave). Slopes retreat parallel. The end form is the Endrumpf/Primärrumpf.\n- Compare: time-dependent vs time-independent; decline vs replacement; the role of tectonics. Add King's parallel retreat and pediplain as a synthesis. Diagram the slope profiles.",
+     "why": "- **(a)** ENSO has never been asked by name in Paper I (2019–26). 2026 is a very strong El Niño: Niño-3.4 +2.5 °C in Nov 2026, with NOAA giving about 60% odds of a historic event. It drove India's deficient 87%-of-LPA monsoon and a hyperactive West Pacific typhoon season.\n- **(b)** Ocean-floor relief has come one ocean at a time: Pacific 2021 Q2b, Indian 2024 Q2c. **The Atlantic is due.**\n- **(c)** The Davis/Penck/King cycle questions recur (2020 Q4a, 2022 Q3c, 2023 Q3b, 2025 Q2a). A head-to-head 'Davis vs Penck' slope question fits the 2–7-year repeat cycle.",
+     "related_pyq": [
+      "2025 Q2(a): denudation chronology",
+      "2023 Q3(b): peneplains under different geomorphic cycles",
+      "2024 Q2(c): Indian Ocean bottom topography",
+      "2021 Q2(b): Pacific Ocean bottom topography",
+      "2026 P2 Q2(a): El Niño and Indian monsoon"
+     ],
+     "sources": [
+      "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
+      "https://internal.imd.gov.in/press_release/20260930_pr_5361.pdf"
+     ]
+    },
+    {
+     "no": 3,
+     "text": "",
+     "marks": 50,
+     "subparts": [
+      {
+       "label": "(a)",
+       "text": "Discuss the processes and landforms of arid regions. Critically examine L. C. King's concept of pediplanation in explaining the evolution of desert landscapes.",
+       "marks": 20
+      },
+      {
+       "label": "(b)",
+       "text": "Compare the genetic (Dokuchaev) and the morphometric (USDA Soil Taxonomy) approaches to soil classification. Which is more suitable for India?",
+       "marks": 15
+      },
+      {
+       "label": "(c)",
+       "text": "Explain the 'behavioural' and the 'political economy' paradigms of natural hazards. Illustrate with reference to recent disasters in the Himalaya.",
+       "marks": 15
+      }
+     ],
+     "topic": "GeoP1 · Geomorphology, Biogeography, Environmental Geography",
+     "confidence": "medium",
+     "answer_outline": "**(a) Arid landscapes (20)**\n- Processes: mechanical weathering (exfoliation, salt weathering), wind (deflation, abrasion), and episodic sheet floods.\n- Erosional landforms: yardangs, zeugen, mushroom rocks, inselbergs, pediments, playas. Depositional: barchans, seif, star dunes, loess, bajadas.\n- King (1953): scarps retreat parallel, which widens the pediment. Coalescing pediments form a pediplain with residual inselbergs. Contrast with Davis's peneplain.\n- Critique: King's model is better for semi-arid shields (Africa, Deccan); there is debate on pediment origin (lateral planation vs sheet wash). Indian example: the Thar (barchans around Jaisalmer, playas such as Sambhar).\n- Diagrams: pediment–inselberg sequence; dune types.\n\n**(b) Soil classification (15)**\n- Genetic (Dokuchaev, Russian school): zonal, intrazonal and azonal soils grouped by climate and vegetation.\n- USDA Soil Taxonomy (7th Approximation, 1960/1975): based on diagnostic horizons. 12 orders (Entisols, Inceptisols, Alfisols, Vertisols, Aridisols, Oxisols, Ultisols, Mollisols…).\n- India: the ICAR/NBSS&LUP 8-group scheme (alluvial, black/Vertisols, red, laterite…) mixes the two. Taxonomy suits land-capability mapping; the genetic approach suits teaching and regional planning.\n- Give a table linking Indian groups to USDA orders.\n\n**(c) Hazard paradigms (15)**\n- Behavioural (G. F. White, Burton & Kates): perception, choice, adjustment, 'floods are acts of God but losses are acts of man'.\n- Political economy / vulnerability (Hewitt, Blaikie et al.; the PAR model): root causes → dynamic pressures → unsafe conditions, which meet the hazard to produce a disaster.\n- Himalayan cases: Dharali (Aug 2025) debris flow on an alluvial fan with construction on it; the Kishtwar cloudburst on a yatra route; Joshimath subsidence; tunnelling. Vulnerability is produced by road, hydro and tourism expansion.\n- Way forward: Sendai Framework, hazard zonation, carrying-capacity studies.",
+     "why": "- **(a)** Arid and aeolian landforms have never been asked in 2019–26. Every other morphogenetic region has (glacial 2024, periglacial 2021 and 2025, karst 2022, fluvial 2024 and 2026). King's model was cited in 4 cycle questions.\n- **(b)** Soil classification is a syllabus line not yet asked. Soil questions appear every year at 10–15 marks.\n- **(c)** Environmental Geography includes 'environmental hazards and remedial measures', and hazards appear in most papers (2019 Q4b, 2020 Q4c, 2026 Q1e). The 2025 Dharali debris flow and Kishtwar cloudburst, and the 2026 tunnel flash flood in Uttarakhand, are fresh cases. A model-based framing (White/Burton/Kates vs Blaikie's PAR) matches recent theory-heavy papers.",
+     "related_pyq": [
+      "2022 Q1(a): speleothems",
+      "2025 Q1(b): solifluction",
+      "2024 Q3(b): soil erosion is creeping death",
+      "2026 Q1(e): hazards of flood plain settlement",
+      "2020 Q4(c): human response to hazards in India"
+     ],
+     "sources": [
+      "https://en.wikipedia.org/wiki/2025_Uttarakhand_flash_flood"
+     ]
+    },
+    {
+     "no": 4,
+     "text": "",
+     "marks": 50,
+     "subparts": [
+      {
+       "label": "(a)",
+       "text": "Critically examine the schemes of climatic classification proposed by W. Köppen and G. T. Trewartha. Why is Trewartha's modification considered more realistic for the tropics?",
+       "marks": 20
+      },
+      {
+       "label": "(b)",
+       "text": "Discuss the theories of the origin of coral reefs. Why are coral reefs bleaching at an unprecedented scale in the present decade?",
+       "marks": 15
+      },
+      {
+       "label": "(c)",
+       "text": "What are biogeographical realms? Explain the significance of Wallace's Line in the study of the distribution of animals.",
+       "marks": 15
+      }
+     ],
+     "topic": "GeoP1 · Climatology, Oceanography, Biogeography",
+     "confidence": "medium",
+     "answer_outline": "**(a) Köppen vs Trewartha (20)**\n- Köppen (1918, revised 1936): empirical, based on mean temperature and precipitation and on vegetation boundaries. Groups A–E (+H); letter codes such as Af, BWh, Cfb.\n- Merits: simple and widely used. Limits: ignores air masses and genetic causes; arbitrary boundaries; the C/D boundary.\n- Trewartha (1966/1980): six groups. It redefines C as ≥8 months above 10 °C (subtropical), splits D into Do and Dc, and adds E (boreal), F (polar) and H (highland). This narrows the mid-latitude 'C' and fits Asia better.\n- For the tropics: Trewartha uses Aw/As and seasonal rhythm, which suits monsoon Asia. Also mention genetic schemes (Strahler, Flohn).\n- Draw world maps or a table comparing the boundaries.\n\n**(b) Coral reefs (15)**\n- Theories: Darwin–Dana subsidence (fringing → barrier → atoll); Daly's glacial-control theory (low sea levels in the Pleistocene); Murray's standstill/antecedent platform theory. Drilling at Bikini and Enewetak (1950s) supports Darwin.\n- Conditions: 20–29 °C, clear, shallow water, normal salinity.\n- Bleaching: heat stress expels zooxanthellae. Degree Heating Weeks above 4 and 8 mark the thresholds. Also acidification, pollution and El Niño years (1998, 2016, 2024–26).\n- Fourth global event since 2023, about 84% of reef area affected. India: Gulf of Mannar, Lakshadweep, A&N.\n\n**(c) Realms and Wallace (15)**\n- Sclater and Wallace (1876): six realms (Palaearctic, Nearctic, Neotropical, Ethiopian/Afrotropical, Oriental/Indomalayan, Australian).\n- Wallace's Line runs between Bali and Lombok and between Borneo and Sulawesi (deep straits, never joined by land bridges). It separates Asian placentals from Australasian marsupials. Weber's and Lydekker's lines; Wallacea as a transition zone.\n- Significance: the founding of zoogeography and evidence for evolution and plate tectonics. Draw a map of the Indonesian archipelago.",
+     "why": "- **(a)** Köppen was asked in 2024 (latitudinal distribution) and Thornthwaite in 2019. Trewartha (a syllabus name) has never been asked. A comparative 20-marker is a natural next step.\n- **(b)** Coral bleaching came in 2020 Q2b and 2022 Q1d. The fourth global bleaching event (since 2023, ~84% of reef area) continues, and the 2026 El Niño adds heat stress. Theories of origin (Darwin, Daly, Murray) give the model-based part.\n- **(c)** Biogeography's 'distribution of animals' line has had only general questions (2022 Q3a, 2024 Q4c gradient). Wallace is a classic short thinker-based item.",
+     "related_pyq": [
+      "2024 Q2(b): latitudinal distribution of Köppen's classification",
+      "2019 Q1(b): Thornthwaite's PET",
+      "2022 Q1(d): coral bleaching",
+      "2020 Q2(b): coral bleaching and regime shifts",
+      "2024 Q4(c): latitudinal gradient in species richness"
+     ],
+     "sources": [
+      "https://en.wikipedia.org/wiki/2023%E2%80%932025_global_coral_bleaching_event"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SECTION B",
+   "questions": [
+    {
+     "no": 5,
+     "text": "Answer the following in about 150 words each : 10×5=50",
+     "marks": 50,
+     "subparts": [
+      {
+       "label": "(a)",
+       "text": "Explain Griffith Taylor's concept of 'stop-and-go determinism'. How does it reconcile determinism and possibilism?",
+       "marks": 10,
+       "words": 150
+      },
+      {
+       "label": "(b)",
+       "text": "Examine Karl Marx's critique of the Malthusian theory of population.",
+       "marks": 10,
+       "words": 150
+      },
+      {
+       "label": "(c)",
+       "text": "Explain the gravity model of migration and its limitations.",
+       "marks": 10,
+       "words": 150
+      },
+      {
+       "label": "(d)",
+       "text": "Discuss J. R. Boudeville's concept of growth centres and its application in Indian regional planning.",
+       "marks": 10,
+       "words": 150
+      },
+      {
+       "label": "(e)",
+       "text": "\"Resources are not, they become.\" Explain E. W. Zimmermann's functional theory of resources with reference to critical minerals.",
+       "marks": 10,
+       "words": 150
+      }
+     ],
+     "topic": "GeoP1 · Perspectives, Models (population), Population, Regional Planning, Economic Geography",
+     "confidence": "high",
+     "answer_outline": "**(a) Stop-and-go determinism**\n- Taylor (1920s, Australian settlement): nature sets the overall plan, like traffic lights. Humans can speed up, slow down or stop, but cannot change the route.\n- A middle path between Ratzel/Semple (determinism) and Vidal/Febvre (possibilism). Neo-determinism; compare Spate's probabilism. Example: the limits on settlement in Australia's dry interior; Himalayan hill towns.\n\n**(b) Marx vs Malthus**\n- Malthus: population grows geometrically and food arithmetically, so positive and preventive checks operate.\n- Marx: there is no universal law of population; each mode of production has its own. Under capitalism, 'relative surplus population' (the reserve army of labour) is created by capital accumulation, not by nature. Poverty is distributional.\n- Supporting evidence: technology has raised food output (the Green Revolution); famines are about entitlement (Sen). Neo-Marxist dependency views. Close with a balanced verdict.\n\n**(c) Gravity model**\n- M_ij = k·P_i·P_j / d_ij^b (Zipf's P1P2/D hypothesis, 1946; Stewart). Migration rises with population size and falls with distance.\n- Uses: forecasting flows, trade areas.\n- Limitations: distance is not only physical (cost, cultural distance, networks); it ignores intervening opportunities (Stouffer) and the push-pull qualities of places (Lee); calibration of b; policy and border effects. Indian example: Bihar → Delhi/Punjab flows exceed what distance predicts because of networks.\n\n**(d) Boudeville**\n- Boudeville moved Perroux's 'abstract economic space' growth pole into geographical space as growth centres. He distinguished homogeneous, polarised and planning regions.\n- India: the Planning Commission's growth-centre approach (4th–5th Plans); R. P. Misra's hierarchy (growth poles, centres, points, foci); Integrated Rural Development; industrial townships (Bhilai, Bokaro). Results were mixed (enclaves, backwash).\n- Today: industrial corridors, City Economic Regions (Budget 2026-27).\n\n**(e) Zimmermann**\n- Resources are functional: substances 'become' resources through human want, technology and institutions. Neutral stuff → resource → resistance.\n- Critical minerals: lithium, REEs, gallium and graphite became strategic with EVs and renewables. China's April 2025 export curbs; India's REPM scheme (Nov 2025, about 6,000 t/yr magnet capacity) and auctions of critical-mineral blocks (Tranche 9, Nov 2026).\n- Conclude: resource geography is dynamic.",
+     "why": "Q5 is always five thinker-heavy 10-markers. These five are all on the 'never asked 2019–26' list:\n- **(a)** Environmental determinism and possibilism.\n- **(b)** Marxian population theory is named in the syllabus. Malthus was asked in 2020 and 2023.\n- **(c)** The gravity model (Zipf/Stewart) — migration has been asked every year in recent papers (push-pull 2022, 2023, 2025, 2026).\n- **(d)** Boudeville is named in the syllabus alongside Perroux. Perroux was asked 2019, 2023 and 2025; Boudeville never.\n- **(e)** Zimmermann underlies 'world resources'. Critical minerals were asked in 2025 Q5b, and the 2025–26 news (China's export curbs, India's REPM scheme and auctions) keeps the theme alive.",
+     "related_pyq": [
+      "2023 Q5(d): Has Malthusian theory been discredited?",
+      "2025 Q8(a): criticism of Perroux's growth pole",
+      "2025 Q5(b): critical minerals: environmental and economic challenges",
+      "2026 Q5(c): majority of migrants go only a short distance",
+      "2026 Q5(a): systematic geography and universal laws"
+     ],
+     "sources": [
+      "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-rs-7280-crore-scheme-to-promote-manufacturing-of-sintered-rare-earth-permanent-magnets-repm",
+      "https://www.aninews.in/news/business/govt-launches-9th-round-of-critical-mineral-auctions-20-blocks-across-8-states-put-up-for-bidding20261106113612/"
+     ]
+    },
+    {
+     "no": 6,
+     "text": "",
+     "marks": 50,
+     "subparts": [
+      {
+       "label": "(a)",
+       "text": "Critically examine Alfred Weber's theory of industrial location. Assess its relevance in explaining the location of the semiconductor and electric-vehicle battery industries today.",
+       "marks": 20
+      },
+      {
+       "label": "(b)",
+       "text": "Discuss R. Hartshorne's classification of international boundaries. Illustrate with reference to the Durand Line.",
+       "marks": 15
+      },
+      {
+       "label": "(c)",
+       "text": "Compare the concentric zone, sector and multiple-nuclei models of urban land use. Examine their applicability to Indian cities.",
+       "marks": 15
+      }
+     ],
+     "topic": "GeoP1 · Models, Theories & Laws; Population & Settlement Geography",
+     "confidence": "high",
+     "answer_outline": "**(a) Weber (20)**\n- Assumptions: an isotropic plain, fixed raw-material and market points, perfect competition, transport cost proportional to weight and distance.\n- Locational triangle; material index (MI > 1 means a raw-material location, as in iron and steel and sugar; MI < 1 means a market location, as in bottling); isodapanes and the critical isodapane; labour and agglomeration deviations.\n- Critique: it ignores demand, assumes a static world, and transport costs have fallen; Lösch's profit maximisation; Smith's spatial margins; behavioural approaches (Pred).\n- Semiconductors: a footloose, high-value industry where weight does not matter. Location depends on skills, water and power reliability, subsidies (ISM, 50% fiscal support) and clusters: Sanand–Dholera in Gujarat, Jagiroad in Assam. EV batteries: near auto clusters and ports; agglomeration is the Weberian element that still holds.\n- Draw the triangle and isodapanes.\n\n**(b) Hartshorne's boundaries (15)**\n- Genetic types: **antecedent** (drawn before settlement: US–Canada 49°N); **subsequent**, either consequent (following cultural divides, e.g. Indo-Bangladesh) or superimposed (imposed on an existing cultural landscape, e.g. Durand Line, Radcliffe Line); **relict** (no longer functioning: the Great Wall, the former inner-German border).\n- Durand Line (1893, about 2,640 km): superimposed across Pashtun lands; Afghanistan does not recognise it. It produced the 2025 clashes and the 2026 'open war' (Torkham, Chaman). Its 'frontier' character persists.\n- Also mention Jones's process (allocation → delimitation → demarcation → administration). Draw a sketch map.\n\n**(c) Urban models (15)**\n- Burgess (1925) concentric rings; Hoyt (1939) sectors along transport axes; Harris & Ullman (1945) multiple nuclei. Draw three diagrams.\n- India: colonial dual cities (civil lines, cantonment, old city); bazaar-centred cores; Delhi and Mumbai are multi-nucleated; sectoral growth along rail and metro lines; slums are interspersed, not peripheral; land values are high at the core. Models such as McGee's desakota and the South Asian city model (Brush) fit better.",
+     "why": "- **(a)** Weber was asked in 2019 (20) and 2021 (15), and has been absent for five papers: the longest gap among the classic location models. A 'relevance today' framing matches 2020/2022/2026 von Thünen and 2021 Christaller. Semiconductors were asked in 2024 Q8b, and Micron's Sanand ATMP began production in Feb 2026.\n- **(b)** Boundaries and frontiers were asked every year 2019–2023 and have been missing since: the strongest 'due' signal in Paper I. Hartshorne's classification was asked in 2019 Q5e. The Durand Line saw open war in 2026.\n- **(c)** Urban morphology models (Burgess, Hoyt, Harris–Ullman) have not been asked in 2019–26, though CBD questions came in 2024 and 2026.",
+     "related_pyq": [
+      "2021 Q8(c): critical account of Weber",
+      "2019 Q8(a): isodapanes, isotims, Weber",
+      "2019 Q5(e): Hartshorne's genetic classification of boundaries",
+      "2023 Q8(c): boundaries and frontiers",
+      "2026 Q6(a): geometry of land values and CBD"
+     ],
+     "sources": [
+      "https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-micron-technologys-semiconductor-assembly-test-and-packaging-atmp-facility-in-sanandgujarat/",
+      "https://www.aljazeera.com/news/2026/2/27/pakistan-bombs-kabul-why-are-afghanistan-and-pakistan-fighting"
+     ]
+    },
+    {
+     "no": 7,
+     "text": "",
+     "marks": 50,
+     "subparts": [
+      {
+       "label": "(a)",
+       "text": "Discuss the techniques of measuring the distribution and concentration of population, such as density measures, the Lorenz curve, the location quotient and population potential. Comment on their utility in the context of Census 2027.",
+       "marks": 20
+      },
+      {
+       "label": "(b)",
+       "text": "Explain the main features of humanistic geography. How is it different from positivist geography?",
+       "marks": 15
+      },
+      {
+       "label": "(c)",
+       "text": "Examine the patterns of world trade and the role of maritime chokepoints in shaping them, with reference to the Strait of Hormuz crisis of 2026.",
+       "marks": 15
+      }
+     ],
+     "topic": "GeoP1 · Population & Settlement Geography, Perspectives, Economic Geography",
+     "confidence": "medium",
+     "answer_outline": "**(a) Measuring population (20)**\n- Densities: arithmetic, physiological (per unit of cultivated land), agricultural, nutritional.\n- Concentration: the Lorenz curve and Gini coefficient (cumulative % area vs % population); the location quotient LQ = (P_i/P)/(A_i/A); Hoover's index of concentration; the centre of population (mean centre); population potential (Stewart, ΣP/d).\n- Draw a Lorenz curve with a worked example (Indian states).\n- Census 2027: first digital census with self-enumeration, caste enumeration and two reference dates. It will allow district- and village-level GIS indices, delimitation baselines and urban–rural reclassification. Caveats: the 16-year gap since 2011, the incomplete HLO in Manipur, and the modifiable areal unit problem.\n\n**(b) Humanistic geography (15)**\n- A reaction to the quantitative revolution in the 1970s. Thinkers: Yi-Fu Tuan (topophilia, space and place), Anne Buttimer (lifeworld), Edward Relph (place, 'placelessness'), David Ley.\n- Philosophies: phenomenology, existentialism, idealism (Guelke).\n- Contrast with positivism: subjective vs objective, meaning vs laws, qualitative vs statistical, idiographic emphasis. Examples: sense of place in pilgrimage towns; displacement and loss of place.\n- Critique: hard to verify; neglects structure (Marxists).\n\n**(c) Trade and chokepoints (15)**\n- Patterns: the triad (EU, North America, East Asia), the rise of Asia, South–South trade, regionalisation and FTAs, supply-chain 'friend-shoring'.\n- Chokepoints: Hormuz (~20% of oil), Malacca, Bab-el-Mandeb/Suez, Panama, Bosporus. 2026: Iran largely closed Hormuz from 28 Feb; Brent peaked around $126; flows were back to ~82% by mid-October. Bypass pipelines run to Yanbu and Fujairah. Red Sea diversions go via the Cape.\n- Effects: freight and insurance costs, rerouting, and energy security for import-dependent Asia, including India's SPRs and diversification. Mahan's sea-power perspective. Draw a world map of chokepoints.",
+     "why": "- **(a)** Population and settlement measurement returned strongly in 2026 (nearest-neighbour index, rank-size, CBD index, agricultural productivity indices, HDI computation: 12 theory-based parts). Population concentration indices are the untested complement. Census 2027 (first digital census, population enumeration Feb 2027) makes data and measurement topical.\n- **(b)** The 'Perspectives' unit cycles through approaches: quantitative 2022, behavioural 2024, welfare 2025, radical 2021 and 2026, dichotomy 2025. Humanistic geography has never been asked.\n- **(c)** World trade patterns are a syllabus line (2022 Q5b shifting trade patterns). The 2026 Hormuz closure was the largest oil shock on record.",
+     "related_pyq": [
+      "2026 Q6(b): nearest neighbour index and rank-size",
+      "2026 Q8(b): computing HDI",
+      "2025 Q6(a): dichotomy and dualism",
+      "2024 Q5(a): behavioural approach",
+      "2022 Q5(b): shifting global trade patterns"
+     ],
+     "sources": [
+      "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-scheme-of-conduct-of-census-of-india-2027",
+      "https://www.cfr.org/articles/strait-hormuz-us-iran-maritime-flash-point"
+     ]
+    },
+    {
+     "no": 8,
+     "text": "",
+     "marks": 50,
+     "subparts": [
+      {
+       "label": "(a)",
+       "text": "Critically examine G. Myrdal's theory of cumulative causation and A. O. Hirschman's 'trickling-down' and 'polarisation' effects in explaining regional disparities in developing countries.",
+       "marks": 20
+      },
+      {
+       "label": "(b)",
+       "text": "Discuss the functional classification of towns. Compare the approaches of C. D. Harris and H. J. Nelson.",
+       "marks": 15
+      },
+      {
+       "label": "(c)",
+       "text": "Examine the relevance of Mackinder's Heartland theory in the light of the emerging geopolitics of the Arctic.",
+       "marks": 15
+      }
+     ],
+     "topic": "GeoP1 · Regional Planning; Population & Settlement Geography; Models, Theories & Laws",
+     "confidence": "medium",
+     "answer_outline": "**(a) Myrdal and Hirschman (20)**\n- Myrdal (1957): circular and cumulative causation. Backwash effects (migration, capital and trade flowing to the core) outweigh spread effects, so disparities widen without state action.\n- Hirschman (1958): unbalanced growth. Polarisation (negative) and trickling-down (positive) effects; in the long run trickle-down prevails, but needs policy help.\n- Compare: pessimistic vs optimistic; the role of the state. Add Williamson's inverted-U and Friedmann's core–periphery as evidence.\n- India: divergence of per-capita income between states; metro primacy (Mumbai, Bengaluru); the backward Gangetic and central tribal belts; Finance Commission transfers; Aspirational Districts; industrial corridors.\n- Diagram: core–periphery with backwash and spread arrows.\n\n**(b) Functional classification (15)**\n- Approaches: qualitative (Aurousseau), statistical. Harris (1943): threshold percentages of employment in each sector to label towns (manufacturing, retail, wholesale…); arbitrary cut-offs.\n- Nelson (1955): mean plus standard deviations above the national average for each activity, which gives intensity levels and multiple functions; more objective.\n- Others: Webb, Pownall, Ashok Mitra (India, 1961). Indian examples: Jamshedpur (industrial), Varanasi (religious), Mhow (cantonment). Limits: data and changing functions.\n\n**(c) Heartland and the Arctic (15)**\n- Mackinder (1904/1919/1943): Pivot area → Heartland; 'Who rules East Europe…'; the 1943 'Midland Ocean'.\n- Arctic: ice loss opens the Northern Sea Route. Russia's Arctic coast forms the northern rim of the Heartland. US–Denmark–Greenland deal (new defence areas at Narsarsuaq and Mestersvig; Pituffik base); rare earths in Greenland. The Heartland's 'impregnable northern flank' is ending.\n- Critique: air, missile and cyber power; Spykman's Rimland; de Seversky's air-age map. India's stake: Himadri station (Svalbard), Arctic Council observer.\n- Draw a polar-projection sketch.",
+     "why": "- **(a)** Regional imbalance is a recurring Regional Planning theme (2021 Q6c, 2022 Q7c, 2025 Q5d). Myrdal and Hirschman were tested only inside a 10-mark polarisation part (2023 Q5e). A full 20-marker is likely in the 2–7-year cycle.\n- **(b)** Functional classification of towns is a syllabus line not asked in Paper I in 2019–26 (Paper II did Ashok Mitra in 2021).\n- **(c)** Heartland was asked in 2020 and 2024, and Rimland in 2019 and 2026: geopolitics models come every 1–2 years. The Arctic is new ground: the US–Denmark–Greenland security deal was ratified on 19 Nov 2026, and the 2026 Arctic maximum sea-ice extent tied the record low.",
+     "related_pyq": [
+      "2023 Q5(e): polarisation and growth poles",
+      "2022 Q7(c): regional disparities and economic development",
+      "2021 P2 Q5(e): Ashok Mitra's classification",
+      "2024 Q6(c): Heartland theory today",
+      "2020 Q8(a): Mackinder modified Pivot Area"
+     ],
+     "sources": [
+      "https://www.aljazeera.com/news/2026/11/19/denmark-parliament-approves-security-deal-with-greenland-and-us"
+     ]
+    }
+   ]
+  }
+ ]
+}

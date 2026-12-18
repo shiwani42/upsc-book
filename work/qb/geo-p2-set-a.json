@@ -1,0 +1,427 @@
+{
+ "exam": "mains",
+ "paper": "GeoP2",
+ "set": "A",
+ "order": 62,
+ "title": "Mains 2027 · Geography Optional Paper II · Set A",
+ "description": "Predicted Geography Optional Paper II (Geography of India), Set A: map question with 10 places plus 7 full questions, with outlines, maps and rationale. Complements Set B.",
+ "code": "PREDICTED SET A · CSE (M) 2027",
+ "paper_title": "Geography (Paper II)",
+ "subtitle": "Civil Services (Main) Examination, 2027 · Predicted",
+ "time": "Three Hours",
+ "max_marks": 250,
+ "instructions": [
+  "There are **EIGHT** questions divided in **TWO SECTIONS** and printed both in **HINDI** and in **ENGLISH**.",
+  "Candidate has to attempt **FIVE** questions in all.",
+  "Questions no. **1** and **5** are compulsory and out of the remaining, any **THREE** are to be attempted choosing at least **ONE** question from each section.",
+  "The number of marks carried by a question / part is indicated against it.",
+  "Answers must be written in the medium authorized in the Admission Certificate which must be stated clearly on the cover of this Question-cum-Answer (QCA) Booklet in the space provided. No marks will be given for answers written in a medium other than the authorized one.",
+  "Word limit in questions, wherever specified, should be adhered to.",
+  "Illustrate your answers with suitable sketches /maps and diagrams, wherever considered necessary. These shall be drawn in the space provided for answering the question itself.",
+  "Attempts of questions shall be counted in sequential order. Unless struck off, attempt of a question shall be counted even if attempted partly. Any page or portion of the page left blank in the Question-cum-Answer Booklet must be clearly struck off."
+ ],
+ "notes": "**How these two sets were built.** Both sets come from a tagged analysis of all 216 Paper II sub-parts from 2019–2026, including 80 map items (see the *Geography Optional: Patterns & Trends* page).\n\n- **Format copied exactly.** Q1 is a map of 10 places at 2 marks each (≤30 words of significance per entry) plus three 10-markers with no printed word limit. Q5 has five 10-mark parts of about 150 words each. Every other question is 20 + 15 + 15. The paper prints 400 marks and you answer 250. The cover instructions follow the 2026 Paper II wording.\n- **Map lists follow the real mix.** About half the places are in the news and half are atlas classics. Each list has a river or dam, a pass or peak, a lake or wetland, a mine, a protected or heritage site, and a coastal or island item, spread from Ladakh to the Nilgiris and from Kutch to Manipur. All in-news places are taken only from the verified part of the team's digest, and none repeats a 2019–26 map item. Each outline gives the district or state, approximate latitude and longitude, and a ready ≤30-word note.\n- **Weighted to the news, as the real paper is.** 49–68% of Paper II marks (68% in 2026) link to the previous 12 months of news. The hooks used:\n  - the deficient 2026 monsoon and El Niño\n  - the 2026 east-coast cyclones (Arnab, Akvan)\n  - Himalayan cloudbursts and GLOFs\n  - the withdrawn Zone-VI seismic map\n  - Census 2027 and the defeated delimitation Bill\n  - the Indus Waters Treaty abeyance and the Ganga treaty expiry (Dec 2026)\n  - Medog vs the Siang project\n  - critical minerals and the REPM scheme\n  - semiconductors and CBAM pressure on steel\n  - the 300 GW renewables milestone and the SHANTI nuclear Act\n  - new ports, Chabahar and INSTC\n  - the Urban Challenge Fund and Ramsar sites at 103\n  - the Cotton and Pulses missions\n\n  Every one is framed geographically: distribution, regional pattern or location factors.\n- **Plus the static gaps.** These units have not been asked since at least 2019: iron & steel, cotton textiles and cement; railways and inland waterways; the Green Revolution, irrigation and fisheries; literacy, ageing and SRB patterns; desert and border-area development; the evolution of Indian planning; EIA; Weaver's crop combinations; the India–China boundary.\n- **Complementary sets.** No idea appears in both.\n  - **Set A:** monsoon and El Niño impacts, cyclones, critical minerals, steel, the Green Revolution, waterways, Himalayan hazards, nuclear siting, literacy, PRIs and DRR, delimitation, the desert, urban finance, railways, cotton textiles, heatwaves, the Indus, wetlands, fisheries.\n  - **Set B:** the Census, seismic zoning, Medog, irrigation, semiconductors, renewables, ports, urban floods, border villages, PESA, the Ganga treaty, SRB, pulses, census towns, the China boundary, ageing, cement, EIA, river linking, Chabahar, Indian planning, crop combinations, urban corridors.\n- **Confidence** is the chance that the *idea* is examined in 2027, not the exact wording. Items the digests marked unverified, Wiki-only or conflict were not used. Re-check any figure you quote before the exam.\n\n**How to use them.** Sit each set as a 3-hour mock. Practise the map question separately: mark 10 places on a blank outline in 12 minutes, then compare with the outline. Draw an India sketch map in every Paper II answer. After each mock, add one new fact or figure from the news to each answer you wrote.\n",
+ "sections": [
+  {
+   "name": "SECTION A",
+   "questions": [
+    {
+     "no": 1,
+     "text": "",
+     "marks": 50,
+     "subparts": [
+      {
+       "label": "(a)",
+       "text": "On the outline map of **India** provided to you, mark the location of all of the following. Write in your QCA Booklet the significance of these locations, whether physical / commercial / economic / ecological / environmental / cultural, in no more than 30 words for each entry : 2×10=20"
+      },
+      {
+       "label": "(i)",
+       "text": "Farakka Barrage",
+       "marks": 2,
+       "words": 30
+      },
+      {
+       "label": "(ii)",
+       "text": "Dharali",
+       "marks": 2,
+       "words": 30
+      },
+      {
+       "label": "(iii)",
+       "text": "Chenab Rail Bridge",
+       "marks": 2,
+       "words": 30
+      },
+      {
+       "label": "(iv)",
+       "text": "Sarnath",
+       "marks": 2,
+       "words": 30
+      },
+      {
+       "label": "(v)",
+       "text": "Mawmluh Cave",
+       "marks": 2,
+       "words": 30
+      },
+      {
+       "label": "(vi)",
+       "text": "Shipki La",
+       "marks": 2,
+       "words": 30
+      },
+      {
+       "label": "(vii)",
+       "text": "Bailadila",
+       "marks": 2,
+       "words": 30
+      },
+      {
+       "label": "(viii)",
+       "text": "Loktak Lake",
+       "marks": 2,
+       "words": 30
+      },
+      {
+       "label": "(ix)",
+       "text": "Doddabetta",
+       "marks": 2,
+       "words": 30
+      },
+      {
+       "label": "(x)",
+       "text": "Bhitarkanika",
+       "marks": 2,
+       "words": 30
+      },
+      {
+       "label": "(b)",
+       "text": "Explain how the orography of the Meghalaya Plateau produces some of the highest rainfall in the world on its southern slopes.",
+       "marks": 10
+      },
+      {
+       "label": "(c)",
+       "text": "Why did East and North-East India record their lowest south-west monsoon rainfall since 1901 in 2026?",
+       "marks": 10
+      },
+      {
+       "label": "(d)",
+       "text": "Discuss the distribution of monazite-bearing beach placer deposits in India and their significance for rare-earth-based industries.",
+       "marks": 10
+      }
+     ],
+     "topic": "GeoP2 · Map; Physical Setting; Resources",
+     "confidence": "high",
+     "answer_outline": "**Map items (location + note, ≤30 words each)**\n1. **Farakka Barrage**: Murshidabad district, West Bengal (~24.8°N, 88°E), on the Ganga just above the Bangladesh border. Feeder canal to the Bhagirathi–Hooghly keeps Kolkata port navigable; the measuring point of the 1996 Ganga Water Treaty (expires Dec 2026).\n2. **Dharali**: Uttarkashi district, Uttarakhand (~31°N, 78.8°E), Bhagirathi valley on the Gangotri route near Harsil. A Kheer Ganga debris flow buried the fan-top settlement on 5 Aug 2025: a paraglacial hazard.\n3. **Chenab Rail Bridge**: Reasi district, J&K (~33.15°N, 74.9°E), between Bakkal and Kauri. The world's highest rail arch bridge (359 m above the riverbed); completed the USBRL to the Kashmir valley (2025).\n4. **Sarnath**: near Varanasi, UP (~25.4°N, 83°E), near the Ganga–Varuna confluence. Site of the Buddha's first sermon; Ashokan lion capital (national emblem); India's 45th World Heritage Site (2026).\n5. **Mawmluh Cave**: near Sohra (Cherrapunji), East Khasi Hills, Meghalaya (~25.26°N, 91.7°E). Limestone karst cave; global stratotype of the Holocene 'Meghalayan Age'; added to the UNESCO Tentative List (2025).\n6. **Shipki La**: Kinnaur district, HP (~31.8°N, 78.75°E), where the Sutlej enters India from Tibet. A border trade pass with China on the old Hindustan–Tibet road.\n7. **Bailadila**: Dantewada district, Chhattisgarh (~18.6°N, 81.2°E). Hills with high-grade haematite iron ore (NMDC); ore goes by rail to Visakhapatnam for export and steel plants; Dharwar-age banded iron formation.\n8. **Loktak Lake**: Bishnupur district, Manipur (~24.5°N, 93.8°E). The largest freshwater lake of the NE, with floating *phumdis*; Keibul Lamjao NP (the only floating NP, home of the sangai deer); Ramsar site; Ithai barrage issues.\n9. **Doddabetta**: Nilgiris district, TN (~11.4°N, 76.7°E). Highest peak of the Nilgiris (2,637 m), at the junction of the Western and Eastern Ghats; shola–grassland ecosystem.\n10. **Bhitarkanika**: Kendrapara district, Odisha (~20.7°N, 87°E), Brahmani–Baitarani delta. Mangrove NP and Ramsar site with saltwater crocodiles; Gahirmatha olive ridley rookery nearby.\n\n**(b) Meghalaya orography**\n- The plateau's steep southern scarp faces the moist Bay of Bengal branch, which is funnelled over the Bangladesh plains. Forced orographic ascent and convergence in the funnel-shaped valleys give very heavy rain at Sohra and Mawsynram (>11,000 mm). Shillong lies in the rain shadow.\n- Draw a N–S cross-section. Results: living root bridges, karst caves, high erosion, coal and limestone.\n\n**(c) E & NE deficit 2026**\n- El Niño (descending Walker limb), weak Bay of Bengal low-pressure systems (none formed in June), a southward-shifted monsoon trough, and a neutral IOD (per IMD) that gave no offset. There is also a multi-decadal drying trend in E/NE India (2025: 80%).\n- Paradox: local extremes still occurred (the Jul 2026 floods in Upper Assam). Impacts: rain-fed kharif rice and tea.\n\n**(d) Monazite placers**\n- Placer sands from the weathering of Precambrian granites and gneisses, concentrated by waves and longshore drift. Belts: Kerala (Chavara, Manavalakurichi in TN), Odisha (Chhatrapur), AP (Bhimunipatnam–Srikakulam), TN.\n- Monazite contains REEs and thorium (stage 3 of the nuclear programme). Ilmenite, rutile, zircon and garnet are co-products. IREL.\n- Significance: NdFeB magnets for EVs and wind (REPM scheme, about 6,000 t/yr); CRZ and radiation issues.",
+     "why": "**Map.** The real map mixes about one-third news items with atlas classics. Every year has at least one river or dam, one pass or hill, one protected area or heritage site, and one coastal item, and every year has a North-East item. This list follows that mix:\n- **In news (5):** Farakka (Ganga treaty expires 12 Dec 2026), Dharali (Aug 2025 debris flow), Chenab Rail Bridge (opened Jun 2025), Sarnath (India's 45th WHS, Jul 2026), Mawmluh Cave (geo-heritage, Tentative List 2025).\n- **Static (5):** Shipki La, Bailadila, Loktak, Doddabetta, Bhitarkanika.\n\n**(b)–(d).** Q1(b)–(d) usually test one physical-setting item and one resource item (2023 Gondwana rocks, 2025 karewas, 2026 Cuddapah/Dharwar and mangroves).\n- **(c)** The 2026 monsoon was 87% of LPA, with E & NE India at 74%, the lowest since 1901.\n- **(d)** Rare earths are central to the REPM scheme (Nov 2025) and Budget 2026's Rare Earth Corridors in the monazite-bearing coastal states.",
+     "related_pyq": [
+      "2026 Q1(a): Bitra, Lohit, Dras, Kuno, Yadadri, Mahi Basin, Tamralipta, Toranmal, Raya, Varkala",
+      "2025 Q1(a): Rushikulya, Byalalu, Uttarlai, Sri Vijayapuram …",
+      "2022 Q1(a): Dholavira (UNESCO) on the map",
+      "2019 Q1(c): Why is the Indian Monsoon erratic?",
+      "2023 Q5(e): critical minerals"
+     ],
+     "sources": [
+      "https://theprint.in/diplomacy/exclusive-clock-ticking-on-ganga-water-treaty-indian-delegation-heads-to-dhaka-but-renewal-not-on-agenda/3101531/",
+      "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=159711&ModuleId=3&reg=3&lang=1",
+      "https://www.newsonair.gov.in/indias-unesco-tentative-list-grows-to-69-with-seven-new-natural-sites",
+      "https://en.wikipedia.org/wiki/2025_Uttarakhand_flash_flood",
+      "https://en.wikipedia.org/wiki/Chenab_Rail_Bridge",
+      "https://internal.imd.gov.in/press_release/20260930_pr_5361.pdf",
+      "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-rs-7280-crore-scheme-to-promote-manufacturing-of-sintered-rare-earth-permanent-magnets-repm"
+     ]
+    },
+    {
+     "no": 2,
+     "text": "",
+     "marks": 50,
+     "subparts": [
+      {
+       "label": "(a)",
+       "text": "Examine the regional pattern of the deficient south-west monsoon of 2026 in India. How far can it be explained by the El Niño and the behaviour of the Indian Ocean Dipole? Discuss its implications for agriculture and water security.",
+       "marks": 20
+      },
+      {
+       "label": "(b)",
+       "text": "The east coast of India between Andhra Pradesh and Odisha is among the most cyclone-prone coasts in the world. Explain why, with reference to the cyclone season of 2026, and assess the preparedness of the region.",
+       "marks": 15
+      },
+      {
+       "label": "(c)",
+       "text": "Discuss the distribution of critical minerals in India. Examine the geographical constraints in building a domestic critical-mineral supply chain.",
+       "marks": 15
+      }
+     ],
+     "topic": "GeoP2 · Physical Setting; Contemporary Issues; Resources",
+     "confidence": "high",
+     "answer_outline": "**(a) Monsoon 2026 (20)**\n- Facts: 87% of LPA (−13%); June 65% with no low-pressure system; NW 94%, Central 97%, South Peninsula 76%, E & NE 74% (lowest since 1901). 44% of districts deficient; Odisha the only excess subdivision. Kerala onset on 4 Jun, a late forecast miss.\n- Explanation: El Niño (Niño-3.4 ~+2.5 °C) shifts the Walker cell's descending limb over India and weakens the monsoon trough and LPS genesis. The neutral IOD gave no positive offset (unlike 1997 and 2019). Add MJO phases, Eurasian snow and western-disturbance interaction (NW India got 117% in September).\n- Draw a subdivision rainfall-anomaly sketch map.\n- Agriculture: rain-fed kharif (pulses, oilseeds, rice in the east and south); reservoir storage; groundwater draw-down; food inflation. Water: urban supply in the peninsula.\n- Response: contingency crop plans, PMFBY, MGNREGA-type works, drought declaration (Manual 2016). Long term: watershed work, micro-irrigation, crop diversification, better forecasting (Mission Mausam).\n\n**(b) East-coast cyclones (15)**\n- Why: the Bay of Bengal is warm and shallow; remnants of Pacific typhoons enter it; post-monsoon low wind shear; a funnel-shaped head; a flat deltaic coast (Godavari, Krishna, Mahanadi) with high storm surge; dense population.\n- 2026: Arnab (very severe, landfall SW of Yanam; rapid intensification; landslides in Kandhamal and Ganjam) and Akvan (forecast landfall near Gopalpur, Nov 2026), after Montha in 2025. Draw a track map.\n- Preparedness: the Odisha model (shelters, zero-casualty approach, evacuation), IMD forecasts, NCRMP, mangrove shelterbelts (Bhitarkanika), 24 'Tsunami Ready' villages in Odisha. Gaps: agriculture losses and landslides inland.\n\n**(c) Critical minerals (15)**\n- Distribution: lithium (Salal-Haimana, Reasi; Katghora, Korba); REE (coastal placers, carbonatites such as Amba Dongar); graphite (Jharkhand, Odisha, Arunachal); cobalt and nickel (Sukinda); vanadium (titaniferous magnetite); tungsten (Degana). Draw a map.\n- Constraints: low exploration (deep-seated deposits), small and low-grade ores, forest and tribal land overlaps, water needs of processing, the lack of refining technology, China's dominance of processing.\n- Policy: NCMM, the MMDR Amendment 2023 auctions (Tranches 8–9), KABIL overseas assets, recycling, REPM. Conclude: from 'mines' to a 'mid-stream' strategy.",
+     "why": "- **(a)** The monsoon is asked every 2–3 years (2019 Q1c, 2022 Q2a, 2026 Q2a). 2026 was the worst season since 2015 (87% of LPA). The pattern: South Peninsula 76% and E & NE 74% deficient, Odisha the only excess subdivision. A strong El Niño came with a neutral IOD (IMD). The 2026 question was about the El Niño link in general; 2027 is likely to ask for the regional and agricultural impact.\n- **(b)** Cyclones as hazards have not been a full Paper II question since 2021 (climate). 2026 saw Arnab (rapid intensification, landfall near Yanam) and Akvan (forecast near Gopalpur) on the same coast, after Montha (2025).\n- **(c)** Critical minerals came in 2023 Q5e (10 marks) and Paper I 2025 Q5b. The 2025–26 news: auctions (Tranche 9, Nov 2026, 20 blocks in 8 states), the REPM scheme and China's export curbs.",
+     "related_pyq": [
+      "2026 Q2(a): El Niño and Indian monsoon under global warming",
+      "2022 Q2(a): unpredictability of SW monsoon",
+      "2021 Q6(a): tropical cyclones and western disturbances",
+      "2023 Q5(e): critical minerals and national security",
+      "2022 Q4(a): mineral belts and geological structure"
+     ],
+     "sources": [
+      "https://internal.imd.gov.in/press_release/20260930_pr_5361.pdf",
+      "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
+      "https://science.nasa.gov/earth/earth-observatory/arnab-strikes-india/",
+      "https://www.theweek.in/news/india/2026/11/19/cyclone-akvan-set-for-landfall-andhra-odisha-on-high-alert-which-areas-could-face-the-worst-impact-check-imd-latest-updates.html",
+      "https://www.aninews.in/news/business/govt-launches-9th-round-of-critical-mineral-auctions-20-blocks-across-8-states-put-up-for-bidding20261106113612/",
+      "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-rs-7280-crore-scheme-to-promote-manufacturing-of-sintered-rare-earth-permanent-magnets-repm"
+     ]
+    },
+    {
+     "no": 3,
+     "text": "",
+     "marks": 50,
+     "subparts": [
+      {
+       "label": "(a)",
+       "text": "Analyse the changing location pattern of the iron and steel industry in India since Independence. How are decarbonisation pressures likely to reshape it?",
+       "marks": 20
+      },
+      {
+       "label": "(b)",
+       "text": "The Green Revolution created regional imbalances in Indian agriculture. Examine, and suggest the contours of a second Green Revolution for eastern India.",
+       "marks": 15
+      },
+      {
+       "label": "(c)",
+       "text": "Examine the potential and problems of inland water transport in India.",
+       "marks": 15
+      }
+     ],
+     "topic": "GeoP2 · Industry; Agriculture; Transport, Communication & Trade",
+     "confidence": "high",
+     "answer_outline": "**(a) Iron and steel (20)**\n- Phases: (1) raw-material orientation in the Chota Nagpur–Odisha belt: Jamshedpur (1907), Burnpur, Bhilai, Rourkela, Durgapur, Bokaro (Weberian, weight-losing). (2) Coastal and port-based plants: Visakhapatnam, JSW Vijayanagar/Dolvi, Hazira, Kalinganagar, Paradip. (3) Mini-steel EAF/DRI plants near markets and scrap.\n- Factors: coking-coal imports (Australia) favour coastal sites; ore in Odisha, Jharkhand and Chhattisgarh (Bailadila); water; ports; the 2017 National Steel Policy (300 MT). Draw a map.\n- Decarbonisation: CBAM on EU exports from 2026; CCTS GHG-intensity targets; green hydrogen DRI and scrap-based EAF. Siting will shift to renewable-rich, port-linked locations (Odisha and Gujarat coasts, solar-rich Rajasthan for H2). Captive coal plants become stranded.\n- Conclusion: from 'coal-ore' Weber to 'clean power + port'.\n\n**(b) Green Revolution (15)**\n- Imbalances: concentrated in Punjab, Haryana and western UP (irrigated wheat and rice); bypassed the rain-fed, eastern and dryland regions; inter-personal inequality; ecological costs (groundwater, soil, stubble burning).\n- Eastern India has potential: water, fertile alluvium, low productivity. Constraints: floods, small holdings, weak procurement and credit.\n- Contours: BGREI; rice-fallow pulses (Pulses Mission); flood-tolerant varieties (Swarna-Sub1); groundwater with solar pumps; FPOs; markets; PM Dhan-Dhaanya's district convergence (100 districts); crop diversification and allied activities (fisheries, dairy).\n\n**(c) Inland waterways (15)**\n- Potential: ~14,500 km navigable; the National Waterways Act 2016 (111 NWs); NW-1 (Ganga, Haldia–Prayagraj; Jal Marg Vikas), NW-2 (Brahmaputra), NW-3 (West Coast Canal, Kerala); the Indo-Bangladesh Protocol route. Low cost and low emissions.\n- Problems: seasonal flow and siltation, shallow draft, barrages, bank erosion, poor terminals and last-mile links, competition from rail and road. The 2026 monsoon deficit cut lean-season depth.\n- Way forward: river information systems, dredging with ecological care (Gangetic dolphin), the coastal cargo promotion scheme (target of 12% share by 2047), 20 new NWs (Budget 2026). Draw a map of NW-1/2/3.",
+     "why": "- **(a)** No classic industry (iron & steel, cotton, cement) was asked in Paper II from 2019 to 2026. In 2026 Industry jumped to 65 marks, framed through supply chains. Steel is now topical: EU CBAM payments began in Jan 2026; India's CCTS sets intensity targets.\n- **(b)** The Green Revolution has not been asked by name. Agriculture questions come every year except 2021; crop diversification was asked in 2026. Eastern India is the 'second Green Revolution' frontier (BGREI; PM Dhan-Dhaanya Krishi Yojana targets 100 low-productivity districts).\n- **(c)** Waterways are an untested syllabus line. Budget 2026-27 promised 20 National Waterways in five years.",
+     "related_pyq": [
+      "2021 Q1(d): sugar industry North vs Peninsula",
+      "2022 Q7(a): industrial complexes of Western India",
+      "2026 Q3(a): crop diversification",
+      "2024 Q2(a): institutional factors in agricultural prosperity",
+      "2025 Q6(b): Sagarmala"
+     ],
+     "sources": [
+      "https://www.economicdiplomacy.in/post/india-uk-ceta-first-three-months",
+      "https://www.business-standard.com/industry/agriculture/cabinet-approves-pmddky-to-boost-agriculture-in-100-districts-125071600985_1.html",
+      "https://www.drishtiias.com/daily-updates/daily-news-analysis/union-budget-2026-27"
+     ]
+    },
+    {
+     "no": 4,
+     "text": "",
+     "marks": 50,
+     "subparts": [
+      {
+       "label": "(a)",
+       "text": "Unplanned road, hydropower and tourism expansion is amplifying hazards in the Himalaya. Critically examine with reference to the cloudbursts, landslides and glacial-lake threats of 2025–26, and suggest a risk-informed development strategy.",
+       "marks": 20
+      },
+      {
+       "label": "(b)",
+       "text": "Discuss the geographical factors that govern the siting of nuclear power plants in India. How might the opening of the nuclear sector to private players alter this pattern?",
+       "marks": 15
+      },
+      {
+       "label": "(c)",
+       "text": "Analyse the spatial pattern of literacy in India and the factors responsible for regional and gender variations.",
+       "marks": 15
+      }
+     ],
+     "topic": "GeoP2 · Contemporary Issues; Resources; Cultural Setting",
+     "confidence": "medium",
+     "answer_outline": "**(a) Himalayan hazards (20)**\n- Natural setting: young, tectonically active, steep relief; seismic Zones IV–V; monsoon–western-disturbance interaction; paraglacial sediment; warming that expands glacial lakes (CWC monitors >900; IIT Guwahati lists 493 high-risk sites in the Eastern Himalaya).\n- Human amplifiers: roads cut on slopes (Char Dham widening), tunnelling and hydropower (Sikkim tunnel collapse Jul 2026; Uttarakhand tunnel-site flash flood Aug 2026), construction on fans and floodplains (Dharali 2025), pilgrim pressure (Kishtwar yatra route), deforestation.\n- 2025–26 events: Dharali debris flow (5 Aug 2025), Kishtwar cloudburst (68 dead), the Punjab floods of 2025, and the Zone-VI map issued in Nov 2025 and withdrawn in Mar 2026.\n- Strategy: hazard zonation and carrying-capacity studies before projects; cumulative EIA by basin; slope-stable road design; GLOF early warning (NDMA 2020 guidelines; the national GLOF mitigation project); community-based DRR; ecotourism caps; resilient building codes.\n- Draw a valley-profile sketch of hazard zones.\n\n**(b) Nuclear siting (15)**\n- Factors: cooling water (coast or large reservoir), a low seismic zone, low population density in the exclusion zone (1.6 km) and sterilised zone (5 km), stable geology, grid access, fuel logistics, security.\n- Existing pattern: Tarapur, Rawatbhata (Rana Pratap Sagar), Kalpakkam, Narora, Kakrapar, Kaiga, Kudankulam, Gorakhpur (Haryana). Proposed: Jaitapur, Kovvada, Mahi Banswara. Map them.\n- SHANTI Act 2025: private and JV plants under licence; AERB made statutory; liability changes; SMRs. Possible shift: SMRs at old coal-plant sites and industrial clusters (captive power), closer to demand. Concerns: local opposition (Jaitapur), water stress, Zone V exclusion.\n\n**(c) Literacy (15)**\n- Census 2011: 74%; male 82%, female 65%. Highest: Kerala, Mizoram, Lakshadweep. Lowest: Bihar, Arunachal, Rajasthan. Draw a choropleth.\n- Factors: historical (missionaries, princely-state policies in Travancore and Baroda), social (caste and gender norms), economic (poverty, child labour), physiographic (hills, scattered settlements), tribal areas, urbanisation.\n- Gender gap is widest in Rajasthan and UP and narrows with female schooling and late marriage. Programmes: SSA/Samagra Shiksha, NEP 2020, PM-SHRI.\n- Census 2027 will show the post-2011 gains; digital literacy is the new divide.",
+     "why": "- **(a)** Himalayan hazards are the most repeated Contemporary Issues cluster: 2019 ×2, 2020, 2021 ×2, plus 2024 glaciers. Fresh 2025–26 events: the Dharali debris flow, the Kishtwar cloudburst, a tunnel-site flash flood in Uttarakhand (Aug 2026), a hydro-tunnel collapse in Sikkim (Jul 2026), an IIT Roorkee GLOF study (Feb 2026), and the BIS Zone-VI episode.\n- **(b)** Energy questions come every year (solar 2021, non-conventional 2022, green energy 2023, efficiency 2026), but nuclear never. The SHANTI Act 2025 opened nuclear power to private firms, with a target of 100 GW by 2047.\n- **(c)** Literacy is a syllabus attribute in Cultural Setting never asked in 2019–26. Census 2027 will refresh the data.",
+     "related_pyq": [
+      "2021 Q2(a): landslides in Himalaya",
+      "2019 Q8(b): altitudinal hazards in the Himalayas",
+      "2024 Q3(b): glaciers and climate change",
+      "2026 Q3(c): efficient use of energy",
+      "2024 Q6(b): cultural background and sex/age structure"
+     ],
+     "sources": [
+      "https://en.wikipedia.org/wiki/2025_Uttarakhand_flash_flood",
+      "https://visionias.in/current-affairs/monthly-magazine/2026-02-28/environment/glacial-lake-outburst-floods-glofs-1",
+      "https://visionias.in/current-affairs/upsc-daily-news-summary/article/2026-03-07/the-economic-times/environment/bis-revokes-new-seismic-map-with-high-risk-zone-vi",
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2206598"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SECTION B",
+   "questions": [
+    {
+     "no": 5,
+     "text": "Answer the following questions in about 150 words each : 10×5=50",
+     "marks": 50,
+     "subparts": [
+      {
+       "label": "(a)",
+       "text": "Examine the role of Panchayati Raj institutions in community-based disaster risk reduction in India.",
+       "marks": 10,
+       "words": 150
+      },
+      {
+       "label": "(b)",
+       "text": "Discuss the geopolitical and strategic significance of the Siliguri Corridor.",
+       "marks": 10,
+       "words": 150
+      },
+      {
+       "label": "(c)",
+       "text": "Discuss the distribution of Particularly Vulnerable Tribal Groups (PVTGs) in India and the problems they face.",
+       "marks": 10,
+       "words": 150
+      },
+      {
+       "label": "(d)",
+       "text": "Why are cotton yields in India among the lowest of the major producers? Examine the measures needed to raise productivity.",
+       "marks": 10,
+       "words": 150
+      },
+      {
+       "label": "(e)",
+       "text": "Explain the principles of Transit-Oriented Development (TOD) and its relevance for Indian metropolitan cities.",
+       "marks": 10,
+       "words": 150
+      }
+     ],
+     "topic": "GeoP2 · Regional Development & Planning; Political Aspects; Cultural Setting; Agriculture; Settlements",
+     "confidence": "high",
+     "answer_outline": "**(a) PRIs and DRR**\n- Why local: disasters are local; PRIs know vulnerabilities; the 11th Schedule covers relevant subjects; Gram Panchayat Development Plans (GPDPs).\n- Roles: village DM plans, hazard and vulnerability mapping, early-warning relay, shelters, relief distribution, MGNREGA-type mitigation works, Aapda Mitra volunteers.\n- 2026: an MoPR–NDMA project (₹507.37 crore, 20 states, 81 multi-hazard districts) builds DM plans into GPDPs. Odisha's Tsunami-Ready villages. Gaps: funds, technical capacity, proxy representation.\n\n**(b) Siliguri Corridor**\n- The 'Chicken's Neck', about 20–22 km wide at its narrowest, in north West Bengal between Nepal and Bangladesh, with Bhutan and Chumbi Valley (Doklam) to the north. Draw a sketch map.\n- Significance: the only land link to the 8 NE states (NH-27, rail, pipelines, fibre); proximity to China via the Chumbi Valley; smuggling and insurgency.\n- Measures: alternative routes (Kaladan; Bangladesh transit; the Jogighopa route), road and rail doubling, Army and SSB deployment, border-area development.\n\n**(c) PVTGs**\n- 75 PVTGs in 18 states and the A&N Islands. Criteria: pre-agricultural technology, low literacy, stagnant or declining population, subsistence economy.\n- Distribution: Odisha has the most (13); also Jharkhand (Birhor, Asur), MP and Chhattisgarh (Baiga, Abujhmaria), AP (Chenchu), Kerala (Cholanaikkan), the A&N Islands (Jarawa, Onge, Sentinelese, Shompen, Great Andamanese). Map them.\n- Problems: land alienation, displacement (Great Nicobar and the Shompen), malnutrition, disease, loss of forest rights.\n- Schemes: PM-JANMAN (2023), FRA habitat rights, the Andaman Jarawa reserve policy.\n\n**(d) Cotton yields**\n- India has the largest cotton area but yields of about 440 kg/ha, against 1,700+ in China and Australia.\n- Causes: about 65% rain-fed (Vidarbha, Marathwada); pink bollworm resistance to Bt; wide spacing and long-duration hybrids; low input use on small farms; poor seed regulation; no ELS breakthrough.\n- Measures: the Mission for Cotton Productivity (approved May 2026: high-density planting, climate-resilient and pest-resistant seeds, ELS cotton, a yield target of about 755 kg/ha by 2030-31), drip irrigation, pheromone traps, the 5F value chain (farm to foreign).\n\n**(e) TOD**\n- Principles: high-density, mixed-use development within 500–800 m of transit stations; walkability, cycling and last-mile links; reduced parking; value-capture financing.\n- Relevance: urban sprawl, congestion and pollution in Indian metros; the National TOD Policy (2017); metro corridors (Delhi, Bengaluru, Ahmedabad), the Namo Bharat RRTS.\n- Constraints: FSI limits, fragmented land, informal settlements; the need for a single regional transport authority (UMTA).",
+     "why": "Q5 in Paper II mixes regional planning, politics, society, agriculture and settlements (as in 2025 and 2026).\n- **(a)** Panchayati Raj has come five times (2020, 2021, 2022, 2024, 2026). New hook: the national project for community-based DRR in PRIs (₹507 crore, 81 multi-hazard districts).\n- **(b)** Static geopolitics, never asked, and the NE was asked in 2024 and 2025.\n- **(c)** Tribal questions recur (2020, 2024, 2025, 2026). Great Nicobar's Shompen and the PM-JANMAN scheme are hooks.\n- **(d)** The Mission for Cotton Productivity was approved in May 2026.\n- **(e)** Urban transport was asked in 2024 (RRTS) and 2026 (public transport). TOD is the planning principle behind them.",
+     "related_pyq": [
+      "2026 Q5(c): PRIs and women's empowerment",
+      "2025 Q5(d): NE India geo-political or geo-cultural",
+      "2024 Q4(b): tribal areas lag behind",
+      "2024 Q8(c): regional rapid transit systems",
+      "2023 Q8(a): agricultural productivity lag"
+     ],
+     "sources": [
+      "https://visionias.in/current-affairs/monthly-magazine/2026-01-28/environment/localization-of-disaster-risk-reduction-drr",
+      "https://aninews.in/news/business/cabinet-approves-rs-5659-crore-outlay-for-cotton-productivity-mission20260505203652/"
+     ]
+    },
+    {
+     "no": 6,
+     "text": "",
+     "marks": 50,
+     "subparts": [
+      {
+       "label": "(a)",
+       "text": "Regional differences in the demographic transition across Indian states have turned delimitation into a question of federal balance. Examine this statement in the context of Census 2027.",
+       "marks": 20
+      },
+      {
+       "label": "(b)",
+       "text": "Discuss the problems of the Thar desert region and evaluate the strategies adopted for desert area development in India.",
+       "marks": 15
+      },
+      {
+       "label": "(c)",
+       "text": "Examine the challenges of urban finance and governance in India. How far can market-linked instruments such as the Urban Challenge Fund address them?",
+       "marks": 15
+      }
+     ],
+     "topic": "GeoP2 · Political Aspects; Regional Development & Planning; Settlements",
+     "confidence": "high",
+     "answer_outline": "**(a) Delimitation and demography (20)**\n- Demographic divergence: TFR 2.9 in Bihar vs ~1.5–1.7 in the southern states and 1.2 in Delhi (SRS). The north is still in stage 3; the south is in stage 4 or the second demographic transition. Draw a map of TFR by state.\n- Constitutional freeze: seats are allocated on the 1971 census until the first census after 2026 (Arts 82 and 170; 42nd and 84th Amendments). Census 2027 is now the trigger.\n- 2026: the 131st Amendment Bill (Lok Sabha of 850) was defeated 298–230, 54 votes short. The southern states fear losing seat share; women's reservation (106th Amendment) is tied to delimitation.\n- Geographical issues: 'one person one vote' vs rewarding population control; North–South economic asymmetry (taxes contributed vs seats); Finance Commission criteria (demographic performance). Options: freeze state shares and expand seats proportionately; increase Rajya Sabha weight; a federal consensus. Compare US reapportionment.\n\n**(b) Desert development (15)**\n- Thar problems: aridity (<250 mm in the west), sand dunes, wind erosion, saline groundwater, droughts, low density, livestock dependence, salinisation in IGNP command areas, solar-park land conflicts with Great Indian Bustard habitat.\n- Strategies: the Desert Development Programme (1977–78), now under the watershed component of PMKSY; IGNP canal and afforestation; shelterbelts (CAZRI, Jodhpur); dryland horticulture; the Aravalli Green Wall; solar and wind (Bhadla); oran and johad traditions.\n- Evaluation: waterlogging, unsustainable water-intensive crops, pastoral marginalisation. Conclude: ecosystem-based development.\n\n**(c) Urban finance (15)**\n- Problems: municipal revenue of about 1% of GDP (very low); dependence on grants; weak property-tax collection; incomplete devolution (74th Amendment, 12th Schedule); parastatals and SPVs bypassing ULBs (the Smart Cities critique).\n- The Urban Challenge Fund (Feb 2026): ₹1 lakh crore of central assistance; the Centre funds up to 25% of a project if at least 50% is raised from markets; windows for growth hubs, creative redevelopment, and water and sanitation.\n- Limits: only creditworthy big cities can borrow (municipal bonds); small and NE towns need the guarantee window; risk of regional divergence. Way forward: property-tax reform, GIS-based land records, value capture, State Finance Commissions.",
+     "why": "- **(a)** 'Geographical basis of Indian federalism' and population questions recur (TFR 2022, dividend 2023, fertility to 2050 in 2026). The Constitution (131st Amendment) Bill to expand the Lok Sabha to 850 and to link delimitation to current data was defeated on 17 Apr 2026. Arts 82 and 170 make Census 2027 the trigger.\n- **(b)** 'Planning for desert areas' is a syllabus line never asked (drought-prone areas 2024, hill areas 2026, islands 2023 and 2025).\n- **(c)** Urban governance is a Settlements staple (Smart Cities 2021, urban planning 2023, slums 2026). The Urban Challenge Fund (₹1 lakh crore, Feb 2026) is the new instrument.",
+     "related_pyq": [
+      "2022 Q5(d): TFR below replacement and future population structure",
+      "2026 Q6(a): fertility trends to 2050",
+      "2025 Q4(a): regional consciousness and inter-state disputes",
+      "2024 Q5(d): drought-prone area strategies",
+      "2021 Q3(b): Smart Cities Programme"
+     ],
+     "sources": [
+      "https://www.livelaw.in/amp/top-stories/lok-sabha-rejects-constitution-131st-bill-2026-on-delimitation-530736",
+      "https://visionias.in/current-affairs/news-today/2026-05-22/society/sample-registration-system-srs-statistical-report-2024-released",
+      "https://www.newsonair.gov.in/cabinet-approves-launch-of-urban-challenge-fund-with-a-total-central-assistance-of-rs-one-lakh-crore/"
+     ]
+    },
+    {
+     "no": 7,
+     "text": "",
+     "marks": 50,
+     "subparts": [
+      {
+       "label": "(a)",
+       "text": "Railways have been the principal instrument of India's territorial integration. Examine this with reference to recent rail projects in Jammu & Kashmir and the North-East and to the Dedicated Freight Corridors.",
+       "marks": 20
+      },
+      {
+       "label": "(b)",
+       "text": "Analyse the shift in the location of the cotton textile industry in India. How have recent trade shocks affected its major clusters?",
+       "marks": 15
+      },
+      {
+       "label": "(c)",
+       "text": "Heatwaves are emerging as India's most lethal climatic hazard. Discuss their spatial pattern and the effectiveness of Heat Action Plans.",
+       "marks": 15
+      }
+     ],
+     "topic": "GeoP2 · Transport, Communication & Trade; Industry; Contemporary Issues",
+     "confidence": "medium",
+     "answer_outline": "**(a) Railways (20)**\n- History: the colonial network (port–hinterland pattern, export orientation), gauge unification (Project Unigauge), Konkan Railway (1998), the Golden Quadrilateral and diagonals.\n- J&K: USBRL (272 km) completed with the Chenab arch bridge (359 m) and the Anji Khad cable-stayed bridge (2025). All-weather link to the valley; strategic and tourism value; Himalayan tunnelling challenges.\n- NE: Bairabi–Sairang (Aizawl, 2025; 45 tunnels), with an extension planned to the Myanmar border (Zorinpui); Jiribam–Imphal; Bogibeel; the capital-connectivity mission. Core–periphery integration (Friedmann).\n- DFCs: Eastern (Ludhiana–Dankuni) and Western (Dadri–JNPT), plus the proposed Dankuni–Surat corridor. Modal shift for freight, industrial corridors (DMIC), logistics costs. Draw a map.\n- Issues: cost, ecology, land, seismic risk, operating losses.\n\n**(b) Cotton textiles (15)**\n- Early location: Mumbai and Ahmedabad (raw cotton of the black-soil belt, port, capital, humid climate).\n- Shift: from mills to decentralised powerlooms and hosiery (Bhiwandi, Surat, Tiruppur, Erode, Ludhiana); southward shift to Tamil Nadu (power, labour, entrepreneurship); garments near ports; PM MITRA parks.\n- Factors: market orientation, footloose modern technology, policy (the reservation for small units, then its removal), Mumbai's mill closures (1982 strike, land values).\n- Trade shocks: US tariffs of 50% (Aug 2025), then a 10% duty (Jul 2026), hit Tiruppur knitwear and Surat. The India–UK CETA (in force Jul 2026) and the Oman CEPA (all textile lines duty-free) offer diversification. The Cotton Mission addresses raw-material cost and ELS imports.\n\n**(c) Heatwaves (15)**\n- IMD criteria: ≥40 °C with a departure of ≥4.5 °C, or ≥45 °C. Core zone: NW and Central India (Rajasthan, UP, Vidarbha, Odisha, Telangana–AP); expanding into the coastal and humid east (humid heat, high wet-bulb temperatures). Draw a map.\n- 2026: Banda 47.4 °C (25 Apr); a persistent anticyclone and weak pre-monsoon showers; South Asia-wide (Karachi). Urban heat islands add to it.\n- Heat Action Plans: the Ahmedabad model (2013), early warning, cool roofs, working-hour shifts, hospital preparedness. NDMA guidelines. Gaps: no notified-disaster status, weak funding, outdoor workers, poor data. Parametric heat insurance is being discussed.",
+     "why": "- **(a)** Railways have never been asked in 2019–26 (transport came via ports, RRTS, Sagarmala and pipelines). The Chenab Rail Bridge and USBRL were completed in Jun 2025; the Bairabi–Sairang line reached Aizawl in Sep 2025; Budget 2026 added the Dankuni–Surat DFC.\n- **(b)** Cotton textiles is a classic industry not yet asked. The US tariff episode (50% in Aug 2025, falling to a 10% Section 301 duty in Jul 2026) hit the textile clusters (Tiruppur, Surat).\n- **(c)** Heat is the gap in the hazard list: floods, droughts, cyclones and landslides have all been asked, and the urban heat island came in 2025. The 2026 pre-monsoon heatwave (Banda 47.4 °C) was one of the most severe on record.",
+     "related_pyq": [
+      "2025 Q6(b): Sagarmala project",
+      "2024 Q8(c): regional rapid transit systems",
+      "2026 Q4(b): energy pipelines and regional imbalance",
+      "2026 Q4(a): spatial distribution of automobile industry",
+      "2025 Q6(a): urban heat island"
+     ],
+     "sources": [
+      "https://en.wikipedia.org/wiki/Chenab_Rail_Bridge",
+      "https://www.drishtiias.com/daily-updates/daily-news-analysis/union-budget-2026-27",
+      "https://www.whitehouse.gov/fact-sheets/2026/02/fact-sheet-the-united-states-and-india-announce-historic-trade-deal/",
+      "https://www.aljazeera.com/news/2026/5/8/a-calamity-why-is-a-record-heatwave-sweeping-south-asia"
+     ]
+    },
+    {
+     "no": 8,
+     "text": "",
+     "marks": 50,
+     "subparts": [
+      {
+       "label": "(a)",
+       "text": "Examine the hydro-political implications of India placing the Indus Waters Treaty in abeyance. Assess the geographical constraints on India's ability to use the waters of the western rivers.",
+       "marks": 20
+      },
+      {
+       "label": "(b)",
+       "text": "India's Ramsar sites have crossed one hundred. Discuss the distribution of wetlands in India and the problems in their conservation.",
+       "marks": 15
+      },
+      {
+       "label": "(c)",
+       "text": "Discuss the regional distribution and problems of marine and inland fisheries in India.",
+       "marks": 15
+      }
+     ],
+     "topic": "GeoP2 · Political Aspects; Resources; Agriculture",
+     "confidence": "high",
+     "answer_outline": "**(a) Indus abeyance (20)**\n- The treaty (1960, World Bank): eastern rivers (Ravi, Beas, Sutlej) to India; western rivers (Indus, Jhelum, Chenab) to Pakistan, with India allowed limited non-consumptive use (run-of-river hydro, limited storage). Dispute ladder: Permanent Indus Commission → Neutral Expert → Court of Arbitration.\n- 2025–26: abeyance after Pahalgam (23 Apr 2025); the CoA award on pondage (May 2026) and ruling that the treaty is in force (Aug 2026), which India rejects. Fast-tracked projects: Sawalkot (1,856 MW), Ratle, Pakal Dul, Kiru, Kwar, Dulhasti II; the Chandra–Beas link tunnel.\n- Geographical constraints: deep, narrow gorges in Zones IV–V; very high sediment loads (reservoirs silt up); limited storage sites; long gestation; no canal route to deficit areas except through the Pir Panjal (tunnels); winter low flows; GLOF exposure; local displacement. In the short run India cannot materially reduce flows to Pakistan; the leverage is in data-sharing and flushing timings.\n- Hydro-hegemony: India is upstream here but downstream on the Brahmaputra (Medog), so it needs consistent principles. Draw a map of the Indus system and projects.\n\n**(b) Wetlands (15)**\n- Types and distribution: Himalayan high-altitude lakes (Tso Moriri), Indo-Gangetic floodplain wetlands and oxbows (Kanwar, the Bihar jheels, Surha Tal, Sauj), coastal lagoons and mangroves (Chilika, Pulicat, Bhitarkanika, Sundarbans), deltas, Deccan tanks, reservoirs (Sukhna). Tamil Nadu has the most Ramsar sites (20), UP next (14). Draw a map.\n- Problems: encroachment and urban fill (Chennai, Bengaluru), sewage, invasive species, siltation, hydrological alteration by barrages (Loktak), overfishing, climate change.\n- Governance: the Wetlands Rules 2017, the NPCA, Amrit Dharohar, state wetland authorities. A Ramsar tag alone does not protect: needs catchment management and community use rights.\n\n**(c) Fisheries (15)**\n- India is the world's 2nd-largest fish producer and 2nd in aquaculture. Inland now outweighs marine (Andhra Pradesh leads, with shrimp and carp; West Bengal).\n- Marine: the west coast is richer (upwelling, a wider shelf, Kerala, Gujarat) than the east coast. EEZ of about 2 mn sq km; deep-sea resources in the A&N and Lakshadweep (tuna) under-used.\n- Problems: coastal overfishing and juvenile catch, small boats, cold-chain gaps, shrimp exports exposed to US tariffs, mangrove loss, conflicts in the Palk Bay, climate change (oil sardine shifts).\n- Measures: the Blue Revolution / PMMSY, fishing harbours, a monsoon ban, sea ranching, cage culture, seaweed, FFPOs.",
+     "why": "- **(a)** River water disputes come every 2–3 years (inter-state NW India 2022 Q3b, water conflicts 2024 Q4c). India placed the IWT 'in abeyance' on 23 Apr 2025. The Court of Arbitration's 31 Aug 2026 ruling said the treaty remains in force. Chenab projects (Sawalkot, Ratle, Pakal Dul, Kiru, Kwar; the Chandra–Beas tunnel) are being fast-tracked. GS1 2026 asked 'water in South Asia'; the optional will ask the geography.\n- **(b)** Wetlands have not been asked in 2019–26. India reached 103 Ramsar sites in Oct 2026 (Sukhna, Sauj Jheel).\n- **(c)** Fisheries and the blue revolution are a syllabus line under agriculture (allied activities) not asked since 2019; dairy (2025) and poultry (2023) have been.",
+     "related_pyq": [
+      "2022 Q3(b): water-sharing disputes in North-West India",
+      "2024 Q4(c): water scarcity as cause of disputes",
+      "2026 Q6(c): India–Bangladesh boundary issues",
+      "2025 Q3(c): dairy sector",
+      "2023 Q7(b): poultry sector"
+     ],
+     "sources": [
+      "https://www.outlookindia.com/national/indias-indus-strategy-is-moving-beyond-the-old-treaty",
+      "https://www.outlookindia.com/national/indias-chenab-push-explained-is-new-delhi-rewriting-the-indus-waters-playbook",
+      "https://indianmasterminds.com/news/india-ramsar-sites-103-wetlands-2026-246612/"
+     ]
+    }
+   ]
+  }
+ ]
+}

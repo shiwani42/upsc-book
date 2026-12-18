@@ -1,0 +1,54 @@
+[
+ {
+  "id": "next_2023_gs2_t02_air5_ruhani#6",
+  "question": "Recently demand has been rising in a state regarding the enactment of a Social Accountability Law. How can such a law lead to good governance and boost citizens' participation in decision-making? Comment.",
+  "show": true,
+  "pages": [
+   16,
+   17
+  ],
+  "structure": "Intro: one line on what the law does (officials answerable for their decisions) → Body: 7 bulleted gains (service delivery, grievance redressal with Jan Sunwai, monitoring of schemes, transparency, responsiveness, participation, technology) → 3 challenges (chills bona fide decisions, citizen meddling, hard to satisfy all) → Conclusion: a mechanism for majority decisions that protects minority interests",
+  "strengths": [
+   "Opens with a one-line definition of the law's purpose, so the examiner knows the answer is on track from line one.",
+   "Balances benefits with challenges, which is what the directive 'Comment' asks for.",
+   "Grounds one point in a real practice (Jan Sunwai) and underlines every key term for quick scanning.",
+   "Stays within about 150 words over two pages, with short bullets instead of paragraphs."
+  ],
+  "gaps": [
+   "No named law, state or audit mechanism is cited, for example a state Right to Services Act or MGNREGA social audits.",
+   "The conclusion drifts to majority and minority decision-making instead of tying back to good governance and citizen participation."
+  ],
+  "check": [
+   "Did you state the core idea of the institution or law in your first line?",
+   "Did you give at least one named example, such as a social audit, Jan Sunwai or a Right to Services Act?",
+   "Did you cover both gains and limits, since the directive asks you to comment?",
+   "Did your conclusion return to the exact words of the question?"
+  ]
+ },
+ {
+  "id": "next_2025_gs4_anv-t04_air211_tanisha-mishra#9",
+  "question": "“Moral actions belong to the jurisdiction of the outward and inward court, both civil and domestic governor; I mean both the magistrate and conscience.” (Locke)",
+  "show": true,
+  "pages": [
+   29,
+   30
+  ],
+  "structure": "Intro: conscience as the internal moral compass, then a one-line equation (moral action = inner court of conscience + outward court of law) → Body: two-column table, internal court vs outward court, on 4 points (ethics when no one watches vs fear of penalty, responsibility vs formal accountability, internalised values vs compliance, guilt vs punishment) → Conclusion: both regulate moral action and must be balanced, with a Venn diagram",
+  "strengths": [
+   "Turns the quote into a one-line equation, so the thesis is clear before the body starts.",
+   "A two-column table compares the inner and outer courts point by point, which saves words in a 150-word answer.",
+   "Uses everyday examples: running a red light at night when no one watches, and the Dowry Prohibition Act failing without social acceptance.",
+   "Ends on a Venn diagram showing moral action where conscience and law overlap."
+  ],
+  "gaps": [
+   "Locke's own idea is not explained; one line on why he pairs the magistrate with conscience would show understanding of the thinker.",
+   "There is no civil-servant example, although GS IV quotes reward applying the idea to an officer's conduct."
+  ],
+  "check": [
+   "Did you restate the quote as a one-line thesis in your own words?",
+   "Did you compare the two sides point by point (a small table works well within 150 words)?",
+   "Did you give one everyday example and one from public administration?",
+   "Did you end with a balancing line or a simple diagram rather than a summary?"
+  ]
+ }
+]

@@ -1,0 +1,282 @@
+{
+ "mains-essay-set-a#1": {
+  "id": "ins_essay_air99_tejasvi-deshpande_py-updated#e3",
+  "level": "close",
+  "why": "Same theme: hope against disappointment"
+ },
+ "mains-essay-set-a#2": {
+  "id": "next_2024_essay_t02_air1_shakti-dubey#e21",
+  "level": "related",
+  "why": "Tradition vs change: living wisely with a changing world"
+ },
+ "mains-essay-set-a#3": {
+  "id": "ins_essay_air8_raj-krishna-jha_py-updated#e18",
+  "level": "related",
+  "why": "Technology outrunning human wisdom and judgement"
+ },
+ "mains-essay-set-a#4": {
+  "id": "next_2025_essay_anu-t01_air9_astha-jain#e19",
+  "level": "related",
+  "why": "Love, care and empathy for the unloved"
+ },
+ "mains-essay-set-a#5": {
+  "id": "next_2023_essay_t04_air5_ruhani#e13",
+  "level": "related",
+  "why": "Economy as means versus end, value beyond money"
+ },
+ "mains-essay-set-a#6": {
+  "id": "next_2024_essay_t03_air1_shakti-dubey#e9",
+  "level": "area",
+  "why": "Home, family and women's role; unpaid work not covered"
+ },
+ "mains-essay-set-a#7": {
+  "id": "next_2025_essay_anu-t05_air27_vikas#e7",
+  "level": "area",
+  "why": "Ethical governance and public integrity, not trust itself"
+ },
+ "mains-essay-set-a#8": {
+  "id": "next_2024_essay_t04_air1_shakti-dubey#e8",
+  "level": "related",
+  "why": "Environmental stewardship and prevention for the future"
+ },
+ "mains-essay-set-b#1": {
+  "id": "next_2025_essay_t01_air8_pakshal-secretry#e7",
+  "level": "related",
+  "why": "Same bridge from goals to achievement; strategy not discipline"
+ },
+ "mains-essay-set-b#2": {
+  "id": "ins_essay_air8_raj-krishna-jha_py-updated#e18",
+  "level": "close",
+  "why": "Near-identical thesis: abundance of data, lack of wisdom"
+ },
+ "mains-essay-set-b#3": {
+  "id": "next_2024_essay_t05_air1_shakti-dubey#e21",
+  "level": "close",
+  "why": "Forgiveness versus retaliation; strength in restraint"
+ },
+ "mains-essay-set-b#4": {
+  "id": "next_2023_essay_t02_air1_aditya-srivastava#e17",
+  "level": "area",
+  "why": "No art essay in pool; truth theme only"
+ },
+ "mains-essay-set-b#5": {
+  "id": "next_2024_essay_t06_air78_abhishek-singh#e6",
+  "level": "area",
+  "why": "Culture and diversity; no language essay in pool"
+ },
+ "mains-essay-set-b#6": {
+  "id": "ins_essay_air446_madhavi_ers-copy-2#e17",
+  "level": "area",
+  "why": "Gender prejudice angle; no women-leadership essay in pool"
+ },
+ "mains-essay-set-b#7": {
+  "id": "ins_essay_air9_kanika_goyal_ries_essay#e2",
+  "level": "area",
+  "why": "Meaning and purpose behind work"
+ },
+ "mains-essay-set-b#8": {
+  "id": "next_2023_essay_t04_air5_ruhani#e1",
+  "level": "related",
+  "why": "Global interdependence and shared cross-border problems"
+ },
+ "mains-gs1-set-a#1": {
+  "id": "next_2023_gs1_t05_air9_nausheen#10",
+  "level": "related",
+  "why": "Buddhist art schools and their evolution and influence"
+ },
+ "mains-gs1-set-a#2": {
+  "id": "next_2023_gs1_t01_air5_ruhani#13",
+  "level": "area",
+  "why": "Sanskrit literary tradition; no performing arts answer here"
+ },
+ "mains-gs1-set-a#3": {
+  "id": "next_2024_gs1_t09_air121_priyanshu-mishra#3",
+  "level": "related",
+  "why": "Growth of Indian nationalism; literature angle not covered"
+ },
+ "mains-gs1-set-a#4": {
+  "id": "next_2025_gs1_t01_air3_akansh-dhull#17",
+  "level": "related",
+  "why": "Ocean-atmosphere drivers of monsoon, incl. ENSO"
+ },
+ "mains-gs1-set-a#5": {
+  "id": "next_2023_gs1_t05_air9_nausheen#7",
+  "level": "related",
+  "why": "Tropical cyclone formation and intensification, Arabian Sea"
+ },
+ "mains-gs1-set-a#6": {
+  "id": "next_2025_gs1_t01_air3_akansh-dhull#5",
+  "level": "area",
+  "why": "Geophysical/physical geography; no volcanism answer here"
+ },
+ "mains-gs1-set-a#7": {
+  "id": "next_2024_gs1_t09_air121_priyanshu-mishra#14",
+  "level": "related",
+  "why": "Strategic mineral resources and India's supply security"
+ },
+ "mains-gs1-set-a#8": {
+  "id": "next_2025_gs1_t01_air3_akansh-dhull#10",
+  "level": "related",
+  "why": "Caste and social justice; different angle"
+ },
+ "mains-gs1-set-a#9": {
+  "id": "next_2025_gs1_t16_air44_deeksha-chourasiya#7",
+  "level": "close",
+  "why": "Women's movement: contribution and challenges in India"
+ },
+ "mains-gs1-set-a#10": {
+  "id": "next_2025_gs3_t17_air351_aditi-arora#4",
+  "level": "close",
+  "why": "Population ageing in India and social inclusion"
+ },
+ "mains-gs1-set-a#11": {
+  "id": "next_2025_gs1_t05_air8_pakshal-secretry#1",
+  "level": "area",
+  "why": "Medieval art and culture; sculpture/painting, not architecture"
+ },
+ "mains-gs1-set-a#12": {
+  "id": "ins_gs1_air446_madhavi_py-updated#9",
+  "level": "related",
+  "why": "Partition migration and its aftermath, broader than refugees"
+ },
+ "mains-gs1-set-a#13": {
+  "id": "next_2024_gs1_t02_air55_ritika-chitlangia#9",
+  "level": "area",
+  "why": "World history revolutions; no decolonisation answer here"
+ },
+ "mains-gs1-set-a#14": {
+  "id": "next_2023_gs1_t05_air9_nausheen#5",
+  "level": "area",
+  "why": "Energy transition geography; chokepoints not covered"
+ },
+ "mains-gs1-set-a#15": {
+  "id": "next_2025_gs1_t05_air8_pakshal-secretry#6",
+  "level": "area",
+  "why": "Geo-hazard and mitigation; different hazard and region"
+ },
+ "mains-gs1-set-a#16": {
+  "id": "next_2023_gs1_t05_air9_nausheen#13",
+  "level": "related",
+  "why": "Same frame: geographical and economic location factors of industry"
+ },
+ "mains-gs1-set-a#17": {
+  "id": "next_2024_gs1_t09_air121_priyanshu-mishra#5",
+  "level": "related",
+  "why": "Ocean currents and their climatic significance"
+ },
+ "mains-gs1-set-a#18": {
+  "id": "next_2024_gs1_t09_air121_priyanshu-mishra#13",
+  "level": "related",
+  "why": "Urban governance failure in Indian cities, flooding angle"
+ },
+ "mains-gs1-set-a#19": {
+  "id": "next_2024_gs1_t09_air121_priyanshu-mishra#19",
+  "level": "area",
+  "why": "Social media/influencer impact on Indian society"
+ },
+ "mains-gs1-set-a#20": {
+  "id": "next_2025_gs2_t16_air44_deeksha-chourasiya#1",
+  "level": "related",
+  "why": "Globalization versus local cultural diversity in India"
+ },
+ "mains-gs1-set-b#1": {
+  "id": "next_2024_gs1_t09_air121_priyanshu-mishra#2",
+  "level": "related",
+  "why": "Sangam literature and ancient Tamil society; women focus"
+ },
+ "mains-gs1-set-b#2": {
+  "id": "next_2024_gs1_t09_air121_priyanshu-mishra#12",
+  "level": "area",
+  "why": "Architecture shaped by regional influences; not military"
+ },
+ "mains-gs1-set-b#3": {
+  "id": "next_2025_gs1_t01_air3_akansh-dhull#2",
+  "level": "area",
+  "why": "Social reform movements; Dalit civic rights not covered"
+ },
+ "mains-gs1-set-b#4": {
+  "id": "ins_gs1_air446_madhavi_py-updated#10",
+  "level": "related",
+  "why": "Climate-change drivers of heatwaves; India mechanics missing"
+ },
+ "mains-gs1-set-b#5": {
+  "id": "next_2025_gs1_t01_air3_akansh-dhull#5",
+  "level": "related",
+  "why": "Glacier melt effects; GLOFs are one of them"
+ },
+ "mains-gs1-set-b#6": {
+  "id": "next_2024_gs1_t05_air12_ashi-sharma#4",
+  "level": "area",
+  "why": "Geology and significance of rocks; no geo-heritage answer"
+ },
+ "mains-gs1-set-b#7": {
+  "id": "next_2024_gs1_t02_air55_ritika-chitlangia#14",
+  "level": "related",
+  "why": "Siting factors of an energy plant in India"
+ },
+ "mains-gs1-set-b#8": {
+  "id": "ins_gs1_air446_madhavi_ers-copy-2#9",
+  "level": "related",
+  "why": "Poverty, inequality and social causes in India"
+ },
+ "mains-gs1-set-b#9": {
+  "id": "next_2025_gs2_t16_air44_deeksha-chourasiya#8",
+  "level": "area",
+  "why": "Marginal communities and cultural loss under modernization"
+ },
+ "mains-gs1-set-b#10": {
+  "id": "next_2023_gs1_t05_air9_nausheen#15",
+  "level": "related",
+  "why": "Modernization, social change and cultural values in India"
+ },
+ "mains-gs1-set-b#11": {
+  "id": "ins_gs1_air446_madhavi_ers-copy-2#1",
+  "level": "close",
+  "why": "Indian-Persian blend in miniature painting"
+ },
+ "mains-gs1-set-b#12": {
+  "id": "next_2025_gs1_t01_air3_akansh-dhull#6",
+  "level": "area",
+  "why": "Post-independence rural policy outcomes; land reform not covered"
+ },
+ "mains-gs1-set-b#13": {
+  "id": "next_2025_gs1_t01_air3_akansh-dhull#11",
+  "level": "related",
+  "why": "Indo-Pak and Indo-China wars from colonial-era borders"
+ },
+ "mains-gs1-set-b#14": {
+  "id": "next_2024_gs1_t09_air121_priyanshu-mishra#14",
+  "level": "close",
+  "why": "Critical minerals competition and India's strategic position"
+ },
+ "mains-gs1-set-b#15": {
+  "id": "next_2025_gs1_t01_air3_akansh-dhull#17",
+  "level": "close",
+  "why": "Oceanic and atmospheric factors in monsoon intensity and distribution"
+ },
+ "mains-gs1-set-b#16": {
+  "id": "next_2023_gs1_t05_air9_nausheen#13",
+  "level": "area",
+  "why": "Geographical location-factor frame; ports not covered"
+ },
+ "mains-gs1-set-b#17": {
+  "id": "next_2024_gs1_t02_air55_ritika-chitlangia#8",
+  "level": "related",
+  "why": "Arctic ice melt consequences; ecology not geopolitics"
+ },
+ "mains-gs1-set-b#18": {
+  "id": "next_2025_gs1_t16_air44_deeksha-chourasiya#7",
+  "level": "related",
+  "why": "Women's movement, political and economic participation"
+ },
+ "mains-gs1-set-b#19": {
+  "id": "next_2025_gs1_t01_air3_akansh-dhull#8",
+  "level": "close",
+  "why": "Interstate demographic transition and its consequences"
+ },
+ "mains-gs1-set-b#20": {
+  "id": "ins_gs1_air446_madhavi_py-updated#6",
+  "level": "related",
+  "why": "Globalization's uneven benefits for Indian households"
+ }
+}

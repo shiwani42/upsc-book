@@ -1,0 +1,403 @@
+{
+ "exam": "mains",
+ "paper": "GS1",
+ "set": "A",
+ "order": 20,
+ "title": "Mains 2027 · GS I · Set A",
+ "description": "Predicted GS Paper I (History & Culture, Geography, Society): 20 questions in UPSC's exact layout, each with an answer outline, rationale and related past questions. Complements Set B.",
+ "code": "PREDICTED SET A · CSE (M) 2027",
+ "paper_title": "General Studies (Paper–I)",
+ "subtitle": "Civil Services (Main) Examination, 2027 · Predicted",
+ "time": "Three Hours",
+ "max_marks": 250,
+ "instructions": [
+  "There are TWENTY questions printed both in HINDI and in ENGLISH.",
+  "All questions are compulsory.",
+  "The number of marks carried by a question/part is indicated against it.",
+  "Answers must be written in the medium authorized in the Admission Certificate which must be stated clearly on the cover of this Question-cum-Answer (QCA) Booklet in the space provided. No marks will be given for answers written in a medium other than the authorized one.",
+  "**Answers to Question Nos. 1 to 10 should be in 150 words, whereas answers to Question Nos. 11 to 20 should be in 250 words.**",
+  "Keep the word limit indicated in the questions in mind.",
+  "Any page or portion of the page left blank in the Question-cum-Answer Booklet must be clearly struck off."
+ ],
+ "sections": [
+  {
+   "name": "",
+   "note": "",
+   "questions": [
+    {
+     "no": 1,
+     "text": "The Sarnath complex preserves the evolution of Buddhist art and architecture from the Mauryan to the Gupta age. Elucidate.",
+     "marks": 10,
+     "words": 150,
+     "topic": "GS1: Art & Culture · Ancient India (Buddhist art)",
+     "confidence": "medium",
+     "answer_outline": "**Intro:** Sarnath (Rishipatana/Mrigadava) is where the Buddha gave his first sermon (*Dhammachakkappavattana*). Its monuments run from the Mauryan period to the 12th century CE. It was inscribed in 2026 as a serial World Heritage Site: the Chaukhandi Stupa plus the archaeological remains.\n\n**Body: phase by phase**\n- **Mauryan:** Ashoka's pillar with the Lion Capital. Note the Mauryan polish, the inverted-lotus bell, and the abacus carrying four animals and *dharmachakras*. It is now the national emblem. The Dharmarajika stupa is also Ashokan.\n- **Shunga–Kushan:** stone railings, and the colossal Bodhisattva dedicated by Friar Bala, carved in Mathura red sandstone in Kanishka's reign. This shows the move to anthropomorphic Buddha images.\n- **Gupta (the peak):** the *Sarnath school* of sculpture. The seated Buddha in *dharmachakra-pravartana mudra* (5th c.) has transparent, clinging drapery, a plain halo and a serene, inward expression, unlike Gandhara's heavy folds and Mathura's fleshiness. The Dhamek stupa has a cylindrical drum with geometric and floral bands.\n- **Monastic architecture:** the Mulagandhakuti vihara and the monastery quadrangles show how the *vihara* developed as a residential and teaching centre.\n- **Later layers:** Kumaradevi's Dharmachakrajina vihara (Gahadavala, 12th c.). Akbar added an octagonal tower to the Chaukhandi stupa (1588).\n- *Diagram:* a timeline strip, Mauryan → Kushan → Gupta → Gahadavala, with one monument each.\n\n**Conclusion:** Sarnath is a single site holding continuous layers of Buddhist art. Its new WHS status adds to India's Buddhist heritage diplomacy alongside Bodh Gaya and Lumbini.",
+     "why": "Q1 has been an ancient-India question four years running (2023 geography and ancient India, 2024 Vedic age, 2025 Harappan architecture, 2026 Ashokan inscriptions). Buddhist art has not been asked since the Pala question of 2020. Sarnath became India's 45th World Heritage Site on 25 July 2026, and the Piprahwa relics exposition opened in January 2026.",
+     "related_pyq": [
+      "2026 Q1: Ashokan inscriptions for reconstructing Mauryan history",
+      "2020 Q2: Pala period and the history of Buddhism",
+      "2019 Q1: Central Asian and Greco-Bactrian elements in Gandhara art"
+     ],
+     "sources": [
+      "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=159711&ModuleId=3&reg=3&lang=1",
+      "https://ddindia.co.in/2026/08/sarnath-joins-unesco-world-heritage-list-taking-indias-heritage-tally-to-45/",
+      "https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-grand-international-exposition-of-sacred-piprahwa-relics-related-to-bhagwan-buddha-in-new-delhi"
+     ]
+    },
+    {
+     "no": 2,
+     "text": "“The Natyashastra is the fountainhead of Indian performing arts.” Discuss with reference to the classical dance traditions of India.",
+     "marks": 10,
+     "words": 150,
+     "topic": "GS1: Art & Culture · Performing arts",
+     "confidence": "medium",
+     "answer_outline": "**Intro:** Bharata Muni's *Natyashastra* (c. 2nd century BCE to 2nd century CE) is a treatise on drama, dance and music. It was placed on the Memory of the World register in 2025.\n\n**Body**\n- **Core concepts:** *rasa* (eight rasas, with *shanta* added later) and *bhava*. *Abhinaya* has four parts: *angika* (body), *vachika* (speech), *aharya* (costume) and *sattvika* (emotion). It distinguishes *natya*, *nritta* and *nritya*, and *tandava* from *lasya*.\n- **Codified movement:** 108 *karanas*, carved on the gopurams of Chidambaram and in the Thanjavur Brihadisvara temple, link the text, the temple and dance.\n- **Classical dances:** Bharatanatyam (*adavus*, *abhinaya*), Kuchipudi and Kathakali (*aharya*, *natya*), Odissi (*tribhanga*), Mohiniyattam (*lasya*), Manipuri and Sattriya (devotional), and Kathak, which shows later Mughal-court influences.\n- **Music and theatre:** the text classifies instruments into four families (*tata*, *sushira*, *avanaddha*, *ghana*), sets out *jatis*, and influenced Sanskrit drama and Kutiyattam (on UNESCO's ICH list since 2008).\n- **Limits:** regional texts such as the *Abhinaya Darpana*, *bhakti* poetry, folk forms and the 20th-century revival (Rukmini Devi, Vallathol) reshaped the traditions. So the *Natyashastra* is a source, not a blueprint.\n\n**Conclusion:** It supplied a shared grammar of aesthetics. The living forms carry regional creativity on top of it. Safeguarding needs community-based teaching (the *guru-shishya parampara*) as well as texts.",
+     "why": "Performing arts (dance, music, theatre) are part of 'art forms' in the syllabus but were not asked once from 2019 to 2026. The Natyashastra manuscripts entered UNESCO's Memory of the World register in April 2025. India hosted the Intangible Cultural Heritage Committee in December 2025, when Deepavali was inscribed.",
+     "related_pyq": [
+      "2025 Q3: Chandella sculptors and the breadth of life",
+      "2022 Q13: Lion and bull figures in Indian mythology, art and architecture",
+      "2021 Q1: Bhakti literature and its contribution to Indian culture"
+     ],
+     "sources": [
+      "https://india.un.org/en/node/293100",
+      "https://www.unesco.org/en/articles/deepavali-inscribed-unescos-representative-list-intangible-cultural-heritage-humanity"
+     ]
+    },
+    {
+     "no": 3,
+     "text": "Evaluate the role of ‘Vande Mataram’ and vernacular literature in the growth of Indian nationalism.",
+     "marks": 10,
+     "words": 150,
+     "topic": "GS1: Modern History · Literature and nationalism",
+     "confidence": "medium",
+     "answer_outline": "**Intro:** Bankim Chandra Chattopadhyay's hymn first appeared in *Bangadarshan* and was later included in *Anandamath* (1882). It became the anthem of the Swadeshi era.\n\n**Body**\n- **Symbolism:** the motherland imagined as a goddess turned territory into an object of devotion and sacrifice.\n- **Mass mobilisation:** Tagore sang it at the 1896 INC session in Calcutta. It was the slogan of the 1905 anti-partition movement. The government tried to restrict it (the Carlyle Circular, 1905). Aurobindo's *Bande Mataram* daily (1906) carried its message.\n- **Wider vernacular literature:** *Nil Darpan* (1860) exposed the indigo planters. Bharatendu Harishchandra wrote in Hindi, Subramania Bharati in Tamil, Tagore's songs (*Amar Sonar Bangla*), and Iqbal's *Saare Jahan Se Achha*. The vernacular press spread these ideas, which is why the Vernacular Press Act (1878) followed.\n- **Effects:** it carried nationalism beyond English-educated elites to towns and villages, through songs, plays and *jatras*.\n- **Limits:** its Hindu religious imagery made some Muslim opinion uneasy. So the Constituent Assembly (24 Jan 1950) adopted the first two stanzas as the National Song, with equal status to the anthem.\n\n**Conclusion:** Vernacular literature gave nationalism its emotional language. Its controversies also show how hard it was to build an inclusive national imagination.",
+     "why": "UPSC is tying modern-history questions to anniversaries: Phule in 2025, and Macaulay's Minute in 2026 after the 'Macaulay mindset' speech. Vande Mataram's 150th-year commemoration ran from 7 November 2025 to 7 November 2026, with a special Lok Sabha discussion. Literature and nationalism has been asked only indirectly (2019, Indian Renaissance).",
+     "related_pyq": [
+      "2019 Q3: Indian Renaissance and the emergence of national identity",
+      "2026 Q2: Macaulay's Minute",
+      "2025 Q11: Jotirao Phule's writings"
+     ],
+     "sources": [
+      "https://www.newsonair.gov.in/pm-modi-inaugurates-year-long-commemoration-of-150-years-of-vande-mataram",
+      "https://newsonair.gov.in/lok-sabha-to-hold-special-discussion-on-150th-anniversary-of-vande-mataram-tomorrow/"
+     ]
+    },
+    {
+     "no": 4,
+     "text": "What is a ‘super El Niño’? Explain its impact on the Indian summer monsoon with reference to the 2026 season.",
+     "marks": 10,
+     "words": 150,
+     "topic": "GS1: Physical Geography · Climatology (ENSO)",
+     "confidence": "high",
+     "answer_outline": "**Intro:** El Niño is abnormal warming of the central and eastern equatorial Pacific. A 'super' or very strong event has a Niño-3.4 anomaly of about +2 °C or more. The 2026 event reached about +2.5 °C (NOAA, Nov 2026).\n\n**Body**\n- **Mechanism:** the trade winds weaken and warm water moves east (Bjerknes feedback). The Walker circulation shifts, and its descending limb sits over the Indian Ocean and South Asia. This suppresses convection and weakens the cross-equatorial monsoon flow.\n- **2026 outcomes:** all-India rainfall was 87% of LPA (deficient). East and NE India got 74%, the lowest since 1901, and the South Peninsula 76%. June had 65% of normal rain and no low-pressure system formed. The Kerala onset came late, on 4 June, so IMD's onset forecast failed.\n- **Modulators:** the IOD was neutral in 2026, so there was no offset. The MJO and Eurasian snow cover also matter. Not every El Niño brings drought (1997 was an exception).\n- **Implications:** rain-fed kharif crops, reservoir levels and hydropower, food inflation, and groundwater draft.\n- *Diagram:* the Walker cell in a normal year vs an El Niño year.\n\n**Conclusion:** NOAA expects ENSO-neutral conditions by Apr–Jun 2027. Climate-resilient farming (contingency crop plans, micro-irrigation) and better forecasting (Mission Mausam) reduce the damage from ENSO shocks.",
+     "why": "The 2026 El Niño (Niño-3.4 about +2.5 °C, with roughly 60% odds of being the strongest since 1950) and India's deficient monsoon (87% of LPA; East and NE India at their lowest since 1901) are the biggest climatology events of the cycle. The 2024 and 2026 papers asked about named phenomena (SST rise, the Fujiwhara effect). ENSO was not asked directly in 2019–26.",
+     "related_pyq": [
+      "2026 Q4: Fujiwhara effect",
+      "2024 Q4: Sea surface temperature rise and tropical cyclones",
+      "2023 Q4: Climate change and food security in tropical countries"
+     ],
+     "sources": [
+      "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
+      "https://internal.imd.gov.in/press_release/20260930_pr_5361.pdf",
+      "https://www.downtoearth.org.in/climate-change/imd-revises-monsoon-forecast-to-90-of-lpa-60-chance-of-deficient-rainfall"
+     ]
+    },
+    {
+     "no": 5,
+     "text": "Why do tropical cyclones rarely form close to the equator? Explain with reference to recent exceptions.",
+     "marks": 10,
+     "words": 150,
+     "topic": "GS1: Geophysical phenomena · Cyclones",
+     "confidence": "high",
+     "answer_outline": "**Intro:** A tropical cyclone needs warm seas (SST of at least about 26.5 °C down to about 50 m), a humid mid-troposphere, low vertical wind shear, a pre-existing disturbance and **enough Coriolis force** to start rotation.\n\n**Body**\n- **The equator problem:** the Coriolis parameter (f = 2Ω sin φ) is close to zero at the equator. Converging air fills the low instead of spiralling, so genesis is rare within about 5° latitude.\n- **Exceptions:** Typhoon Vamei (2001, about 1.4°N, near Singapore). **Cyclone Senyar (Nov 2025)** in the Strait of Malacca was only the second on record and Indonesia's first November cyclone.\n- **Why they happen:** a strong cross-equatorial cold surge (the NE winter monsoon) creates spin. Unusually high SSTs, the narrow strait and the shape of the surrounding coastlines also help.\n- **Impacts:** floods and landslides in Sumatra, Malaysia and southern Thailand. Low-latitude populations are unprepared for cyclones.\n- **Climate angle:** warmer oceans may widen the band where genesis is possible.\n- *Diagram:* latitude belts of cyclone genesis, with Vamei and Senyar marked.\n\n**Conclusion:** The rule holds, but it depends on conditions. Early-warning systems in equatorial South-East Asia need to plan for low-probability, high-impact storms.",
+     "why": "Cyclones were asked in 2022 (IMD colour codes), 2024 (SST rise) and 2026 (Fujiwhara effect). The 2025–26 season produced Senyar (Nov 2025), only the second documented cyclone in the Strait of Malacca. It is a textbook case of the Coriolis rule and its exceptions.",
+     "related_pyq": [
+      "2026 Q4: Fujiwhara effect and tropical cyclones",
+      "2024 Q4: SST rise and tropical cyclone formation",
+      "2022 Q5: IMD colour-coded cyclone warnings"
+     ],
+     "sources": [
+      "https://www.downtoearth.org.in/climate-change/indonesia-hit-by-rare-november-cyclone-as-senyar-forms-unexpectedly"
+     ]
+    },
+    {
+     "no": 6,
+     "text": "Explain the nature of volcanism along divergent plate boundaries with reference to the East African Rift.",
+     "marks": 10,
+     "words": 150,
+     "topic": "GS1: Geophysical phenomena · Volcanism",
+     "confidence": "low",
+     "answer_outline": "**Intro:** At divergent boundaries, plates pull apart and pressure falls, so the mantle melts (decompression melting). The result is mostly basaltic magma.\n\n**Body**\n- **Characteristics:** fissure eruptions, shield volcanoes, lava lakes and flood basalts. Eruptions are generally effusive and less explosive because the magma is low in silica and gas. Earthquakes are shallow, and the landscape has rift valleys and horsts.\n- **East African Rift:** a continental rift running from Afar to Mozambique, with Eastern (Gregory) and Western (Albertine) branches. The **Afar triple junction** joins it to the Red Sea and the Gulf of Aden. Examples: Erta Ale's lava lake, Ol Doinyo Lengai (unusual carbonatite lava), and Hayli Gubbi (first recorded eruption, Nov 2025).\n- **Variations:** more silica-rich, explosive eruptions can occur where magma interacts with the continental crust. Hayli Gubbi's ash column rose high enough for upper-level westerlies and the subtropical jet to carry it to north India and disrupt flights.\n- **Oceanic equivalents:** mid-ocean ridges and Iceland (ridge plus hotspot).\n- **Contrast:** convergent-margin volcanoes such as Barren Island (Andaman arc) erupt andesite explosively.\n- *Diagram:* a cross-section of a rift: lithosphere thinning, magma chamber, graben.\n\n**Conclusion:** The East African Rift is an ocean basin in the making (Wilson cycle). Its volcanic hazards can reach far beyond the region, as shown by the effect on aviation.",
+     "why": "Tectonics and volcanism were asked in 2020 (Circum-Pacific), 2021 (2021 eruptions) and 2025 (tectonics and continents). The first recorded eruption of Hayli Gubbi in Ethiopia's Afar rift (Nov 2025) sent ash over north India, which makes a divergent-boundary question topical.",
+     "related_pyq": [
+      "2021 Q7: Global volcanic eruptions in 2021",
+      "2020 Q4: Geophysical characteristics of the Circum-Pacific Zone",
+      "2025 Q16: Tectonic movements and the shape of continents"
+     ],
+     "sources": [
+      "https://en.wikipedia.org/wiki/Hayli_Gubbi"
+     ]
+    },
+    {
+     "no": 7,
+     "text": "What are polymetallic nodules? Discuss the significance of deep-sea mineral exploration for India and the concerns associated with it.",
+     "marks": 10,
+     "words": 150,
+     "topic": "GS1: Resources & Industry location · Ocean resources",
+     "confidence": "medium",
+     "answer_outline": "**Intro:** Polymetallic nodules are potato-sized concretions of manganese, nickel, cobalt and copper. They lie on abyssal plains at depths of 4–6 km and grow only a few millimetres per million years.\n\n**Body**\n- **Other deep-sea deposits:** polymetallic sulphides at hydrothermal vents on mid-ocean ridges, and cobalt-rich crusts on seamounts.\n- **India's position:** India was registered as a pioneer investor in 1987. It holds an ISA contract for 75,000 sq km in the **Central Indian Ocean Basin** (2002) and a sulphides contract on the Central and South-West Indian Ridges (2016). The Deep Ocean Mission (2021) is building the *Matsya 6000* submersible.\n- **Significance:** cobalt and nickel for batteries, which reduces import dependence and supply-chain risk. Also blue-economy and strategic presence in the Indian Ocean.\n- **Concerns:** destruction of slow-recovering ecosystems, sediment plumes, noise, unknown species and possible effects on ocean carbon. The ISA's exploitation rules are still unfinished. US unilateral permits for the Clarion–Clipperton Zone undermine the 'common heritage of mankind' principle (UNCLOS Part XI).\n- *Map:* the Central Indian Ocean Basin, the Indian Ocean ridges and the CCZ.\n\n**Conclusion:** India should take a precautionary, science-first path. That means finishing environmental baselines, pushing for an ISA code, and investing in recycling and land-based critical minerals.",
+     "why": "Resources and industry location is the largest heading in the paper (26 questions in 2019–26), but ocean mineral resources are untested. Deep-sea mining is in the news: the ISA's Mining Code is stalled, US unilateral permits came in 2025, and it is linked to the critical-minerals drive.",
+     "related_pyq": [
+      "2025 Q14: Off-shore oil reserves of the world",
+      "2023 Q14: Resource potential of India's long coastline",
+      "2022 Q6: Natural resource potential of the Deccan Trap"
+     ],
+     "sources": [
+      "https://en.wikipedia.org/wiki/International_Seabed_Authority"
+     ]
+    },
+    {
+     "no": 8,
+     "text": "“Caste enumeration in Census 2027 can be an instrument of social justice as well as a catalyst of identity politics.” Comment.",
+     "marks": 10,
+     "words": 150,
+     "topic": "GS1: Indian Society · Caste",
+     "confidence": "high",
+     "answer_outline": "**Intro:** On 30 April 2025 the Cabinet Committee on Political Affairs decided to count caste in Census 2027. It will be recorded as open-text *jati* for non-SC/ST respondents. This is the first full count since 1931; SECC 2011 data were never fully released.\n\n**Body: an instrument of social justice**\n- Gives an empirical base for reservation, sub-classification (the Rohini Commission; the Supreme Court's 2024 ruling allowing SC/ST sub-classification) and the debate on the 50% ceiling (*Indra Sawhney*).\n- Better targeting of welfare, and visibility for the most backward and least visible *jatis*.\n- Precedents: the Bihar survey (2023) and Telangana's survey (2024-25).\n\n**Body: a catalyst of identity politics**\n- Can harden caste boundaries and encourage competitive mobilisation and new quota demands (Rajni Kothari's 'politicisation of caste').\n- Data problems: thousands of synonyms and overlapping names, self-reporting incentives, and the classification of OBCs.\n- Can feed caste-bloc politics around delimitation and resource sharing.\n\n**Balancing:** standardised codes, an expert committee to classify returns, privacy safeguards, and using the data for policy, not just for counting.\n\n**Conclusion:** Data in itself is neutral. Whether it promotes justice or division depends on how the state and parties use it. Srinivas's 'dominant caste' insight still applies: counting shows power as well as deprivation.",
+     "why": "Caste was asked in 5 of 8 years (2020, 2022, 2023, 2024, 2026). Census 2027 (reference date 1 March 2027) is the first full caste count since 1931. Society questions follow live social debates rather than single events.",
+     "related_pyq": [
+      "2026 Q18: Is caste disappearing in urban India?",
+      "2023 Q19: Why is caste identity both fluid and static?",
+      "2020 Q8: Has caste lost its relevance in understanding multi-cultural Indian society?"
+     ],
+     "sources": [
+      "https://theprint.in/india/union-census-2027-cabinet-clears-rs-11718-cr-budget-caste-to-be-recorded-for-the-first-time/2804421",
+      "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-scheme-of-conduct-of-census-of-india-2027"
+     ]
+    },
+    {
+     "no": 9,
+     "text": "Trace the role of women's organisations in shaping the women's movement in India since Independence.",
+     "marks": 10,
+     "words": 150,
+     "topic": "GS1: Women, Population, Poverty & Urbanization · Women's organisations",
+     "confidence": "medium",
+     "answer_outline": "**Intro:** The early bodies, the Women's Indian Association (1917) and the All India Women's Conference (1927), linked women's rights to nationalism. After 1947 the movement went through distinct phases.\n\n**Body**\n- **1950s–60s, a welfare phase:** the Central Social Welfare Board (1953) and the Hindu Code Bills. The women's question was treated as solved by the Constitution.\n- **1970s, autonomous groups:** the *Towards Equality* report (1974) exposed the decline in the sex ratio and in women's work. SEWA (1972, Ela Bhatt) organised informal workers. Women were prominent in the Chipko movement.\n- **Rights and law campaigns:** the Mathura custodial-rape case (1979) led to the 1983 criminal-law amendment. Saheli and other groups campaigned against dowry. The Bhanwari Devi case led to the *Vishaka* guidelines (1997). Further milestones: the National Commission for Women (1992), the Domestic Violence Act (2005), and the 2013 criminal-law reforms after Nirbhaya.\n- **Grassroots and economic organisations:** Kudumbashree and SHG federations under DAY-NRLM. Elected women in PRIs under the 73rd Amendment.\n- **Representation:** the long campaign that ended in the 2023 Act. It is linked to delimitation after Census 2027, and the 131st Amendment Bill was defeated in April 2026.\n- **Critiques:** an urban, middle-class bias. Dalit and Adivasi women's organisations (e.g. the National Federation of Dalit Women, 1995) brought intersectionality.\n\n**Conclusion:** Women's organisations moved the state from welfare to rights. The next phase is about economic agency and political presence.",
+     "why": "The syllabus says 'role of women and women's organization' word for word, yet women's organisations were never asked in 2019–26. Women's questions appeared in 6 of 8 years, but not in 2026. The Women's Reservation Act was notified into force in April 2026 but remains inoperative until delimitation.",
+     "related_pyq": [
+      "2024 Q8: Gender equality, gender equity and women's empowerment",
+      "2019 Q19: Continued challenges for women in India against time and space",
+      "2021 Q10: Gig economy and empowerment of women"
+     ],
+     "sources": [
+      "https://www.livelaw.in/amp/top-stories/lok-sabha-rejects-constitution-131st-bill-2026-on-delimitation-530736"
+     ]
+    },
+    {
+     "no": 10,
+     "text": "Examine the social challenges posed by population ageing in India in the context of changing family structures.",
+     "marks": 10,
+     "words": 150,
+     "topic": "GS1: Women, Population, Poverty & Urbanization · Population ageing",
+     "confidence": "medium",
+     "answer_outline": "**Intro:** India's TFR is 1.9 (SRS 2023/2024) and people aged 60+ make up about 9.7% of the population (SRS 2023). Southern states such as Kerala and Tamil Nadu are ageing fastest.\n\n**Body: social challenges**\n- **Care deficit:** joint families are giving way to nuclear ones, and children migrate (Kerala's 'left-behind' elderly), so fewer family members can provide care.\n- **Feminisation of ageing:** more widows, low asset ownership, and dependence.\n- **Economic insecurity:** most workers are informal and have no pension. Health spending is out of pocket, and non-communicable diseases and dementia are rising.\n- **Loneliness and abuse:** isolation (the WHO treats loneliness as a health risk), neglect, and property disputes.\n- **Exclusion:** the digital divide in a services economy that is going online.\n- **Regional asymmetry:** an ageing South next to a younger North (migration and fiscal stresses).\n\n**Responses:** the Maintenance and Welfare of Parents and Senior Citizens Act (2007), PM-JAY cover for everyone aged 70+ (2024), the National Programme for Health Care of the Elderly (NPHCE), day-care centres, the 'silver economy', and intergenerational programmes.\n\n**Conclusion:** India must 'age well before it ages fully'. That means community-based care, pensions for informal workers and age-friendly cities.",
+     "why": "Population questions came in 2019, 2021, 2024 (demographic winter) and 2026 (demographic transition). Ageing is the obvious angle not yet asked. SRS 2023 and 2024 show TFR at 1.9 for the fifth year and the 60+ share near 10%.",
+     "related_pyq": [
+      "2026 Q19: Challenges of demographic transition in contemporary India",
+      "2024 Q7: Demographic winter",
+      "2023 Q8: Is marriage as a sacrament losing its value?"
+     ],
+     "sources": [
+      "https://visionias.in/current-affairs/news-today/2025-09-05/society/sample-registration-system-srs-statistical-report-2023-released",
+      "https://visionias.in/current-affairs/news-today/2026-05-22/society/sample-registration-system-srs-statistical-report-2024-released"
+     ]
+    },
+    {
+     "no": 11,
+     "text": "Indo-Islamic architecture was neither wholly Islamic nor wholly Indian but a creative synthesis. Elucidate with examples from the Sultanate and Mughal periods.",
+     "marks": 15,
+     "words": 250,
+     "topic": "GS1: Art & Culture · Indo-Islamic architecture",
+     "confidence": "medium",
+     "answer_outline": "**Intro:** From the Quwwat-ul-Islam mosque (1190s) onwards, West and Central Asian forms met Indian craftsmanship. The result was a hybrid style.\n\n**Body**\n- **Imported elements:** the true arch and dome (voussoirs, keystone), lime mortar, minarets, calligraphy, arabesque and geometric ornament, and the *charbagh* garden.\n- **Indian elements:** corbelled and trabeate construction, lotus and bell motifs, *kalasha* finials, *chhatris*, *jharokhas* and brackets, all from local guilds.\n- **Sultanate phases:** the Qutb Minar and Quwwat mosque (corbelled 'false' arches made by Indian masons). Balban's tomb has the first true arch and the Alai Darwaza (1311) the first true dome. Tughlaq buildings use sloping (battered) walls (Tughlaqabad). The Lodis built octagonal tombs and double domes.\n- **Provincial styles:** Bengal (Adina mosque, *chala* roofs), Jaunpur (Atala), Gujarat (Ahmedabad Jama Masjid, trabeate and temple-like), Deccan (Gol Gumbaz, Charminar), Malwa (Mandu).\n- **Mughal synthesis:** Humayun's tomb (Persian double dome, *charbagh*, red sandstone with marble). Fatehpur Sikri (Buland Darwaza, Panch Mahal, Gujarati and Rajput brackets in Jodh Bai's palace). The Taj Mahal (marble, *pietra dura*, symmetry).\n- **Wider influence:** Rajput palaces (Amber), the Golden Temple, colonial Indo-Saracenic buildings.\n- *Diagram:* a corbelled arch next to a true arch.\n\n**Conclusion:** The style reflects political integration and shared artisanal skill. It is a physical record of India's composite culture.",
+     "why": "Every architecture question from 2019 to 2026 was ancient or temple-based (rock-cut, Gupta-Chola, Pallava, Chola, Chandella, Harappan, Vijayanagara). Indo-Islamic architecture is the largest untested block. The 2023 Sultanate-technology and 2025 Akbar's-syncretism questions show UPSC's interest in medieval synthesis.",
+     "related_pyq": [
+      "2026 Q11: Vijayanagara architecture and the amalgamation of traditions",
+      "2023 Q12: Technological changes in the Sultanate period",
+      "2025 Q2: Akbar's religious syncretism"
+     ],
+     "sources": []
+    },
+    {
+     "no": 12,
+     "text": "Rehabilitation of Partition refugees was among the first challenges of nation-building. Discuss the problems faced and the approaches adopted in Punjab and Bengal.",
+     "marks": 15,
+     "words": 250,
+     "topic": "GS1: Post-independence · Consolidation (refugees)",
+     "confidence": "medium",
+     "answer_outline": "**Intro:** Partition displaced an estimated 15 million people. Rehabilitating them tested the new state's capacity, finances and secular commitment.\n\n**Body**\n- **Punjab (west):** a rapid, near-complete exchange of population in 1947. A Ministry of Relief and Rehabilitation was set up. Refugees were given land left by evacuees (quasi-permanent allotments) and loans. New towns were built (Faridabad, Rajpura, Nilokheri) and Delhi colonies grew (Lajpat Nagar). Punjabi refugees became an entrepreneurial engine.\n- **Bengal (east):** migration was gradual and continued for decades, peaking after the 1950 riots. The Nehru–Liaquat Pact (April 1950) followed. There was less land to give, so refugees built squatter colonies around Calcutta. Many were resettled in Dandakaranya and the Andamans, with mixed results.\n- **Other flows:** Sindhis resettled in Ulhasnagar and Gandhidham (near Kandla). Refugees also went to Tripura and Assam, which changed their demography.\n- **Women:** the recovery of abducted women (the Abducted Persons Act, 1949) and homes for widows.\n- **Political and legal side:** citizenship under Articles 6–7, evacuee-property laws, and the pressure that communal tension put on secularism.\n- **Contrast:** the west got planned, land-based rehabilitation; the east saw prolonged neglect, which shaped Bengal's politics.\n\n**Conclusion:** Rehabilitation was a largely successful act of state-building, with regional failures that lasted. Eighty years on, the memory of Partition still shapes border regions and identity politics.",
+     "why": "Post-independence had 2 questions in both 2025 and 2026. The refugee question has not been asked (earlier: princely states 2021, reorganisation 2022, consolidation 2025, linguistic states and planning 2026). Eighty years of Independence and Partition fall on 14–15 August 2027, days before Mains.",
+     "related_pyq": [
+      "2025 Q12: India's consolidation in the early phase of independence",
+      "2021 Q3: Integration of princely states",
+      "2019 Q12: British imperial power and the transfer of power in the 1940s"
+     ],
+     "sources": []
+    },
+    {
+     "no": 13,
+     "text": "Decolonisation after the Second World War owed as much to the weakening of European powers as to the strength of nationalist movements. Examine with examples from Asia and Africa.",
+     "marks": 15,
+     "words": 250,
+     "topic": "GS1: World History · Decolonisation",
+     "confidence": "medium",
+     "answer_outline": "**Intro:** Between 1945 and the mid-1970s, dozens of Asian and African colonies became sovereign states. Two forces worked together: imperial exhaustion and nationalist pressure.\n\n**Body: the weakening of Europe**\n- War debts, economic exhaustion and dependence on the US. Both superpowers were anti-colonial in principle.\n- The Atlantic Charter (1941), the UN Charter (Chapter XI) and UNGA Resolution 1514 (1960). Suez (1956) exposed the limits of British and French power.\n\n**Body: the strength of nationalism**\n- India (1947) set a precedent. Indonesia fought the Dutch until 1949. Vietnam's victory at Dien Bien Phu (1954). Algeria's FLN (1954–62). Ghana under Nkrumah (1957) was a model for Africa. Kenya's Mau Mau.\n\n**How the two interacted**\n- Where empires were weak, nationalists pushed them out faster (British Asia). Where empires resisted, wars followed: France in Indo-China and Algeria, and Portugal until the 1974 Carnation Revolution, which freed Angola and Mozambique (1975).\n- The Cold War: the superpowers backed movements and used them for their own ends. The Bandung conference (1955) and NAM gave the new states a voice.\n\n**Legacy:** arbitrary borders, neo-colonial economic ties and fragile states.\n\n**Conclusion:** Decolonisation was a joint outcome. Nationalism set the timetable, and imperial decline decided whether the transfer was peaceful or violent.",
+     "why": "The world-history syllabus names 'colonization, decolonization', yet decolonisation was never asked in 2019–26. World history had one question in 6 of 8 years and none in 2026, so it is due. UPSC frames world-history questions as judgements ('How far…', 2024; the inter-war democratic state system, 2021).",
+     "related_pyq": [
+      "2024 Q12: Was the First World War fought for the balance of power?",
+      "2021 Q13: Challenge to the democratic state system between the wars",
+      "2025 Q13: Enduring relevance of the French Revolution"
+     ],
+     "sources": []
+    },
+    {
+     "no": 14,
+     "text": "“Chokepoints shape the energy security of import-dependent economies.” Examine this statement with reference to India.",
+     "marks": 15,
+     "words": 250,
+     "topic": "GS1: Resources & Industry location · Energy geography and chokepoints",
+     "confidence": "high",
+     "answer_outline": "**Intro:** Chokepoints are narrow sea passages that carry a large share of world trade. India imports most of its crude oil and much of its LNG, so it is highly exposed to them.\n\n**Body**\n- **The map:** Hormuz (about 20 mb/d of oil and about 20% of LNG in normal times), Bab-el-Mandeb and the Suez Canal, Malacca (China's 'Malacca dilemma'), and the Cape route as the fallback.\n- **The 2026 shock:** Iran largely closed Hormuz from 28 Feb 2026. Brent crossed $100 and peaked near $126, with the largest monthly price rise on record. About 2,000 ships were stranded, and Indian seafarers were killed. The Houthis resumed attacks in the Red Sea in Sep 2026.\n- **India's exposure:** crude, LNG (Qatar), LPG and fertiliser inputs. Pressure on the current account deficit and the rupee, inflation, freight and insurance costs, and risk to the Gulf diaspora and remittances.\n- **Responses:** strategic petroleum reserves (Visakhapatnam, Mangaluru, Padur). Diversified suppliers (Russia, US, Guyana, Brazil). Bypass pipelines (Saudi East–West to Yanbu, UAE Habshan–Fujairah). Connectivity plans (Chabahar/INSTC, IMEC), which were themselves hit by the war. Naval escort operations.\n- **Structural hedges:** 300 GW of non-fossil capacity, electric vehicles, ethanol blending, nuclear power and green hydrogen.\n- *Map:* the Indian Ocean with the chokepoints and India's import routes.\n\n**Conclusion:** Geography cannot be changed, but exposure can. The answer is diversifying routes and suppliers, building buffers and making the energy transition.",
+     "why": "The 2022 paper asked about straits and isthmuses in trade, and 2026 about the shift of trade to the Indo-Pacific. Iran's closure of the Strait of Hormuz from 28 February 2026, with Brent peaking near $126, was the largest oil shock on record. It is one of the top five themes of the cycle.",
+     "related_pyq": [
+      "2022 Q16: Significance of straits and isthmus in international trade",
+      "2021 Q16: Implications of uneven distribution of mineral oil",
+      "2026 Q16: Global trade shifting to the Indo-Pacific"
+     ],
+     "sources": [
+      "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis",
+      "https://www.cfr.org/articles/strait-hormuz-us-iran-maritime-flash-point",
+      "https://cnn.com/2026/11/19/middleeast/iran-war-oil-flow-escalation-intl"
+     ]
+    },
+    {
+     "no": 15,
+     "text": "Why is the Himalayan region among the most earthquake-prone areas of the world? Critically examine the debate over risk-informed seismic zonation in India.",
+     "marks": 15,
+     "words": 250,
+     "topic": "GS1: Geophysical phenomena · Earthquakes",
+     "confidence": "high",
+     "answer_outline": "**Intro:** The Indian plate is still converging with the Eurasian plate at a few centimetres a year, so stress keeps building along the Himalayan arc.\n\n**Body: why the Himalaya is so quake-prone**\n- **Tectonics:** thrust faults (the MCT, MBT and Main Frontal Thrust) sitting on the Main Himalayan Thrust. Elastic strain builds up and is released in great earthquakes: 1897 Shillong, 1905 Kangra, 1934 Bihar–Nepal, 1950 Assam–Tibet, 2015 Gorkha.\n- **The central seismic gap:** a long stretch with no great earthquake in centuries, so a large one is overdue.\n- **Amplifiers:** young, steep and fractured terrain, landslides and lake outbursts triggered by shaking, towns built on old debris (Joshimath), and dams and tunnels.\n\n**Body: the zonation debate**\n- IS 1893:2016 has Zones II–V. The Nov 2025 revision used probabilistic seismic hazard assessment (PSHA). It created **Zone VI for the whole Himalayan arc** and put about 61% of India's area in moderate-to-high hazard.\n- It was withdrawn on 3 Mar 2026 over higher costs (20% or more for housing, up to 50% for infrastructure), feasibility and too little consultation. The 2016 map applies again.\n- *For:* science-based risk, life safety and resilient infrastructure. *Against:* cost, pressure on livelihoods, and weak enforcement capacity anyway.\n\n**Way forward:** microzonation of cities, retrofitting schools and hospitals, enforcing the code, earthquake early warning, and phasing the costs in.\n\n**Conclusion:** Affordability matters, but leaving a known risk off the map is not prudent. The answer is to phase in a risk-informed code.",
+     "why": "Earthquakes are named in the syllabus but were never asked by name in 2019–26. BIS issued a code with a new Zone VI covering the whole Himalayan arc (Nov 2025) and withdrew it on 3 March 2026. Himalayan hazards recur in the paper (glaciers 2020, landslides 2021, cloudbursts 2024).",
+     "related_pyq": [
+      "2021 Q4: Causes of landslides in the Himalaya and Western Ghats",
+      "2020 Q4: Circum-Pacific Zone",
+      "2025 Q7: Tsunamis"
+     ],
+     "sources": [
+      "https://www.insightsonindia.com/2025/11/29/india-revised-earthquake-design-code-2025/",
+      "https://www.businesstoday.in/amp/india/story/with-61-of-india-now-high-risk-new-quake-map-pushes-himalayan-belt-into-highest-danger-category-504182-2025-11-28",
+      "https://visionias.in/current-affairs/upsc-daily-news-summary/article/2026-03-07/the-economic-times/environment/bis-revokes-new-seismic-map-with-high-risk-zone-vi"
+     ]
+    },
+    {
+     "no": 16,
+     "text": "Account for the factors that determine the location of the semiconductor industry in the world. Examine India's locational advantages and constraints.",
+     "marks": 15,
+     "words": 250,
+     "topic": "GS1: Resources & Industry location · High-tech manufacturing",
+     "confidence": "medium",
+     "answer_outline": "**Intro:** The chip value chain has three parts: design, front-end fabrication ('fabs') and back-end assembly, testing and packaging (ATMP/OSAT). Each part has different location needs.\n\n**Body: global location factors**\n- Huge capital and state subsidies (the US CHIPS Act, Taiwan, Korea, Japan).\n- Plenty of ultra-pure water and uninterrupted, high-quality power.\n- Skilled engineers, and clusters of equipment, chemical and gas suppliers (Hsinchu in Taiwan, Korea's Gyeonggi belt, Arizona).\n- Geological stability, air-freight logistics, and geopolitics ('friend-shoring' after supply shocks).\n- Labour-intensive OSAT goes to cheaper hubs (Penang, Vietnam). Equipment is highly concentrated (ASML in the Netherlands).\n\n**Body: India**\n- **Advantages:** a large design talent pool, a big domestic electronics market and policy support (ISM 1.0, ISM 2.0). Gujarat's Sanand and Dholera have ports, power, Narmada water, a special investment region and land.\n- **Progress:** Micron's Sanand ATMP (commercial production Feb 2026), Kaynes and CG Power OSAT units, the Tata–PSMC fab at Dholera and a Tata OSAT at Jagiroad (Assam).\n- **Constraints:** water stress, power quality, ecosystem gaps (equipment, gases, chemicals), and the experience needed to achieve high yields.\n- *Map:* global chip hubs alongside India's clusters.\n\n**Conclusion:** India is entering the chip race through back-end assembly. Whether it gets a full ecosystem depends on clustering suppliers and securing water and power.",
+     "why": "There has been no question on where secondary industries locate since 2020 (iron and steel), yet 'factors responsible for the location of primary, secondary and tertiary sector industries in various parts of the world (including India)' is a syllabus line. India's first commercial chip production began at Micron's Sanand plant in February 2026, the strongest industrial-geography hook of the cycle.",
+     "related_pyq": [
+      "2020 Q7: Location of iron and steel industries away from raw materials",
+      "2019 Q6: Regional resource-based manufacturing and employment",
+      "2021 Q17: Socio-economic implications of IT industries in major cities"
+     ],
+     "sources": [
+      "https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-micron-technologys-semiconductor-assembly-test-and-packaging-atmp-facility-in-sanandgujarat/",
+      "https://www.tribuneindia.com/news/science-technology/modi-to-inaugurate-rs-22500-crore-micron-atmp-facility-in-sanand-gujarat/"
+     ]
+    },
+    {
+     "no": 17,
+     "text": "What is the Atlantic Meridional Overturning Circulation (AMOC)? Discuss the possible consequences of its weakening for global climate, including the Indian monsoon.",
+     "marks": 15,
+     "words": 250,
+     "topic": "GS1: Physical Geography · Oceanography",
+     "confidence": "low",
+     "answer_outline": "**Intro:** The AMOC is the Atlantic part of the global thermohaline 'conveyor belt'. Warm, salty surface water flows north (the Gulf Stream and North Atlantic Drift), cools and sinks as North Atlantic Deep Water, and returns south at depth.\n\n**Body**\n- **Role:** it carries heat poleward (keeping NW Europe mild), takes carbon and oxygen into the deep ocean, and helps fix the position of the ITCZ.\n- **Why it is weakening:** warming and fresh meltwater from Greenland make surface water lighter, so it sinks less. Evidence includes the 'cold blob' south of Greenland. IPCC AR6 finds it very likely to weaken this century, and a collapse is a feared tipping point.\n- **Global consequences:** relative cooling and harsher winters in Europe, faster sea-level rise on the US east coast, drying of the Sahel and West African monsoon, less ocean CO₂ uptake, and stress on marine ecosystems.\n- **Indian monsoon:** the ITCZ and tropical rain belt shift south, which weakens the Indian summer monsoon. Past AMOC slowdowns (Heinrich events) coincided with weak monsoons.\n- **Context:** ocean heat content was at a record for the ninth straight year (WMO 2025), and more than 90% of excess heat goes into the ocean.\n- *Diagram:* the conveyor loop, with sinking zones in the Nordic and Labrador Seas.\n\n**Conclusion:** Distant ocean changes have teleconnections that reach India's water security. Monitoring arrays and emission cuts are the answer.",
+     "why": "Oceanography was asked in 2019 (currents and water masses) and 2022 (forces behind ocean currents). WMO reported record ocean heat content for the ninth year running (2025), and AMOC-weakening studies made news in 2026. The question links oceans to the monsoon, a connection UPSC likes (2023 Purvaiya).",
+     "related_pyq": [
+      "2019 Q17: Ocean currents and water masses",
+      "2022 Q14: Forces that influence ocean currents",
+      "2021 Q15: Arctic and Antarctic ice melt"
+     ],
+     "sources": [
+      "https://wmo.int/news/media-centre/earths-climate-swings-increasingly-out-of-balance"
+     ]
+    },
+    {
+     "no": 18,
+     "text": "India's urbanisation is under-counted and under-governed. Discuss with reference to census towns, peri-urban growth and the governance of Indian cities.",
+     "marks": 15,
+     "words": 250,
+     "topic": "GS1: Women, Population, Poverty & Urbanization · Urbanization",
+     "confidence": "high",
+     "answer_outline": "**Intro:** Census 2011 recorded India as 31.1% urban. Methods based on population density and settlement continuity suggest India is far more urban in function.\n\n**Body: under-counted**\n- The definitions: statutory towns versus **census towns** (population of at least 5,000, at least 75% of male workers outside farming, density of at least 400 per sq km). There were nearly 3,900 census towns in 2011, many still governed as villages.\n- Peri-urban sprawl and the rural–urban continuum (the Gurugram fringe, Kerala's continuous settlement) do not appear in the urban count.\n- **Consequences:** no urban local body, no master plan and no municipal services, so these areas get unplanned, under-serviced growth.\n\n**Body: under-governed**\n- The 74th Amendment is only partly implemented. Functions under the 12th Schedule have not been devolved, mayors are weak, and parastatals dominate.\n- Municipal revenue is under 1% of GDP and property taxes are poorly collected.\n- The Smart Cities Mission's special purpose vehicles bypassed elected councils. Only 18 of 100 cities finished all their projects.\n- **Outcomes:** urban floods, informal settlements, congestion and lack of water.\n\n**Way forward:** use Census 2027 data to reclassify settlements. Urban Challenge Fund rules (the Centre funds up to 25% if at least 50% is raised from markets). City Economic Regions, the 16th Finance Commission's urban grants, metropolitan planning committees, and sponge-city design.\n\n**Conclusion:** India's growth is increasingly urban. Counting cities correctly and empowering their governments is the first reform.",
+     "why": "Urbanisation was asked in every year from 2019 to 2025 but not in 2026, so its return is likely. Census 2027 will produce new urban counts. The Smart Cities Mission closed in 2025 and the ₹1-lakh-crore Urban Challenge Fund was approved in February 2026.",
+     "related_pyq": [
+      "2025 Q8: Smart cities, urban poverty and distributive justice",
+      "2023 Q18: Urbanisation and marginalisation of the poor in metropolises",
+      "2020 Q15: Flooding of million-plus cities"
+     ],
+     "sources": [
+      "https://www.newsonair.gov.in/cabinet-approves-launch-of-urban-challenge-fund-with-a-total-central-assistance-of-rs-one-lakh-crore/",
+      "https://www.downtoearth.org.in/governance/after-a-decade-of-its-launch-only-18-out-of-100-cities-have-completed-smart-cities-mission-projects-but-there-are-some-positive-takeaways",
+      "https://www.drishtiias.com/daily-updates/daily-news-analysis/union-budget-2026-27",
+      "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-scheme-of-conduct-of-census-of-india-2027"
+     ]
+    },
+    {
+     "no": 19,
+     "text": "Social media is reshaping childhood and adolescence in India. Examine its impact on socialisation and family relationships.",
+     "marks": 15,
+     "words": 250,
+     "topic": "GS1: Indian Society · Family and socialisation",
+     "confidence": "medium",
+     "answer_outline": "**Intro:** Smartphones and cheap data have made social media part of growing up. Peers, influencers and algorithms now shape young people alongside family and school.\n\n**Body: socialisation**\n- **Positive:** access to learning, self-expression, peer support, digital skills, and a voice for marginalised youth.\n- **Negative:** compulsive use, poor sleep, comparison and body-image pressure, cyberbullying and sextortion, gaming addiction (the 2025 law banned online money games), and exposure to extreme content.\n- **Identity:** forming a self in front of an audience. Gendered gaps: girls' phone use is more restricted and policed.\n\n**Body: family**\n- A generational digital divide and less conversation within families ('alone together').\n- Parents' own screen use, 'sharenting', and conflicts over control.\n- Loneliness: the WHO says about 1 in 6 people are lonely. The World Happiness Report 2026 ranks India 116th, with weak social support.\n\n**Responses:**\n- The DPDP Rules require verifiable parental consent for under-18s.\n- Australia's under-16 ban restricted 4.7 million accounts, though most children still got around age checks. Karnataka has announced an under-16 ban.\n- Digital literacy in schools, family media plans, and safety-by-design obligations on platforms.\n\n**Conclusion:** A ban alone will not work. Families, schools and platforms together need to rebuild offline sociability while keeping the benefits of being online.",
+     "why": "The 2023 paper asked about mobile phones and children's socialisation, 2022 about work from home and the family, and 2026 about digital technology and empowerment. Australia's under-16 social-media ban (Dec 2025) and India's DPDP Rules (verifiable parental consent for under-18s, in force from May 2027) are among the top themes of 2026.",
+     "related_pyq": [
+      "2023 Q10: Child cuddling replaced by mobile phones; socialisation of children",
+      "2022 Q8: Work From Home and family relationships",
+      "2026 Q10: Digital technology and social empowerment"
+     ],
+     "sources": [
+      "https://esafety.gov.au/newsroom/media-releases/platforms-restrict-access-to-47-million-under-16-accounts-across-australia",
+      "https://www.aljazeera.com/news/2026/8/3/australias-under-16-social-media-ban-failing-study-shows-what-it-means",
+      "https://takshashila.org.in/content/blogs/20251114-meity-notifies-dpdp-rules-2025.html",
+      "https://www.who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death",
+      "https://www.drishtiias.com/daily-updates/daily-news-analysis/world-happiness-report-2026/print_manually"
+     ]
+    },
+    {
+     "no": 20,
+     "text": "Has globalization strengthened or weakened India's linguistic diversity? Discuss with examples.",
+     "marks": 15,
+     "words": 250,
+     "topic": "GS1: Globalization & Society · Language and identity",
+     "confidence": "medium",
+     "answer_outline": "**Intro:** India has 22 Scheduled languages, and over 19,500 mother tongues were returned in the 2011 Census. Globalisation pulls this diversity in two directions at once.\n\n**Body: ways it has weakened diversity**\n- English as the language of mobility and jobs, the spread of English-medium schooling, and monolingual urban children.\n- Market homogenisation in media and advertising. Small tribal and coastal languages are endangered (many Indian languages are on UNESCO's list), and speakers shift languages as they migrate.\n\n**Body: ways it has strengthened diversity**\n- Smartphones and Unicode let Indian-language content grow. Most new internet users now use Indian languages.\n- Regional cinema and OTT reach global audiences. AI translation (Bhashini) and the diaspora help.\n- Recognition and pride: classical-language status extended to 11 languages (2024), and literature in tribal languages (e.g. Santali in Ol Chiki).\n\n**Body: language and identity politics**\n- Assertion against perceived imposition (the three-language formula debates under NEP 2020).\n- Language used as a marker in migrant–host tensions.\n\n**Conclusion:** The effect is 'glocalisation': English for mobility and mother tongues for identity. Mother-tongue education, digitisation and documentation of endangered languages can make globalisation work for diversity.",
+     "why": "There has been a globalisation question in Q18–20 every year. The angles used so far are identity, pluralism, crypto, technology, communalism, women's migration, consumerism, food and youth. Language is untested, and the 2024 expansion of classical languages and the three-language rows keep it topical.",
+     "related_pyq": [
+      "2019 Q20: Are we losing our local identity for the global identity?",
+      "2020 Q18: Diversity and pluralism under threat from globalisation",
+      "2026 Q20: Globalization and Indian youths"
+     ],
+     "sources": []
+    }
+   ]
+  }
+ ],
+ "notes": "**How these two sets were built.** Both sets follow the analysis of all 160 GS Paper I questions from 2019–2026 (see *Mains GS I: Patterns & Trends*).\n\n- **Layout:** every real paper since 2019 puts history and culture in Q1–3 and Q11–13, geography in Q4–7 and Q14–17, and society in Q8–10 and Q18–20. Both sets copy this exactly: 20 questions, 10 × 10 marks (150 words) plus 10 × 15 marks (250 words), 250 marks.\n- **Voice:** the 2025–26 style. Directive verbs (Elucidate, Examine, Comment, Critically examine) rather than bare 'What is…?' questions, a few quotation-led stems, 'with examples', and Q1 on ancient India.\n- **Choice of themes:** each question combines (1) a recurring cluster (resources and industry location, globalisation, urbanisation, caste, women, the Gandhian era and reformers, temple and dynastic art), (2) a 'due' gap (world history, painting, performing arts, Indo-Islamic architecture, earthquakes, women's organisations, decolonisation and colonial boundaries), and (3) a verified news hook from the Nov 2025–Nov 2026 digests. Items tagged [unverified], [Wiki-only] or [conflict] were not used.\n- **Complementarity:** Set A and Set B contain 40 different question ideas. High-probability areas are split across them. Climatology: El Niño in A, monsoon variability and heatwaves in B. Hazards: earthquakes and cyclones in A, GLOFs in B. Resources: chokepoints, semiconductors and deep-sea minerals in A; critical minerals, nuclear siting and ports in B. Society: caste census, urbanisation and ageing in A; women's parity, the North–South demographic divide and inequality in B. History: Sarnath, Indo-Islamic architecture, Partition refugees and decolonisation in A; the Sangam age, Mughal painting, land reforms and colonial boundaries in B.\n\n**Confidence** is how likely the *theme* is to appear in 2027, not this exact wording. *High* means a recurring cluster plus a strong 2026 hook. *Medium* means pattern support or a strong hook, but not both. *Low* means a plausible gap-filler.\n\n**How to use them.** Write each set as a timed 3-hour mock (about 7 minutes per 10-marker and 11 per 15-marker). Then compare your answer with the outline. Check that you answered the directive (Comment and Examine need a verdict), used Indian examples, and drew a map or diagram where the outline suggests one. Revise the related past questions listed with each question. They show how UPSC re-angles the same cluster."
+}

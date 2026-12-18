@@ -1,0 +1,191 @@
+{
+ "exam": "mains",
+ "paper": "Essay",
+ "set": "B",
+ "order": 11,
+ "title": "Mains 2027 · Essay · Set B",
+ "description": "Predicted Essay paper B: 8 aphorism-style topics (two sections), with interpretation, essay plan, examples and rationale. Complements Set A.",
+ "code": "PREDICTED SET B · CSE (M) 2027",
+ "paper_title": "Essay",
+ "subtitle": "Civil Services (Main) Examination, 2027 · Predicted",
+ "time": "Three Hours",
+ "max_marks": 250,
+ "instructions": [
+  "The ESSAY must be written in the medium authorized in the Admission Certificate which must be stated clearly on the cover of this Question-cum-Answer (QCA) Booklet in the space provided. No marks will be given for answers written in medium other than the authorized one.",
+  "Word limit, as specified, should be adhered to.",
+  "Any page or portion of the page left blank in the Question-cum-Answer Booklet must be clearly struck off."
+ ],
+ "sections": [
+  {
+   "name": "SECTION A",
+   "note": "Write **two** essays, choosing **one** topic from each of the following Sections A and B, in about 1000 – 1200 words each : 125x2=250",
+   "questions": [
+    {
+     "no": 1,
+     "text": "Discipline is the bridge between goals and accomplishment.",
+     "marks": 125,
+     "words": "1000–1200",
+     "topic": "Essay · Life, self & success",
+     "confidence": "medium",
+     "answer_outline": "**Interpretation:** Goals are dreams and results are reality. Discipline, the daily habit of doing what is needed when it is not easy, is what connects them.\n\n**Thesis:** Discipline, freely chosen, is a form of freedom. Individuals, institutions and nations reach their goals through consistent systems, not bursts of motivation.\n\n**Opening hook:** Neeraj Chopra's Olympic gold (Tokyo 2020, won in 2021) came from years of unseen training, injury rehab and routine.\n\n**Dimensions (one paragraph each):**\n\n- **Individual:** Habits and self-control (Walter Mischel's marshmallow studies). The Gita on practice and detachment (abhyasa, vairagya, 6.35). Patanjali's yamas and niyamas.\n- **Social:** Civic discipline: queues, cleanliness, traffic rules. Swachh Bharat as a change in behaviour.\n- **Political/administrative:** Implementation discipline: timelines, monitoring and outcome budgets. Goals without delivery systems fail.\n- **Economic/fiscal:** The FRBM framework. The 16th Finance Commission ends revenue-deficit grants (2026-31), a push for state fiscal discipline. East Asian growth stories.\n- **National security:** Military discipline and the soldier's code.\n- **Scientific:** ISRO's methodical approach. Clinical-trial protocols.\n- **Ethical:** Gandhi's self-discipline (vows, fasting, the spinning wheel) as political power.\n\n**Examples, data and quotes to use:**\n\n- Jim Rohn: 'Discipline is the bridge between goals and accomplishment.'\n- Neeraj Chopra, Tokyo 2020 gold: India's first Olympic gold in athletics.\n- Mischel's delayed-gratification research.\n- 16th Finance Commission (2026-31): vertical devolution kept at 41%, revenue-deficit grants ended.\n- Epictetus: 'No man is free who is not master of himself.'\n\n**Counter-view:** Too much discipline becomes rigidity: it crushes creativity and can turn authoritarian ('trains ran on time'). Talent, luck and social structures also matter. Answer: the aim is self-discipline with flexibility, a bridge that can bend. Coercive discipline is not the point.\n\n**Conclusion:** A bridge is built plank by plank. Viksit Bharat 2047 is a goal; discipline in classrooms, offices and budgets is the bridge.",
+     "why": "**Family:** life, self & success has been the most frequent family since 2019 and appeared in 7 of 8 papers. UPSC has asked about courage and self-improvement (2019), mindfulness (2020), risk (2022), wandering (2023) and life as a journey (2025), but not *discipline* or self-control. **Style:** a metaphor equation (*X is the bridge between A and B*), close to *Visionary decision-making happens at the intersection of intuition and logic* (2023). Jim Rohn.",
+     "related_pyq": [
+      "2019 A: Courage to accept and dedication to improve are two keys to success",
+      "2015 A: Quick but steady wins the race.",
+      "2020 A: Mindful manifesto is the catalyst to a tranquil self",
+      "2025 B: It is best to see life as a journey, not as a destination."
+     ],
+     "sources": [
+      "https://prsindia.org/policy/monthly-policy-review/february-2026"
+     ]
+    },
+    {
+     "no": 2,
+     "text": "We are drowning in information but starved for knowledge.",
+     "marks": 125,
+     "words": "1000–1200",
+     "topic": "Essay · Knowledge & education",
+     "confidence": "high",
+     "answer_outline": "**Interpretation:** We have more data than ever and less understanding. Information is raw facts; knowledge is facts organised, checked and understood; wisdom is knowing how to use them. Abundance has made attention, not information, the scarce resource.\n\n**Thesis:** The digital age needs a shift from *access* to *understanding*. That means education for discernment, trustworthy information institutions, and a personal discipline of attention.\n\n**Opening hook:** A student with 40 tabs open and three AI summaries cannot explain the topic in her own words.\n\n**Dimensions (one paragraph each):**\n\n- **Individual/cognitive:** Herbert Simon (1971): 'a wealth of information creates a poverty of attention'. Doomscrolling, shallow reading.\n- **Educational:** Rote learning plus internet search gives information without knowledge. NEP 2020's emphasis on concepts and critical thinking. Libraries and deep reading.\n- **Social:** Misinformation, mob violence driven by rumours, echo chambers.\n- **Political:** Nepal (Sep 2025): a ban on 26 social-media platforms triggered youth protests (at least 76 dead) and the government fell. The Standing Committee asked for a statutory definition of fake news.\n- **Economic:** The attention economy. Data is cheap; analysis and judgement are valuable.\n- **Scientific:** Replication crises and predatory journals: more papers, not always more knowledge.\n- **Global/technological:** Generative AI can spread fluent misinformation or be a knowledge tutor. Digital public goods such as Bhashini.\n\n**Examples, data and quotes to use:**\n\n- T.S. Eliot, *The Rock* (1934): 'Where is the wisdom we have lost in knowledge? Where is the knowledge we have lost in information?'\n- Herbert Simon on the poverty of attention (1971). Australia's under-16 social-media ban (in force 10 Dec 2025): by Aug 2026 more than 8 in 10 under-16s were still on social media, which shows that bans alone do not build discernment.\n- Nepal's Gen-Z protests after the platform ban (Sep 2025).\n- Standing Committee on Communications and IT: fake-news report; draft IT (Second Amendment) Rules 2026.\n- Plato's *Phaedrus*: the old fear that writing would weaken memory.\n\n**Counter-view:** Every new medium caused a moral panic (print, radio, TV), and information abundance has made knowledge more democratic: a farmer can now check mandi prices and a patient can read up on treatment. Answer: abundance is a gift. The problem is the missing skills and institutions to digest it. Regulation should not become censorship.\n\n**Conclusion:** Knowledge is information that has been chewed and digested. Schools, media and citizens must learn to digest, not just consume.",
+     "why": "**Family:** knowledge & education leads in most papers (11 of 64 topics since 2019; 2024 had three). UPSC has asked about doubt (2024), thought (2025), questions (2026), research (2021) and wisdom (2019), but not *information overload versus knowledge*, the obvious next idea for the AI and social-media age. **Context:** Nepal's social-media ban and Gen-Z uprising (2025), India's fake-news committee report, IT Rules amendments. **Style:** balanced antithesis, nine words. John Naisbitt, *Megatrends* (1982).",
+     "related_pyq": [
+      "2019 A: Wisdom finds truth",
+      "2026 B: A well-educated mind will always have more questions than answers.",
+      "2024 B: Social media is triggering ‘Fear of Missing Out’ amongst the youth, precipitating depression and loneliness.",
+      "2023 B: Education is what remains after one has forgotten what one has learned in school."
+     ],
+     "sources": [
+      "https://prsindia.org/policy/monthly-policy-review/march-2026",
+      "https://en.wikipedia.org/wiki/2026_Nepalese_general_election",
+      "https://www.aljazeera.com/news/2026/8/3/australias-under-16-social-media-ban-failing-study-shows-what-it-means"
+     ]
+    },
+    {
+     "no": 3,
+     "text": "The weak can never forgive; forgiveness is the attribute of the strong.",
+     "marks": 125,
+     "words": "1000–1200",
+     "topic": "Essay · Human nature & values",
+     "confidence": "medium",
+     "answer_outline": "**Interpretation:** Forgiveness is not weakness or forgetting. It is a deliberate choice by someone secure enough to give up revenge. The weak can only submit or seek revenge; only the strong can forgive.\n\n**Thesis:** Forgiveness is moral strength that frees both victim and wrongdoer. In public life it must sit beside justice and security: forgive the person, but fight the injustice.\n\n**Opening hook:** Gladys Staines publicly forgave the killers of her husband and two sons (Odisha, 1999). Her forgiveness shook a nation more than any sentence could.\n\n**Dimensions (one paragraph each):**\n\n- **Individual/psychological:** Holding grudges harms mental health. Forgiveness as self-liberation.\n- **Social:** Communal and caste conflict cycles. Truth-telling and reconciliation committees. Restorative justice for juveniles.\n- **Political:** Gandhi's ahimsa and satyagraha. Mandela's Truth and Reconciliation Commission (1996) after 27 years in prison.\n- **Historical:** Ashoka after Kalinga. Post-war Franco-German reconciliation (Élysée Treaty, 1963). India–Japan friendship after WWII.\n- **International:** The India–China thaw: Modi in Tianjin (Aug 2025) and Xi in New Delhi (Sep 2026). Engagement without forgetting Galwan.\n- **Legal:** Pardon powers (Arts 72 and 161) as forgiveness by the state. Mercy within the rule of law.\n- **Ethical:** Forgiveness versus impunity: forgiving the person does not mean excusing the crime.\n\n**Examples, data and quotes to use:**\n\n- Gandhi, *Young India* (1931): 'The weak can never forgive. Forgiveness is the attribute of the strong.'\n- Gladys Staines (1999); Priyanka Gandhi meeting Nalini in Vellore jail (2008).\n- South Africa's Truth and Reconciliation Commission (1996).\n- Xi Jinping's first India visit in 7 years for the BRICS summit (12–13 Sep 2026).\n- Martin Luther King Jr.: 'Forgiveness is not an occasional act; it is a constant attitude.'\n\n**Counter-view:** Some wrongs (terrorism, genocide) need deterrence and justice, not quick forgiveness. Forgiving too early can embolden aggressors. After the Pahalgam attack (Apr 2025), India put the Indus Waters Treaty in abeyance, and Operation Sindoor followed: a show of strength by *not* forgiving. Answer: strength first secures justice and safety; forgiveness then becomes a choice, not a surrender.\n\n**Conclusion:** Only someone who could strike back can truly forgive. A strong India can be firm with aggressors and still reconcile with old wounds.",
+     "why": "**Family:** human nature & values: two topics in 2026 (gratitude, the thorn), one in 2025 (contentment). **Idea not yet asked:** forgiveness and reconciliation. **Context:** the conflict imagery of 2025–26 (Sun Tzu, the elephants), the India–China thaw (Xi's first India visit in 7 years, Sep 2026), and the Indus Waters Treaty held in abeyance after Operation Sindoor. Those give the counter-view (when strength must not forgive). Gandhi (*Young India*, 1931); a source UPSC readers know well.",
+     "related_pyq": [
+      "2026 A: A thorn is a changed bud.",
+      "2025 A: The supreme art of war is to subdue the enemy without fighting.",
+      "2024 B: Nearly all men can stand adversity, but to test the character, give him power.",
+      "2017 B: Joy is the simplest form of gratitude."
+     ],
+     "sources": [
+      "https://en.wikipedia.org/wiki/2026_Iran_war"
+     ]
+    },
+    {
+     "no": 4,
+     "text": "Art is a lie that makes us realize truth.",
+     "marks": 125,
+     "words": "1000–1200",
+     "topic": "Essay · Art & creativity",
+     "confidence": "low",
+     "answer_outline": "**Interpretation:** Art is fiction: invented stories, distorted images, staged emotions. Yet this 'lie' shows deeper truths about society and the human condition that facts alone cannot convey.\n\n**Thesis:** Art is a necessary lie. It builds empathy, exposes injustice and preserves memory. A society that censors or neglects art loses a way of seeing the truth.\n\n**Opening hook:** Picasso's *Guernica* (1937) is not a photograph, yet no photograph shows the horror of bombing civilians as truly.\n\n**Dimensions (one paragraph each):**\n\n- **Social reform:** Premchand's *Kafan*, Manto's partition stories, Dalit literature (Omprakash Valmiki's *Joothan*): fiction exposing caste and poverty.\n- **Political:** Freedom-struggle art: Abanindranath Tagore's *Bharat Mata*, *Vande Mataram*, IPTA theatre. Satire and cartoons (R.K. Laxman's Common Man).\n- **Psychological:** Catharsis (Aristotle). Rasa theory (Natyashastra): we feel real emotions through imagined events.\n- **Cultural/historical:** The Ramayana and Mahabharata are 'stories' that carry moral truths. Folk theatre as a public conscience.\n- **Legal:** S. Rangarajan (1989): free expression for films. Censorship debates.\n- **Technological:** AI-generated art and deepfakes: lies that hide the truth rather than reveal it. The difference is intent and honesty.\n- **Economic:** The creative economy and livelihoods of artisans.\n\n**Examples, data and quotes to use:**\n\n- Picasso (1923): 'Art is a lie that makes us realize truth.'\n- Satyajit Ray's *Pather Panchali* (1955): rural poverty shown with dignity.\n- Tagore's Nobel (1913) for *Gitanjali*.\n- Plato's *Republic* banishing poets: the old suspicion of art's 'lies' (counter-view).\n- Leni Riefenstahl's *Triumph of the Will*: art as propaganda (counter-view).\n\n**Counter-view:** Art's 'lies' can also deceive: propaganda films, fake news dressed as stories, deepfakes. Plato feared art would mislead citizens. Answer: art reveals truth when it is honest about being art and serves understanding; it becomes propaganda when it hides its purpose. Media literacy separates the two.\n\n**Conclusion:** Facts tell us what happened; art tells us what it meant. Protect the artist's freedom and the audience's critical eye.",
+     "why": "**Due family:** art & creativity came in 2020, 2022 and 2023 (poets as legislators; creativity in the mundane) and has been absent 2024–2026. **Style:** a paradox in eight words, matching *Oxymorons reflect the ironies of life* (2026) and *A smile is the chosen vehicle for all ambiguities* (2022). Pablo Picasso (1923). Rated low because art topics come only about once in three years.",
+     "related_pyq": [
+      "2022 A: Poets are the unacknowledged legislators of the world",
+      "2023 A: Inspiration for creativity springs from the effort to look for the magical in the mundane.",
+      "2020 A: Simplicity is the ultimate sophistication",
+      "2026 A: Oxymorons reflect the ironies of life."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SECTION B",
+   "note": "",
+   "questions": [
+    {
+     "no": 5,
+     "text": "Language is the road map of a culture.",
+     "marks": 125,
+     "words": "1000–1200",
+     "topic": "Essay · History & culture",
+     "confidence": "medium",
+     "answer_outline": "**Interpretation:** A language records where a people came from (history, ecology, values) and points to where they are going. Losing a language is losing a map.\n\n**Thesis:** India's many languages are a civilisational asset. Unity comes from respecting each language, not imposing one. Language policy is cultural policy, education policy and federal policy together.\n\n**Opening hook:** When the last speaker of a language dies, a whole map of plants, songs and kinship is lost. The People's Linguistic Survey of India documented about 780 languages and warned of many endangered ones.\n\n**Dimensions (one paragraph each):**\n\n- **Historical:** Sanskrit, Tamil and Pali as carriers of knowledge. Persian and Urdu as a syncretic culture. Bhakti poets wrote in people's languages.\n- **Political/federal:** Potti Sriramulu's fast (1952), Andhra (1953), the States Reorganisation Act (1956). Kerala renamed 'Keralam' (2026). The three-language formula disputes.\n- **Constitutional/legal:** The Eighth Schedule (22 languages), Arts 29, 30, 343–351, 350A. Padam Mehta v. State of Rajasthan (14 May 2026): mother-tongue education under Art 19(1)(a); Rajasthani to be recognised.\n- **Educational:** NEP 2020: mother tongue as the medium up to Grade 5, preferably Grade 8. Learning outcomes improve when children learn in their own language.\n- **Economic/technological:** English as an opportunity language. Bhashini and AI translation. Digital exclusion of small languages.\n- **Social:** Language pride versus chauvinism. Tribal languages and identity.\n- **Global:** The Bangladesh language movement (21 Feb 1952) gave the world International Mother Language Day.\n\n**Examples, data and quotes to use:**\n\n- Rita Mae Brown: 'Language is the road map of a culture. It tells you where its people come from and where they are going.'\n- Padam Mehta v. State of Rajasthan (SC, 14 May 2026).\n- Kerala (Alteration of Name) Act, 2026: 'Keralam'.\n- Census 2027: the first digital census, run in 16 languages.\n- Ganesh Devy's People's Linguistic Survey of India: about 780 languages.\n\n**Counter-view:** Too many languages can divide and fragment a market, and a link language (Hindi or English) has real practical value. Language politics has turned violent at times. Answer: multilingualism is the Indian way. Use the mother tongue for roots and link languages for reach; AI translation can lower barriers without erasing languages.\n\n**Conclusion:** A nation that reads all its maps knows itself better. Keep the maps alive and the road ahead stays plural.",
+     "why": "**Due family:** history & culture last led a topic in 2022. **Context:** language was one of 2025–26's most debated issues: the SC's Padam Mehta ruling (May 2026) that education in one's mother tongue is part of Art 19(1)(a), the three-language row between Tamil Nadu and the Centre, Kerala renamed 'Keralam' (Aug 2026), and a Census 2027 run digitally in 16 languages. **Style:** a seven-word metaphor equation, like *Mathematics is the music of reason* (2023). Rita Mae Brown.",
+     "related_pyq": [
+      "2019 B: South Asian societies are woven not around the state, but around their plural cultures and plural identities",
+      "2020 B: Culture is what we are, civilization is what we have",
+      "2014 A: Words are sharper than the two-edged sword.",
+      "2023 B: Mathematics is the music of reason."
+     ],
+     "sources": [
+      "https://www.scconline.com/blog/post/2026/06/03/supreme-court-may-2026-explore-key-judgments-and-stories/",
+      "https://prsindia.org/policy/monthly-policy-review/august-2026"
+     ]
+    },
+    {
+     "no": 6,
+     "text": "Women belong in all places where decisions are being made.",
+     "marks": 125,
+     "words": "1000–1200",
+     "topic": "Essay · Women & society",
+     "confidence": "medium",
+     "answer_outline": "**Interpretation:** Women should be present wherever decisions are made: parliament, boardrooms, courts, the armed forces, science, the family and global bodies. That presence should be normal, not exceptional or symbolic.\n\n**Thesis:** Equal participation in decision-making is a matter of justice and of better decisions. India must move from tokenism to real power for women.\n\n**Opening hook:** Esther Duflo and Raghabendra Chattopadhyay's study of women pradhans in reserved panchayats found more investment in drinking water, a priority women had voiced.\n\n**Dimensions (one paragraph each):**\n\n- **Political:** The 106th Amendment (2023) is not yet in effect. The 131st Amendment Bill was defeated 298–230 on 17 Apr 2026 (two-thirds needed). 73rd/74th Amendment reservations; 'sarpanch-pati'.\n- **Judicial/military:** Pooja Pal (2026): permanent commission for women SSC officers is a constitutional obligation, building on Babita Puniya (2020). Few women judges in the higher judiciary.\n- **Economic/corporate:** The Companies Act 2013 requires at least one woman director in certain companies. Women's entrepreneurship and SHGs.\n- **Household:** Decisions on spending, health and children's education. Asset ownership in women's names (PMAY).\n- **Science/technology:** Women scientists in ISRO missions. Bias in AI built by male-dominated teams.\n- **Global:** Rwanda: women hold over 60% of parliamentary seats. Sushila Karki became Nepal's first woman head of government (2025). No woman UN Secretary-General in 80 years (2026 selection). WEF Global Gender Gap Index 2026: India 131/145, political empowerment only 24.5%, women 5.9% of ministers.\n- **Ethical:** Representation is not tokenism: the issue is voice, agenda and accountability.\n\n**Examples, data and quotes to use:**\n\n- Ruth Bader Ginsburg: 'Women belong in all places where decisions are being made.'\n- Constitution (131st Amendment) Bill: defeated 298–230 (17 Apr 2026).\n- Pooja Pal v. Union of India (2026); Babita Puniya (2020).\n- Chattopadhyay and Duflo (2004): women leaders and public goods.\n- UN Secretary-General selection 2026: no woman in 80 years.\n\n**Counter-view:** Quotas may produce token or proxy representation, and merit should decide. Some argue gender does not change policy. Answer: evidence shows presence changes priorities, and a critical mass ends tokenism. Combine reservation with capacity-building, an end to proxy rule, and shared care work.\n\n**Conclusion:** When women decide, decisions improve. A democracy that leaves out half its people decides with half a mind.",
+     "why": "**Most overdue family:** women & society: five times in 2016–2023, absent 2024–2026. Set A's gender topic is about *work*; this one is about *power and representation*, so the two sets together cover both likely gender angles. **Context:** the defeated Constitution (131st Amendment) Bill (Apr 2026) and its link to women's reservation, *Pooja Pal* (2026) making permanent commission for women officers a constitutional obligation, Nepal's first woman head of government (Sep 2025), and no woman UN Secretary-General in 80 years. Ruth Bader Ginsburg; nine words.",
+     "related_pyq": [
+      "2021 B: Hand that rocks the cradle rules the world.",
+      "2020 B: Patriarchy is the least noticed yet the most significant structure of social inequality",
+      "2017 B: Fulfilment of 'new woman' in India is myth.",
+      "2023 B: Girls are weighed down by restrictions, boys with demands — two equally harmful disciplines."
+     ],
+     "sources": [
+      "https://www.livelaw.in/top-stories/lok-sabha-rejects-constitution-131st-bill-2026-on-delimitation-530736",
+      "https://en.wikipedia.org/wiki/2026_United_Nations_Secretary-General_selection",
+      "https://www.drishtiias.com/daily-updates/daily-news-analysis/global-gender-gap-index-2026"
+     ]
+    },
+    {
+     "no": 7,
+     "text": "Work is love made visible.",
+     "marks": 125,
+     "words": "1000–1200",
+     "topic": "Essay · Economy & development",
+     "confidence": "medium",
+     "answer_outline": "**Interpretation:** When people work with care and purpose, their work expresses love for craft, family, community and society. Work is not only a way to earn; it can be a moral act.\n\n**Thesis:** Work becomes 'love made visible' only when it is dignified, fairly paid and meaningful. The state and society must secure the conditions in which it can be.\n\n**Opening hook:** A sanitation worker cleaning a city at dawn and a weaver in Varanasi at her loom both show love through work, yet one is often invisible and the other underpaid.\n\n**Dimensions (one paragraph each):**\n\n- **Philosophical:** The Gita's karma yoga (nishkama karma). Gandhi's bread labour. Kabir the weaver and Ravidas the cobbler: saints of labour.\n- **Social:** Caste hierarchies of 'pure' and 'impure' work. Manual scavenging as the denial of dignity.\n- **Economic:** Jobs, productivity and the informal sector. The Labour Codes replaced 29 laws. Gig and platform workers become eligible for social security after 90 days with one aggregator or 120 across several (Rules, May 2026).\n- **Welfare:** VB-G RAM G Act: guarantee raised from 100 to 125 days, 60:40 cost-sharing, a 60-day pause in peak farm seasons. Debate on rights versus a capped scheme.\n- **Gender:** Unpaid care work is love that stays invisible. ASHA and anganwadi workers are paid honoraria, not wages.\n- **Technological:** Automation and AI: which work stays human (care, craft, judgement)?\n- **Global:** Japan's ikigai. Marx on alienation: when work is not one's own, love cannot show through it.\n\n**Examples, data and quotes to use:**\n\n- Kahlil Gibran, *The Prophet* (1923): 'Work is love made visible.'\n- The four Labour Codes in force from 21 Nov 2025; Rules notified 8 May 2026.\n- VB-G RAM G Act 2025: 125 days, in force 1 Jul 2026.\n- Gandhi's bread labour; 'Shramev Jayate'.\n- Martin Luther King Jr.: 'If a man is called to be a street sweeper, he should sweep streets even as Michelangelo painted...'\n\n**Counter-view:** Romanticising work as 'love' can justify exploitation: low pay for care workers, unpaid internships, overwork culture. Many people work only to survive. Answer: love cannot be demanded. Fair wages, safety, social security and voice must come first; then meaning can follow.\n\n**Conclusion:** A nation's character shows in how it treats its workers. Make all work dignified, and every worker's love will show.",
+     "why": "**Due family (in aphorism form):** economy has not led a topic since 2019. UPSC now brings economic ideas in through values (*Contentment is natural wealth...*, 2025). Work and dignity of labour is the most essay-friendly economic idea. **Context:** the four Labour Codes in force (Nov 2025; Rules May 2026) with gig-worker social security, and the VB-G RAM G Act replacing MGNREGA with a 125-day guarantee (in force Jul 2026). Kahlil Gibran, *The Prophet* (1923). Five words, like 2026's shortest topics.",
+     "related_pyq": [
+      "2015 B: Technology cannot replace manpower.",
+      "2019 B: Rise of Artificial Intelligence : the threat of jobless future or better job opportunities through reskilling and upskilling",
+      "2016 B: Near jobless growth in India: An anomaly or an outcome of economic reforms",
+      "2025 B: Contentment is natural wealth; luxury is artificial poverty."
+     ],
+     "sources": [
+      "https://prsindia.org/policy/monthly-policy-review/may-2026",
+      "https://prsindia.org/policy/monthly-policy-review/july-2026",
+      "https://prsindia.org/policy/monthly-policy-review/december-2025"
+     ]
+    },
+    {
+     "no": 8,
+     "text": "No man is an island.",
+     "marks": 125,
+     "words": "1000–1200",
+     "topic": "Essay · International/global",
+     "confidence": "medium",
+     "answer_outline": "**Interpretation:** No person, community or nation is self-sufficient. Every life and every country depends on others. Isolation is an illusion, and solidarity is a necessity.\n\n**Thesis:** Interdependence is the defining fact of our age. Wisdom lies in managing it, building resilience and solidarity rather than retreating into isolation.\n\n**Opening hook:** When the Strait of Hormuz closed in March 2026, kitchens across India felt it within weeks: LPG queues showed that a household in Bihar depends on a waterway thousands of kilometres away.\n\n**Dimensions (one paragraph each):**\n\n- **Individual/psychological:** Loneliness as a public-health issue. Aristotle: 'Man is by nature a social animal.' Ubuntu: 'I am because we are'.\n- **Social:** Community, caste and religious interdependence. Pandemic lockdowns showed how much we rely on essential workers.\n- **Economic:** Global supply chains. The 2025–26 tariff wars. Semiconductor and critical-mineral coalitions (Pax Silica). Atmanirbhar Bharat as resilience, not isolation.\n- **Energy/security:** The 2026 Iran war: Hormuz closure; Brent rose from about USD 80 to 120 in early March; Operation Urja Suraksha naval escorts; India supplying fuel to Nepal, Bhutan, Sri Lanka and Bangladesh.\n- **Environmental:** Climate change and pandemics do not respect borders. One Health.\n- **Global governance:** Vaccine Maitri. G20 2023's 'One Earth, One Family, One Future'. UN reform and the crisis of multilateralism.\n- **Philosophical:** Vasudhaiva Kutumbakam (Maha Upanishad). Donne: 'any man's death diminishes me'.\n\n**Examples, data and quotes to use:**\n\n- John Donne, *Meditation XVII* (1624): 'No man is an island, entire of itself... therefore never send to know for whom the bell tolls; it tolls for thee.'\n- Strait of Hormuz closure (2026): about 90% of India's LPG imports pass through it.\n- India's fuel supplies to Nepal, Bhutan, Sri Lanka and Bangladesh during the crisis.\n- Vaccine Maitri (2021). WHO (Jun 2025): about 1 in 6 people worldwide are lonely, linked to about 871,000 deaths a year. Even individuals are not islands.\n- Pax Silica and the India–US critical-minerals framework (2026).\n\n**Counter-view:** Interdependence can be weaponised: sanctions, tariffs, chokepoints and supply cut-offs. Nations therefore seek strategic autonomy and self-reliance, and individuals need solitude and independence. Answer: the remedy is diversified, resilient interdependence, many bridges rather than none. Self-reliance is a way to engage on better terms, not to withdraw.\n\n**Conclusion:** The bell tolls for all of us. India's 'one earth, one family' is both an ethic and a strategy for a connected world.",
+     "why": "**Family:** international/global is new and rising: Sun Tzu's line on war (2025) and the elephants proverb (2026). Both are about *conflict*; the remaining angle is *interdependence*. **Context:** the 2026 Iran war closed the Strait of Hormuz (about 90% of India's LPG imports pass through it), India supplied fuel to its neighbours, tariff wars, and semiconductor supply-chain coalitions (Pax Silica). **Style:** a five-word classic quotation (John Donne, 1624), as short as 2026's shortest topics.",
+     "related_pyq": [
+      "2026 A: When two elephants fight, it is the grass that gets trampled.",
+      "2025 A: The supreme art of war is to subdue the enemy without fighting.",
+      "2019 A: Best for an individual is not necessarily best for the society",
+      "2018 A: Poverty anywhere is a threat to prosperity everywhere."
+     ],
+     "sources": [
+      "https://en.wikipedia.org/wiki/India_in_the_2026_Iran_war",
+      "https://prsindia.org/policy/monthly-policy-review/march-2026",
+      "https://www.who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death"
+     ]
+    }
+   ]
+  }
+ ],
+ "notes": "**How these two sets were built.** Both sets come from an analysis of all 64 official Essay topics from 2019–2026 (plus 44 from 2013–2018), tagged by type and theme family; see the *Essay: Patterns & Trends* page.\n\n- **The real paper has changed.** In 2022–2026, 78% of topics were philosophical aphorisms, 20% were hybrids and only one was a plain issue topic. Topics are short (about 8 words in 2025–26) and usually a quotation with no author shown. Section B is no longer an 'issue' section. Both sets copy this: short quotation-style topics in both sections.\n- **Two complementary sets.** Set A and Set B together cover **16 different ideas** with no repeats. Each set has: one life/self topic (hope; discipline), one knowledge or technology topic (AI and thinking; information versus knowledge), one values topic (compassion; forgiveness), one gender topic (unpaid work; decision-making power), one economy-through-values topic (price versus value; dignity of work), one history and culture topic (tradition; language), and one governance or global topic (trust; interdependence), plus environment (A) and art (B).\n- **Weighting.** The families that appear almost every year (life/self, knowledge, values, governance) take 8 of the 16 slots. The families that are due (women: absent since 2023; technology/AI: since 2024; history & culture: since 2022; art: since 2023; economy as a main theme: since 2019) take the rest, wrapped as aphorisms, the way UPSC now asks them.\n- **What 'confidence' means here.** It is the chance that the *idea* or theme appears in 2027, not these exact words. UPSC rarely reuses a known quotation word for word, so no single topic is a safe bet. The value is in preparing 16 ideas that cover most of the likely ground.\n- **Current affairs.** Outlines use facts from the team's 2025–26 digests (PRS monthly policy reviews, court reports). Items the digests mark as unverified or conflicting were not used. Check any figure you quote again before the exam.\n\n**How to use them.**\n\n1. Week by week, write **one essay a week** under exam conditions: choose one topic, spend 25 minutes decoding and planning, then 65 minutes writing 1,000–1,200 words by hand.\n2. Only *after* writing, open the outline and compare. Did you interpret the topic the same way? Did you cover 6–8 dimensions, with Indian and global examples? Did you include a counter-view? Did your conclusion return to your opening?\n3. For each topic, note 2 more examples of your own in the outline's style. Over 16 weeks you build a bank of examples you can reuse on any aphorism.\n4. Twice before Mains, sit a full 3-hour mock: Set A in one sitting and Set B in another, two essays each.\n5. If a 2027 topic looks unfamiliar, use the method rather than the content: decode the metaphor, state a thesis, run it through dimensions, add a counter-view and close."
+}

@@ -1,0 +1,105 @@
+year,category,paper,filename,source_url,official_yes_no,bytes
+2026,gs,General Studies Paper - I,2026_GS1.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-GENERAL-STUDIES-PAPER-I-2.pdf,yes,1889276
+2026,gs,General Studies Paper - II,2026_GS2.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-GENERAL-STUDIES-PAPER-II-1.pdf,yes,4014279
+2026,gs,General Studies Paper - III,2026_GS3.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-GENERAL-STUDIES-PAPER-III-1.pdf,yes,4831811
+2026,gs,General Studies Paper - IV,2026_GS4.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-GENERAL-STUDIES-PAPER-IV-1.pdf,yes,6355803
+2026,essay,Essay,2026_Essay.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-ESSAY-1.pdf,yes,1230171
+2026,optional,Agriculture Paper - I,2026_Optional_Agriculture_P1.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-AGRICULTURE_PAPER_I-1.pdf,yes,2332508
+2026,optional,Agriculture Paper - II,2026_Optional_Agriculture_P2.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-AGRICULTURE_PAPER_II-1.pdf,yes,2247659
+2026,optional,Animal Husbandry and Veterinary Science Paper - I,2026_Optional_Animal_Husbandry_Veterinary_Science_P1.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-ANIMAL-HUSBANDRY-VETERINARY-SCIENCE-PAPER_I-1.pdf,yes,1927988
+2026,optional,Animal Husbandry and Veterinary Science Paper - II,2026_Optional_Animal_Husbandry_Veterinary_Science_P2.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-ANIMAL-HUSBANDRY-VETERINARY-SCIENCE-PAPER_II-2.pdf,yes,3179737
+2026,optional,Anthropology Paper - I,2026_Optional_Anthropology_P1.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-ANTHROPOLOGY-PAPER_I-1.pdf,yes,1936098
+2026,optional,Anthropology Paper - II,2026_Optional_Anthropology_P2.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-ANTHROPOLOGY-PAPER_II-1.pdf,yes,2150683
+2026,optional,Botany Paper - I,2026_Optional_Botany_P1.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-BOTANY-PAPER_I-1.pdf,yes,2090642
+2026,optional,Botany Paper - II,2026_Optional_Botany_P2.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-BOTANY-PAPER_II-1.pdf,yes,2092635
+2026,optional,Chemistry Paper - I,2026_Optional_Chemistry_P1.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-CHEMISTRY-PAPER_I-1.pdf,yes,5140589
+2026,optional,Chemistry Paper - II,2026_Optional_Chemistry_P2.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-CHEMISTRY-PAPER_II-1.pdf,yes,7232633
+2026,optional,Civil Engineering Paper - I,2026_Optional_Civil_Engineering_P1.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-CIVIL-ENGINEERING-PAPER_I-1.pdf,yes,8092504
+2026,optional,Civil Engineering Paper - II,2026_Optional_Civil_Engineering_P2.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-CIVIL-ENGINEERING-PAPER_II-1.pdf,yes,6278418
+2026,optional,Commerce and Accountancy Paper - I,2026_Optional_Commerce_Accountancy_P1.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-COMMERCE-ACCOUNTANCY-PAPER_I-1.pdf,yes,6170909
+2026,optional,Commerce and Accountancy Paper - II,2026_Optional_Commerce_Accountancy_P2.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-COMMERCE-ACCOUNTANCY-PAPER_II-1.pdf,yes,2039692
+2026,optional,Economics Paper - I,2026_Optional_Economics_P1.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-ECONOMICS-PAPER_I-1.pdf,yes,3202091
+2026,optional,Economics Paper - II,2026_Optional_Economics_P2.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-ECONOMICS-PAPER_II-1.pdf,yes,3015917
+2026,optional,Electrical Engineering Paper -I,2026_Optional_Electrical_Engineering_P1.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-ELECTRICAL-ENGINEERING-PAPER_I-1.pdf,yes,7689020
+2026,optional,Electrical Engineering Paper -II,2026_Optional_Electrical_Engineering_P2.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-ELECTRICAL-ENGINEERING-PAPER_II-1.pdf,yes,6146773
+2026,optional,Geography Paper - I,2026_Optional_Geography_P1.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-GEOGRAPHY_PAPER_I-1.pdf,yes,2358540
+2026,optional,Geography Paper - II,2026_Optional_Geography_P2.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-GEOGRAPHY_PAPER_II-1.pdf,yes,3114816
+2026,optional,Geology Paper - I,2026_Optional_Geology_P1.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-GEOLOGY-PAPER_I-1.pdf,yes,2190931
+2026,optional,Geology Paper - II,2026_Optional_Geology_P2.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-GEOLOGY-PAPER_II-1.pdf,yes,2606068
+2026,optional,History Paper - I,2026_Optional_History_P1.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-HISTORY-PAPER_I-1.pdf,yes,3097869
+2026,optional,History Paper - II,2026_Optional_History_P2.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-HISTORY-PAPER_II-1.pdf,yes,2517999
+2026,optional,Law Paper - I,2026_Optional_Law_P1.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-LAW-PAPER_I-1.pdf,yes,3196227
+2026,optional,Law Paper - II,2026_Optional_Law_P2.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-LAW-PAPER_II-1.pdf,yes,3655463
+2026,optional,Management Paper - I,2026_Optional_Management_P1.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-MANAGEMENT-PAPER_I-1.pdf,yes,5768220
+2026,optional,Management Paper - II,2026_Optional_Management_P2.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-MANAGEMENT-PAPER_II-1.pdf,yes,4246713
+2026,optional,Mathematics Paper - I,2026_Optional_Mathematics_P1.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-MATHEMATICS-PAPER_I-1.pdf,yes,4284168
+2026,optional,Mathematics Paper - II,2026_Optional_Mathematics_P2.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-MATHEMATICS-PAPER_II-1.pdf,yes,4177421
+2026,optional,Mechanical Engineering Paper - I,2026_Optional_Mechanical_Engineering_P1.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-MECHANICAL-ENGINEERING-PAPER_I-1.pdf,yes,8303111
+2026,optional,Mechanical Engineering Paper - II,2026_Optional_Mechanical_Engineering_P2.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-MECHANICAL-ENGINEERING-PAPER_II-1.pdf,yes,7803615
+2026,optional,Medical Science Paper - I,2026_Optional_Medical_Science_P1.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-MEDICAL-SCIENCE-PAPER_I-1.pdf,yes,4250761
+2026,optional,Medical Science Paper - II,2026_Optional_Medical_Science_P2.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-MEDICAL-SCIENCE-PAPER_II-1.pdf,yes,5535097
+2026,optional,Philosophy Paper - I,2026_Optional_Philosophy_P1.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-PHILOSOPHY-PAPER_I-1.pdf,yes,2644864
+2026,optional,Philosophy Paper - II,2026_Optional_Philosophy_P2.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-PHILOSOPHY-PAPER_II-1.pdf,yes,2345786
+2026,optional,Physics Paper - I,2026_Optional_Physics_P1.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-PHYSICS-PAPER_I-1.pdf,yes,5032818
+2026,optional,Physics Paper - II,2026_Optional_Physics_P2.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-PHYSICS_PAPER_II-1.pdf,yes,5720142
+2026,optional,Political Science and International Relations Paper - I,2026_Optional_Political_Science_International_Relations_P1.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-POLITICAL-SCIENCE-INTERNATIONAL-RELATIONS-PAPER_I-1.pdf,yes,2105323
+2026,optional,Political Science and International Relations Paper - II,2026_Optional_Political_Science_International_Relations_P2.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-POLITICAL-SCIENCE-INTERNATIONAL-RELATIONS-PAPER_II-1.pdf,yes,2184278
+2026,optional,Psychology Paper - I,2026_Optional_Psychology_P1.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-PSYCHOLOGY-PAPER_I-1.pdf,yes,2290818
+2026,optional,Psychology Paper - II,2026_Optional_Psychology_P2.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-PSYCHOLOGY-PAPER_II-1.pdf,yes,2163162
+2026,optional,Public Administration Paper - I,2026_Optional_Public_Administration_P1.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-PUBLIC-ADMINISTRATION-PAPER_I-1.pdf,yes,3295065
+2026,optional,Public Administration Paper - II,2026_Optional_Public_Administration_P2.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-PUBLIC-ADMINISTRATION-PAPER_II-1.pdf,yes,2308190
+2026,optional,Sociology Paper - I,2026_Optional_Sociology_P1.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-SOCIOLOGY-PAPER_I-1.pdf,yes,2227666
+2026,optional,Sociology Paper - II,2026_Optional_Sociology_P2.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-SOCIOLOGY-PAPER_II-1.pdf,yes,2396401
+2026,optional,Statistics Paper - I,2026_Optional_Statistics_P1.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-STATISTICS-PAPER_I-1.pdf,yes,5783940
+2026,optional,Statistics Paper - II,2026_Optional_Statistics_P2.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-STATISTICS-PAPER_II-1.pdf,yes,6033520
+2026,optional,Zoology Paper - I,2026_Optional_Zoology_P1.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-ZOOLOGY-PAPER_I-1.pdf,yes,2045552
+2026,optional,Zoology Paper - II,2026_Optional_Zoology_P2.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Optional-ZOOLOGY-PAPER_II-1.pdf,yes,1749165
+2026,optional,Assamese Literature Paper - I,2026_Optional_Assamese_Literature_P1.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Lit-ASSAMESE-PAPER_I-1.pdf,yes,1135101
+2026,optional,Assamese Literature Paper - II,2026_Optional_Assamese_Literature_P2.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Lit-ASSAMESE-PAPER_II-1.pdf,yes,1079333
+2026,optional,Bengali Literature Paper - I,2026_Optional_Bengali_Literature_P1.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Lit-BENGALI-PAPER_I.pdf,yes,975841
+2026,optional,Bengali Literature Paper - II,2026_Optional_Bengali_Literature_P2.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Lit-BENGALI-PAPER_II.pdf,yes,1242811
+2026,optional,English Literature Paper - I,2026_Optional_English_Literature_P1.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Lit-ENGLISH-LITERATURE-PAPER_I.pdf,yes,1500360
+2026,optional,English Literature Paper - II,2026_Optional_English_Literature_P2.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Lit-ENGLISH-LITERATURE-PAPER_II.pdf,yes,1579114
+2026,optional,Gujarati Literature Paper - I,2026_Optional_Gujarati_Literature_P1.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Lit-GUJARATI-PAPER_I.pdf,yes,1378833
+2026,optional,Gujarati Literature Paper - II,2026_Optional_Gujarati_Literature_P2.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Lit-GUJARATI-PAPER_II.pdf,yes,1286934
+2026,optional,Hindi Literature Paper - I,2026_Optional_Hindi_Literature_P1.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Lit-HINDI-LITERATURE-PAPER_I.pdf,yes,1070822
+2026,optional,Hindi Literature Paper - II,2026_Optional_Hindi_Literature_P2.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Lit-HINDI-LITERATURE-PAPER_II.pdf,yes,1820674
+2026,optional,Kannada Literature Paper - I,2026_Optional_Kannada_Literature_P1.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Lit-KANNADA-PAPER_I.pdf,yes,1456439
+2026,optional,Kannada Literature Paper - II,2026_Optional_Kannada_Literature_P2.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Lit-KANNADA-PAPER_II.pdf,yes,1689866
+2026,optional,Maithili Literature Paper - I,2026_Optional_Maithili_Literature_P1.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Lit-MAITHILI-PAPER_I.pdf,yes,1225329
+2026,optional,Maithili Literature Paper - II,2026_Optional_Maithili_Literature_P2.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Lit-MAITHILI-PAPER_II.pdf,yes,1442123
+2026,optional,Malayalam Literature Paper - I,2026_Optional_Malayalam_Literature_P1.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Lit-MALAYALAM-PAPER_I.pdf,yes,2607453
+2026,optional,Malayalam Literature Paper - II,2026_Optional_Malayalam_Literature_P2.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Lit-MALAYALAM-PAPER_II.pdf,yes,3221501
+2026,optional,Manipuri Literature Paper - I,2026_Optional_Manipuri_Literature_P1.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Lit-MANIPURI-PAPER_I.pdf,yes,1124863
+2026,optional,Manipuri Literature Paper - II,2026_Optional_Manipuri_Literature_P2.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Lit-MANIPURI-PAPER_II.pdf,yes,1143384
+2026,optional,Marathi Literature Paper - I,2026_Optional_Marathi_Literature_P1.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Lit-MARATHI-PAPER_I.pdf,yes,1212214
+2026,optional,Marathi Literature Paper - II,2026_Optional_Marathi_Literature_P2.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Lit-MARATHI-PAPER_II.pdf,yes,1354960
+2026,optional,Punjabi Literature Paper - I,2026_Optional_Punjabi_Literature_P1.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Lit-PUNJABI-PAPER_I.pdf,yes,2866507
+2026,optional,Punjabi Literature Paper - II,2026_Optional_Punjabi_Literature_P2.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Lit-PUNJABI-PAPER_II.pdf,yes,3093075
+2026,optional,Sanskrit Literature Paper - I,2026_Optional_Sanskrit_Literature_P1.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Lit-SANSKRIT-PAPER_I.pdf,yes,3559597
+2026,optional,Sanskrit Literature Paper - II,2026_Optional_Sanskrit_Literature_P2.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Lit-SANSKRIT-PAPER_II.pdf,yes,1441221
+2026,optional,Sindhi Literature (Devanagari) Paper - I,2026_Optional_Sindhi_Devanagari_Literature_P1.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Lit-SINDHI-DEVANAGARI-LITERATURE-PAPER_I.pdf,yes,1266492
+2026,optional,Sindhi Literature (Devanagari) Paper - II,2026_Optional_Sindhi_Devanagari_Literature_P2.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Lit-SINDHI-DEVANAGARI-LITERATURE-PAPER_II.pdf,yes,1599195
+2026,optional,Tamil Literature Paper - I,2026_Optional_Tamil_Literature_P1.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Lit-TAMIL-LITERATURE-PAPER_I.pdf,yes,1563553
+2026,optional,Tamil Literature Paper - II,2026_Optional_Tamil_Literature_P2.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Lit-TAMIL-LITERATURE-PAPER_II.pdf,yes,2761934
+2026,optional,Telugu Literature Paper - I,2026_Optional_Telugu_Literature_P1.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Lit-TELUGU-LITERATURE-PAPER_I.pdf,yes,1374523
+2026,optional,Telugu Literature Paper - II,2026_Optional_Telugu_Literature_P2.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Lit-TELUGU-LITERATURE-PAPER_II.pdf,yes,2579315
+2026,optional,Urdu Literature Paper - I,2026_Optional_Urdu_Literature_P1.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Lit-URDU-LITERATURE-PAPER_I.pdf,yes,1371971
+2026,optional,Urdu Literature Paper - II,2026_Optional_Urdu_Literature_P2.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Lit-URDU-LITERATURE-PAPER_II.pdf,yes,2336620
+2026,compulsory_language,Assamese (Compulsory),2026_Compulsory_Assamese.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Compulsory-ASSAMESE.pdf,yes,4115531
+2026,compulsory_language,Bengali (Compulsory),2026_Compulsory_Bengali.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Compulsory-BENGALI.pdf,yes,3857068
+2026,compulsory_language,Bodo (Compulsory),2026_Compulsory_Bodo.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Compulsory-BODO.pdf,yes,3289023
+2026,compulsory_language,English (Compulsory),2026_Compulsory_English.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Compulsory-ENGLISH.pdf,yes,5808660
+2026,compulsory_language,Gujarati (Compulsory),2026_Compulsory_Gujarati.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Compulsory-GUJARATI.pdf,yes,3556322
+2026,compulsory_language,Hindi (Compulsory),2026_Compulsory_Hindi.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Compulsory-HINDI.pdf,yes,4159182
+2026,compulsory_language,Kannada (Compulsory),2026_Compulsory_Kannada.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Compulsory-KANNADA.pdf,yes,5176412
+2026,compulsory_language,Maithili (Compulsory),2026_Compulsory_Maithili.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Compulsory-MAITHILI.pdf,yes,3081741
+2026,compulsory_language,Malayalam (Compulsory),2026_Compulsory_Malayalam.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Compulsory-MALAYALAM.pdf,yes,5590057
+2026,compulsory_language,Marathi (Compulsory),2026_Compulsory_Marathi.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Compulsory-MARATHI.pdf,yes,2935388
+2026,compulsory_language,Nepali (Compulsory),2026_Compulsory_Nepali.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Compulsory-NEPALI.pdf,yes,3296506
+2026,compulsory_language,ODIA (Compulsory),2026_Compulsory_Odia.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Compulsory-ODIA.pdf,yes,3831508
+2026,compulsory_language,Punjabi (Compulsory),2026_Compulsory_Punjabi.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Compulsory-PUNJABI.pdf,yes,3799944
+2026,compulsory_language,Sanskrit (Compulsory),2026_Compulsory_Sanskrit.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Compulsory-SANSKRIT.pdf,yes,3276813
+2026,compulsory_language,Tamil (Compulsory),2026_Compulsory_Tamil.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Compulsory-TAMIL.pdf,yes,6548876
+2026,compulsory_language,Telugu (Compulsory),2026_Compulsory_Telugu.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Compulsory-TELUGU.pdf,yes,3923584
+2026,compulsory_language,Urdu (Compulsory),2026_Compulsory_Urdu.pdf,https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-Compulsory-URDU.pdf,yes,2640795

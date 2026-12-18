@@ -1,0 +1,498 @@
+{
+ "exam": "mains",
+ "paper": "GS4",
+ "set": "B",
+ "order": 51,
+ "title": "Mains 2027 · GS IV Ethics · Set B",
+ "description": "Complementary predicted GS Paper IV: different thinkers, concepts and case types from Set A, in the exact 2026 format, with outlines.",
+ "code": "PREDICTED SET B · CSE (M) 2027 · GS PAPER IV",
+ "paper_title": "General Studies (Paper-IV)",
+ "subtitle": "Civil Services (Main) Examination, 2027 · Predicted · Ethics, Integrity and Aptitude",
+ "time": "Three Hours",
+ "max_marks": 250,
+ "instructions": [
+  "There are TWELVE questions divided in two Sections and printed both in HINDI and in ENGLISH.",
+  "All questions are compulsory.",
+  "The number of marks carried by a question/part is indicated against it.",
+  "Answers must be written in the medium authorized in the Admission Certificate which must be stated clearly on the cover of this Question-cum-Answer (QCA) Booklet in the space provided. No marks will be given for answers written in a medium other than the authorized one.",
+  "Keep the word limit indicated in the questions in mind.",
+  "Any page or portion of the page left blank in the Question-cum-Answer Booklet must be clearly struck off."
+ ],
+ "sections": [
+  {
+   "name": "SECTION A",
+   "note": "",
+   "questions": [
+    {
+     "no": 1,
+     "text": "",
+     "subparts": [
+      {
+       "label": "(a)",
+       "text": "A Sub-Divisional Magistrate finds that a realistic AI-generated video showing him accepting a bribe has gone viral two days before a by-election in his sub-division. His colleagues advise him to get the persons who shared it arrested immediately. Discuss the ethically appropriate response for the officer.",
+       "marks": 10,
+       "words": 150,
+       "topic": "Deepfakes: truth, restraint and the officer’s response",
+       "confidence": "high",
+       "why": "Synthetic media is the next step after social-media items (2023 Q12, 2025 Q1(a)) and AI items (2024, 2026). The IT Rules amendment on synthetically generated information (notified 10 Feb 2026) requires labelling and faster takedowns. The item is written as a 2026-style mini-case.",
+       "related_pyq": [
+        "2025 Q1(a): Ethical dilemmas of social media",
+        "2023 Q12(b): Pros and cons of using social media to counter fake propaganda",
+        "2026 Q1(a): AI-generated report — accountability and integrity"
+       ],
+       "answer_outline": "**Issues:**\n- Reputation and truth vs free speech.\n- Risk of misusing power for personal vindication.\n- Electoral integrity: the officer is also an election functionary and must be seen to be neutral.\n\n**Inappropriate responses:**\n- Mass arrests of people who forwarded the video (disproportionate, chilling, looks vindictive).\n- A counter-attack on his own social media.\n\n**Appropriate response:**\n- Inform his superiors and the Election Commission machinery; recuse himself from any decision connected to the complaint.\n- File a complaint through proper channels so that police and cyber-cell experts handle it; act against the creator, not ordinary forwarders.\n- Request platform takedown and labelling under the IT Rules (three-hour window).\n- Issue an official, factual clarification through the district's information office and welcome a forensic examination.\n- Stay calm (EI) and continue with duty.\n\n**Values:** objectivity, restraint, transparency, faith in due process.\n\n**Conclude:** the best answer to a lie is verified truth delivered without vengeance."
+      },
+      {
+       "label": "(b)",
+       "text": "To meet account-opening targets, the manager of a public sector bank branch relaxes 'know your customer' checks. Months later, several of these accounts are found to have been used as 'mule accounts' in cyber-fraud. Discuss the ethical responsibility of the manager and of the organisation.",
+       "marks": 10,
+       "words": 150,
+       "topic": "Target culture, due diligence and complicity",
+       "confidence": "medium",
+       "why": "In Dec 2025 the Supreme Court gave the CBI a free hand to probe bank staff who opened mule accounts in 'digital arrest' and cyber-fraud cases. Bank cases recur (2023 Q7, dormant account). 'Utilisation of public funds' and 'work culture' are Probity syllabus lines.",
+       "related_pyq": [
+        "2023 Q7: Bank manager releases money from a dormant account",
+        "2025 Q10: Splitting expenditure to avoid sanction",
+        "2025 Q6(a): Value-based and compliance-based work culture"
+       ],
+       "answer_outline": "**Individual responsibility:**\n- Negligence, not just a procedural lapse: foreseeable harm to fraud victims.\n- Breach of fiduciary duty and of the law (KYC under PMLA).\n- 'I was only meeting targets' is no defence: moral agency cannot be outsourced to metrics.\n\n**Organisational responsibility:**\n- Perverse incentives, with targets set without integrity metrics.\n- Pressure from the top that normalises shortcuts (organisational silence).\n- Weak audit.\n\n**Ethical lens:**\n- Consequentialist: victims lost their savings.\n- Deontological: honesty and duty.\n- Virtue: prudence.\n\n**Remedies:**\n- Accountability in proportion to intent.\n- Balanced scorecards that include quality and compliance.\n- Protected reporting of target pressure.\n- AI-based anomaly detection; staff training; restitution to victims where possible.\n\n**Conclude:** an institution gets the behaviour it rewards. Targets must serve purpose, not replace it."
+      }
+     ],
+     "topic": "GS4 · (a) Deepfakes: truth, restraint and the officer’s response | (b) Target culture, due diligence and complicity",
+     "confidence": "medium",
+     "why": "**(a)** (high) Synthetic media is the next step after social-media items (2023 Q12, 2025 Q1(a)) and AI items (2024, 2026). The IT Rules amendment on synthetically generated information (notified 10 Feb 2026) requires labelling and faster takedowns. The item is written as a 2026-style mini-case.\n\n**(b)** (medium) In Dec 2025 the Supreme Court gave the CBI a free hand to probe bank staff who opened mule accounts in 'digital arrest' and cyber-fraud cases. Bank cases recur (2023 Q7, dormant account). 'Utilisation of public funds' and 'work culture' are Probity syllabus lines.",
+     "related_pyq": [
+      "(a) 2025 Q1(a): Ethical dilemmas of social media",
+      "(a) 2023 Q12(b): Pros and cons of using social media to counter fake propaganda",
+      "(a) 2026 Q1(a): AI-generated report — accountability and integrity",
+      "(b) 2023 Q7: Bank manager releases money from a dormant account",
+      "(b) 2025 Q10: Splitting expenditure to avoid sanction",
+      "(b) 2025 Q6(a): Value-based and compliance-based work culture"
+     ],
+     "answer_outline": "#### (a) Deepfakes: truth, restraint and the officer’s response\n\n**Issues:**\n- Reputation and truth vs free speech.\n- Risk of misusing power for personal vindication.\n- Electoral integrity: the officer is also an election functionary and must be seen to be neutral.\n\n**Inappropriate responses:**\n- Mass arrests of people who forwarded the video (disproportionate, chilling, looks vindictive).\n- A counter-attack on his own social media.\n\n**Appropriate response:**\n- Inform his superiors and the Election Commission machinery; recuse himself from any decision connected to the complaint.\n- File a complaint through proper channels so that police and cyber-cell experts handle it; act against the creator, not ordinary forwarders.\n- Request platform takedown and labelling under the IT Rules (three-hour window).\n- Issue an official, factual clarification through the district's information office and welcome a forensic examination.\n- Stay calm (EI) and continue with duty.\n\n**Values:** objectivity, restraint, transparency, faith in due process.\n\n**Conclude:** the best answer to a lie is verified truth delivered without vengeance.\n\n#### (b) Target culture, due diligence and complicity\n\n**Individual responsibility:**\n- Negligence, not just a procedural lapse: foreseeable harm to fraud victims.\n- Breach of fiduciary duty and of the law (KYC under PMLA).\n- 'I was only meeting targets' is no defence: moral agency cannot be outsourced to metrics.\n\n**Organisational responsibility:**\n- Perverse incentives, with targets set without integrity metrics.\n- Pressure from the top that normalises shortcuts (organisational silence).\n- Weak audit.\n\n**Ethical lens:**\n- Consequentialist: victims lost their savings.\n- Deontological: honesty and duty.\n- Virtue: prudence.\n\n**Remedies:**\n- Accountability in proportion to intent.\n- Balanced scorecards that include quality and compliance.\n- Protected reporting of target pressure.\n- AI-based anomaly detection; staff training; restitution to victims where possible.\n\n**Conclude:** an institution gets the behaviour it rewards. Targets must serve purpose, not replace it."
+    },
+    {
+     "no": 2,
+     "text": "",
+     "subparts": [
+      {
+       "label": "(a)",
+       "text": "Economic sanctions are often justified as a non-violent alternative to war, yet they frequently hurt ordinary citizens more than the regimes they target. Examine the ethics of using sanctions and trade coercion as instruments of foreign policy.",
+       "marks": 10,
+       "words": 150,
+       "topic": "Ethics in IR: sanctions and economic coercion",
+       "confidence": "medium",
+       "why": "An IR ethics item appears every year (2020–26). In 2025–26 tariffs and sanctions were used as tools of coercion: US tariffs linked to Russian oil, sanctions over Iran, and the 2026 Gulf war (CA digest H1, I1). UPSC framed IR ethics generally in 2026 Q5(b).",
+       "related_pyq": [
+        "2026 Q5(b): Ethical considerations subjugated to strategic interests",
+        "2023 Q1(b): Ethics in contemporary international aid",
+        "2021 Q5(a): Refugees should not be turned back"
+       ],
+       "answer_outline": "**For sanctions:**\n- Coercion without bloodshed.\n- Signals norms (against apartheid South Africa).\n- Collective action through the UN.\n\n**Against:**\n- Collective punishment: shortages of medicine and food (Iraq in the 1990s, Venezuela, Iran).\n- Regimes adapt while citizens suffer.\n- Unilateral sanctions bypass international law.\n- Selective use reveals power politics, not principle.\n- Third countries are hurt (India's energy security).\n\n**Ethical tests:** just cause, legitimate authority (UN vs unilateral), proportionality, humanitarian exemptions, a reasonable prospect of success, a clear exit path. These are the just-war principles applied to economics.\n\n**India's position:** recognises UN sanctions, not unilateral ones; strategic autonomy; humanitarian aid continued.\n\n**Conclude:** sanctions are ethical only when they are targeted, exempt humanitarian needs and aim at dialogue, not humiliation."
+      },
+      {
+       "label": "(b)",
+       "text": "\"Climate change is a problem caused by the rich but suffered by the poor.\" In the light of this statement, discuss the ethical principles of climate justice and their implications for public policy in India.",
+       "marks": 10,
+       "words": 150,
+       "topic": "Environmental ethics: climate justice, intergenerational equity",
+       "confidence": "medium",
+       "why": "Environmental ethics appeared in 2024 Q2(b) (greed and climate), 2024 Q7 (AI emissions), 2025 Q2(b) and Q8, and 2026 Q1(b). COP30 in Belém (Nov 2025) created a Just Transition Mechanism, and India communicated NDC 3.0 in 2026. A statement in quotation marks plus 'discuss' is a common opening.",
+       "related_pyq": [
+        "2024 Q2(b): Global warming as outcome of human greed",
+        "2025 Q8: Deforestation for housing the homeless",
+        "2022 Q6(b): CSR and corporate onslaught on climate"
+       ],
+       "answer_outline": "**Principles:**\n- Polluter pays.\n- Common but differentiated responsibilities and respective capabilities (CBDR-RC).\n- Intergenerational equity: the future as a stakeholder.\n- Distributive justice: carbon space, finance and technology.\n- Procedural justice: voice for affected communities.\n- Just transition.\n\n**Global:** historical emissions of the North; finance promises unmet; loss-and-damage fund.\n\n**Domestic implications for India:**\n- The poor are the most exposed: heatwaves, floods, farmers.\n- Just transition for coal-belt workers.\n- Climate-proofing welfare: heat action plans, crop insurance.\n- Avoid regressive measures: fuel taxes without compensation.\n- Mission LiFE: responsibility for the consumption of the affluent.\n- Fair allocation of green costs (CBAM's impact on MSMEs).\n\n**Conclude:** climate policy is ethics policy. Protect those who did least to cause the crisis."
+      }
+     ],
+     "topic": "GS4 · (a) Ethics in IR: sanctions and economic coercion | (b) Environmental ethics: climate justice, intergenerational equity",
+     "confidence": "medium",
+     "why": "**(a)** (medium) An IR ethics item appears every year (2020–26). In 2025–26 tariffs and sanctions were used as tools of coercion: US tariffs linked to Russian oil, sanctions over Iran, and the 2026 Gulf war (CA digest H1, I1). UPSC framed IR ethics generally in 2026 Q5(b).\n\n**(b)** (medium) Environmental ethics appeared in 2024 Q2(b) (greed and climate), 2024 Q7 (AI emissions), 2025 Q2(b) and Q8, and 2026 Q1(b). COP30 in Belém (Nov 2025) created a Just Transition Mechanism, and India communicated NDC 3.0 in 2026. A statement in quotation marks plus 'discuss' is a common opening.",
+     "related_pyq": [
+      "(a) 2026 Q5(b): Ethical considerations subjugated to strategic interests",
+      "(a) 2023 Q1(b): Ethics in contemporary international aid",
+      "(a) 2021 Q5(a): Refugees should not be turned back",
+      "(b) 2024 Q2(b): Global warming as outcome of human greed",
+      "(b) 2025 Q8: Deforestation for housing the homeless",
+      "(b) 2022 Q6(b): CSR and corporate onslaught on climate"
+     ],
+     "answer_outline": "#### (a) Ethics in IR: sanctions and economic coercion\n\n**For sanctions:**\n- Coercion without bloodshed.\n- Signals norms (against apartheid South Africa).\n- Collective action through the UN.\n\n**Against:**\n- Collective punishment: shortages of medicine and food (Iraq in the 1990s, Venezuela, Iran).\n- Regimes adapt while citizens suffer.\n- Unilateral sanctions bypass international law.\n- Selective use reveals power politics, not principle.\n- Third countries are hurt (India's energy security).\n\n**Ethical tests:** just cause, legitimate authority (UN vs unilateral), proportionality, humanitarian exemptions, a reasonable prospect of success, a clear exit path. These are the just-war principles applied to economics.\n\n**India's position:** recognises UN sanctions, not unilateral ones; strategic autonomy; humanitarian aid continued.\n\n**Conclude:** sanctions are ethical only when they are targeted, exempt humanitarian needs and aim at dialogue, not humiliation.\n\n#### (b) Environmental ethics: climate justice, intergenerational equity\n\n**Principles:**\n- Polluter pays.\n- Common but differentiated responsibilities and respective capabilities (CBDR-RC).\n- Intergenerational equity: the future as a stakeholder.\n- Distributive justice: carbon space, finance and technology.\n- Procedural justice: voice for affected communities.\n- Just transition.\n\n**Global:** historical emissions of the North; finance promises unmet; loss-and-damage fund.\n\n**Domestic implications for India:**\n- The poor are the most exposed: heatwaves, floods, farmers.\n- Just transition for coal-belt workers.\n- Climate-proofing welfare: heat action plans, crop insurance.\n- Avoid regressive measures: fuel taxes without compensation.\n- Mission LiFE: responsibility for the consumption of the affluent.\n- Fair allocation of green costs (CBAM's impact on MSMEs).\n\n**Conclude:** climate policy is ethics policy. Protect those who did least to cause the crisis."
+    },
+    {
+     "no": 3,
+     "text": "",
+     "subparts": [
+      {
+       "label": "(a)",
+       "text": "Mahatma Gandhi offered a talisman: \"Recall the face of the poorest and the weakest man whom you may have seen, and ask yourself, if the step you contemplate is going to be of any use to him.\" How can this talisman guide a civil servant in policy-making and implementation?",
+       "marks": 10,
+       "words": 150,
+       "topic": "Thinker (Indian): Gandhi — talisman, Antyodaya",
+       "confidence": "medium",
+       "why": "Gandhi has been asked 4 times (2019, 2020, 2023) and his trusteeship concept in 2026, in the applied format ('In what ways can an Indian Administrative Officer apply…'). The talisman is the most applicable Gandhian idea for administration and has not yet been asked.",
+       "related_pyq": [
+        "2026 Q3(b): Applying Gandhi’s notion of trusteeship in governance",
+        "2023 Q3(a): Gandhi — simplest acts of kindness",
+        "2020 Q6(b): Gandhi — lose yourself in service"
+       ],
+       "answer_outline": "**Meaning:** a test for decisions centred on the most vulnerable person (Antyodaya), a moral compass for moments of doubt.\n\n**Policy-making:**\n- Social impact assessment; consultation with the poor.\n- Design for exclusion errors (offline options in Aadhaar-linked schemes).\n- Budget priorities.\n\n**Implementation:**\n- Grievance hearings in villages.\n- Simplify forms; local language.\n- Prioritise the last mile: aspirational districts, tribal hamlets.\n- Use discretion in favour of the needy within the rules.\n\n**Examples:**\n- Doorstep ration delivery for the elderly.\n- Camps to restore wrongly deleted beneficiaries.\n- Disaster relief reaching the margins first.\n\n**Limits:** this is not populism. Fiscal prudence and the long term still matter, and the talisman complements rather than replaces analysis.\n\n**Conclude:** the talisman turns compassion into a decision rule."
+      },
+      {
+       "label": "(b)",
+       "text": "Rabindranath Tagore wrote, \"Patriotism cannot be our final spiritual shelter; my refuge is humanity.\" What ethical implications does this have for a civil servant who serves the nation in an interconnected world?",
+       "marks": 10,
+       "words": 150,
+       "topic": "Thinker (Indian): Tagore — humanism over narrow nationalism",
+       "confidence": "medium",
+       "why": "Tagore has not yet been asked by name, and Indian thinkers dominate the block (20 of 28). The 2026 Shakespeare item asked 'What ethical implications does this have in governance?', which is this format. Wars, refugees and border cases (2025 Q12, 2026 Q11–12) make the humanism-vs-nation tension topical.",
+       "related_pyq": [
+        "2026 Q3(c): Shakespeare — ethical implications in governance",
+        "2025 Q12: Refugees and soldiers at the border",
+        "2021 Q5(a): Refugees and non-refoulement"
+       ],
+       "answer_outline": "**Context:** Tagore's critique of aggressive nationalism (letter of 1908, *Nationalism*, 1917). Love of country should not override universal human values.\n\n**Implications:**\n- National interest pursued within ethical limits (no cruelty to foreigners, refugees or minorities).\n- Humanitarian conduct in disasters and evacuations without discrimination.\n- Inclusive nationalism at home: no 'othering' of communities.\n- Vasudhaiva Kutumbakam in diplomacy.\n- Global public goods: climate, pandemics.\n\n**Tension:** an officer's legal duty is to the state, so humanity guides how that duty is done (proportionality, dignity), not whether it is done.\n\n**Examples:**\n- Operation Ganga evacuating foreign students.\n- Vaccine Maitri.\n- Humane treatment of migrants at the border.\n\n**Conclude:** the patriot who serves humanity serves the nation best."
+      },
+      {
+       "label": "(c)",
+       "text": "John Stuart Mill argued that \"the only purpose for which power can be rightfully exercised over any member of a civilized community, against his will, is to prevent harm to others.\" Examine the relevance of this principle when the State regulates personal choices such as online gaming, diet or lifestyle.",
+       "marks": 10,
+       "words": 150,
+       "topic": "Thinker (Western): Mill — harm principle vs paternalism",
+       "confidence": "low",
+       "why": "There is one Western thinker each year and none repeats. Paternalism was asked in 2026 Q4(a), and State paternalism has been in the news: the online real-money gaming ban (2025) and the Supreme Court's July 2026 ruling that states can ban online games with stakes. This tests the liberty vs welfare tension in the applied style.",
+       "related_pyq": [
+        "2026 Q4(a): Paternalism and beneficence",
+        "2024 Q3(c): Kant — law vs ethics",
+        "2020 Q5(b): Internet expansion vs traditional values"
+       ],
+       "answer_outline": "**Explain:** Mill's harm principle says liberty is the default; the state may restrict it only to prevent harm to others, not to make people 'better' (anti-paternalism). Self-regarding vs other-regarding conduct.\n\n**Applications:**\n- *Online gaming with stakes:* addiction, debt and suicide affect families, so harm to others plus market manipulation can justify regulation. A total ban may be paternalistic, while targeted regulation (age limits, deposit caps, transparency) may be enough.\n- *Diet and lifestyle:* information and nudges (labelling, sugar taxes) respect autonomy better than bans.\n- *Helmets and seat belts:* soft paternalism justified by social costs.\n\n**Critiques:**\n- Limits of autonomy: addiction, minors, information asymmetry.\n- Indian communitarian values.\n- The Directive Principles (Art 47).\n\n**Balance:** least-restrictive means, evidence, proportionality.\n\n**Conclude:** the state should protect people from harm, not from their own freedom, except where freedom itself is compromised."
+      }
+     ],
+     "topic": "GS4 · (a) Thinker (Indian): Gandhi — talisman, Antyodaya | (b) Thinker (Indian): Tagore — humanism over narrow nationalism | (c) Thinker (Western): Mill — harm principle vs paternalism",
+     "confidence": "medium",
+     "why": "**(a)** (medium) Gandhi has been asked 4 times (2019, 2020, 2023) and his trusteeship concept in 2026, in the applied format ('In what ways can an Indian Administrative Officer apply…'). The talisman is the most applicable Gandhian idea for administration and has not yet been asked.\n\n**(b)** (medium) Tagore has not yet been asked by name, and Indian thinkers dominate the block (20 of 28). The 2026 Shakespeare item asked 'What ethical implications does this have in governance?', which is this format. Wars, refugees and border cases (2025 Q12, 2026 Q11–12) make the humanism-vs-nation tension topical.\n\n**(c)** (low) There is one Western thinker each year and none repeats. Paternalism was asked in 2026 Q4(a), and State paternalism has been in the news: the online real-money gaming ban (2025) and the Supreme Court's July 2026 ruling that states can ban online games with stakes. This tests the liberty vs welfare tension in the applied style.",
+     "related_pyq": [
+      "(a) 2026 Q3(b): Applying Gandhi’s notion of trusteeship in governance",
+      "(a) 2023 Q3(a): Gandhi — simplest acts of kindness",
+      "(a) 2020 Q6(b): Gandhi — lose yourself in service",
+      "(b) 2026 Q3(c): Shakespeare — ethical implications in governance",
+      "(b) 2025 Q12: Refugees and soldiers at the border",
+      "(b) 2021 Q5(a): Refugees and non-refoulement",
+      "(c) 2026 Q4(a): Paternalism and beneficence",
+      "(c) 2024 Q3(c): Kant — law vs ethics",
+      "(c) 2020 Q5(b): Internet expansion vs traditional values"
+     ],
+     "answer_outline": "#### (a) Thinker (Indian): Gandhi — talisman, Antyodaya\n\n**Meaning:** a test for decisions centred on the most vulnerable person (Antyodaya), a moral compass for moments of doubt.\n\n**Policy-making:**\n- Social impact assessment; consultation with the poor.\n- Design for exclusion errors (offline options in Aadhaar-linked schemes).\n- Budget priorities.\n\n**Implementation:**\n- Grievance hearings in villages.\n- Simplify forms; local language.\n- Prioritise the last mile: aspirational districts, tribal hamlets.\n- Use discretion in favour of the needy within the rules.\n\n**Examples:**\n- Doorstep ration delivery for the elderly.\n- Camps to restore wrongly deleted beneficiaries.\n- Disaster relief reaching the margins first.\n\n**Limits:** this is not populism. Fiscal prudence and the long term still matter, and the talisman complements rather than replaces analysis.\n\n**Conclude:** the talisman turns compassion into a decision rule.\n\n#### (b) Thinker (Indian): Tagore — humanism over narrow nationalism\n\n**Context:** Tagore's critique of aggressive nationalism (letter of 1908, *Nationalism*, 1917). Love of country should not override universal human values.\n\n**Implications:**\n- National interest pursued within ethical limits (no cruelty to foreigners, refugees or minorities).\n- Humanitarian conduct in disasters and evacuations without discrimination.\n- Inclusive nationalism at home: no 'othering' of communities.\n- Vasudhaiva Kutumbakam in diplomacy.\n- Global public goods: climate, pandemics.\n\n**Tension:** an officer's legal duty is to the state, so humanity guides how that duty is done (proportionality, dignity), not whether it is done.\n\n**Examples:**\n- Operation Ganga evacuating foreign students.\n- Vaccine Maitri.\n- Humane treatment of migrants at the border.\n\n**Conclude:** the patriot who serves humanity serves the nation best.\n\n#### (c) Thinker (Western): Mill — harm principle vs paternalism\n\n**Explain:** Mill's harm principle says liberty is the default; the state may restrict it only to prevent harm to others, not to make people 'better' (anti-paternalism). Self-regarding vs other-regarding conduct.\n\n**Applications:**\n- *Online gaming with stakes:* addiction, debt and suicide affect families, so harm to others plus market manipulation can justify regulation. A total ban may be paternalistic, while targeted regulation (age limits, deposit caps, transparency) may be enough.\n- *Diet and lifestyle:* information and nudges (labelling, sugar taxes) respect autonomy better than bans.\n- *Helmets and seat belts:* soft paternalism justified by social costs.\n\n**Critiques:**\n- Limits of autonomy: addiction, minors, information asymmetry.\n- Indian communitarian values.\n- The Directive Principles (Art 47).\n\n**Balance:** least-restrictive means, evidence, proportionality.\n\n**Conclude:** the state should protect people from harm, not from their own freedom, except where freedom itself is compromised."
+    },
+    {
+     "no": 4,
+     "text": "",
+     "subparts": [
+      {
+       "label": "(a)",
+       "text": "Dr. B. R. Ambedkar warned that \"however good a Constitution may be, it is sure to turn out bad because those who are called to work it, happen to be a bad lot.\" Discuss the significance of this statement for the character and conduct of civil servants.",
+       "marks": 10,
+       "words": 150,
+       "topic": "Ambedkar: character of those who work institutions",
+       "confidence": "low",
+       "why": "Ambedkar was asked in 2026 Q3(a), and constitutional morality in 2019 and 2025. This famous line from his speech of 25 Nov 1949 puts the focus on the people who run institutions, which is core civil-service ethics. It is placed outside Q3 so that the thinkers block in this set covers other names.",
+       "related_pyq": [
+        "2026 Q3(a): Ambedkar on civil disobedience",
+        "2025 Q1(b): Constitutional morality for public servants",
+        "2019 Q3(a): Constitutional morality — how to uphold it"
+       ],
+       "answer_outline": "**Context:** Constituent Assembly, 25 Nov 1949. The second half reads: 'however bad a Constitution may be, it may turn out to be good if those who are called to work it, happen to be a good lot.'\n\n**Significance:** institutions are only as good as the people in them. Rules cannot anticipate everything, so discretion needs character.\n\n**For civil servants:**\n- Integrity, impartiality and constitutional morality.\n- Courage to uphold rights against majoritarian or political pressure.\n- Empathy for the marginalised: Ambedkar's concern for social democracy.\n\n**Examples:**\n- The same RTI or MGNREGA law works well in one district and fails in another depending on its officers.\n- Upright officers protecting minorities during riots.\n\n**Building character:** recruitment that tests ethics (GS4 itself), Mission Karmayogi, codes of ethics, role models, institutional protection for honest officers.\n\n**Conclude:** the Constitution's success is a daily responsibility of those who work it."
+      },
+      {
+       "label": "(b)",
+       "text": "What were the major teachings of Kabir? Explain their relevance in the contemporary world.",
+       "marks": 10,
+       "words": 150,
+       "topic": "Thinker teachings: Kabir",
+       "confidence": "low",
+       "why": "The 'teachings of an Indian religious or reform figure' slot rotates: Buddha 2020, Guru Nanak 2023, Mahavir 2025. Kabir is a strong next candidate (Basavanna is in Set A). The 2023 and 2025 wording was used verbatim.",
+       "related_pyq": [
+        "2025 Q4(b): Teachings of Mahavir",
+        "2023 Q6(a): Teachings of Guru Nanak",
+        "2020 Q3(a): Teachings of Buddha"
+       ],
+       "answer_outline": "**Context:** 15th-century Bhakti saint, nirguna devotion, dohas.\n\n**Teachings:**\n- One formless God, beyond Hindu-Muslim divisions: communal harmony.\n- Critique of ritualism, caste and hypocrisy.\n- Inner purity and self-examination: 'Bura jo dekhan main chala, bura na milya koi…' (I searched for evil and found none worse than myself).\n- Simplicity and honest labour (a weaver).\n- Humility and the guru's role.\n- Truth in speech.\n\n**Relevance:**\n- Interfaith harmony in polarised times.\n- Anti-caste ethics and dignity.\n- Self-introspection against blaming others (EI).\n- Simple living against consumerism (Mission LiFE).\n- Integrity over show for public servants.\n\n**Conclude:** Kabir's plain-spoken ethics remains a mirror for society and the state."
+      }
+     ],
+     "topic": "GS4 · (a) Ambedkar: character of those who work institutions | (b) Thinker teachings: Kabir",
+     "confidence": "low",
+     "why": "**(a)** (low) Ambedkar was asked in 2026 Q3(a), and constitutional morality in 2019 and 2025. This famous line from his speech of 25 Nov 1949 puts the focus on the people who run institutions, which is core civil-service ethics. It is placed outside Q3 so that the thinkers block in this set covers other names.\n\n**(b)** (low) The 'teachings of an Indian religious or reform figure' slot rotates: Buddha 2020, Guru Nanak 2023, Mahavir 2025. Kabir is a strong next candidate (Basavanna is in Set A). The 2023 and 2025 wording was used verbatim.",
+     "related_pyq": [
+      "(a) 2026 Q3(a): Ambedkar on civil disobedience",
+      "(a) 2025 Q1(b): Constitutional morality for public servants",
+      "(a) 2019 Q3(a): Constitutional morality — how to uphold it",
+      "(b) 2025 Q4(b): Teachings of Mahavir",
+      "(b) 2023 Q6(a): Teachings of Guru Nanak",
+      "(b) 2020 Q3(a): Teachings of Buddha"
+     ],
+     "answer_outline": "#### (a) Ambedkar: character of those who work institutions\n\n**Context:** Constituent Assembly, 25 Nov 1949. The second half reads: 'however bad a Constitution may be, it may turn out to be good if those who are called to work it, happen to be a good lot.'\n\n**Significance:** institutions are only as good as the people in them. Rules cannot anticipate everything, so discretion needs character.\n\n**For civil servants:**\n- Integrity, impartiality and constitutional morality.\n- Courage to uphold rights against majoritarian or political pressure.\n- Empathy for the marginalised: Ambedkar's concern for social democracy.\n\n**Examples:**\n- The same RTI or MGNREGA law works well in one district and fails in another depending on its officers.\n- Upright officers protecting minorities during riots.\n\n**Building character:** recruitment that tests ethics (GS4 itself), Mission Karmayogi, codes of ethics, role models, institutional protection for honest officers.\n\n**Conclude:** the Constitution's success is a daily responsibility of those who work it.\n\n#### (b) Thinker teachings: Kabir\n\n**Context:** 15th-century Bhakti saint, nirguna devotion, dohas.\n\n**Teachings:**\n- One formless God, beyond Hindu-Muslim divisions: communal harmony.\n- Critique of ritualism, caste and hypocrisy.\n- Inner purity and self-examination: 'Bura jo dekhan main chala, bura na milya koi…' (I searched for evil and found none worse than myself).\n- Simplicity and honest labour (a weaver).\n- Humility and the guru's role.\n- Truth in speech.\n\n**Relevance:**\n- Interfaith harmony in polarised times.\n- Anti-caste ethics and dignity.\n- Self-introspection against blaming others (EI).\n- Simple living against consumerism (Mission LiFE).\n- Integrity over show for public servants.\n\n**Conclude:** Kabir's plain-spoken ethics remains a mirror for society and the state."
+    },
+    {
+     "no": 5,
+     "text": "",
+     "subparts": [
+      {
+       "label": "(a)",
+       "text": "An influential organiser seeks permission for a celebration expected to draw over two lakh people to a stadium that can hold sixty thousand. Senior leaders want permission to be granted quickly. As the Superintendent of Police, how would you resolve this dilemma between public sentiment and public safety?",
+       "marks": 10,
+       "words": 150,
+       "topic": "Prudence, duty of care and saying no (crowd safety)",
+       "confidence": "medium",
+       "why": "Fatal crowd crushes in 2024–25 (Hathras July 2024, the Maha Kumbh Jan 2025, the Bengaluru stadium celebration June 2025, the Karur rally Sep 2025) raised questions of administrative accountability. 2026 introduced police mini-cases and cases (Q8, Q11). The prompt follows the 2026 'How should an administrator strike a balance…' style.",
+       "related_pyq": [
+        "2026 Q5(a): Balance between enforcement of rules and children’s rights",
+        "2024 Q9: SP facing tribal women protesters",
+        "2019 Q7: Rescue operations amid angry crowds"
+       ],
+       "answer_outline": "**Values:** duty of care and the right to life vs public sentiment and political pressure; prudence and moral courage; accountability.\n\n**Approach:**\n- Base the decision on evidence: crowd modelling, capacity, entry and exit points, a medical plan.\n- Do not give blanket permission.\n- Offer a conditional alternative: ticketed or limited entry, staggered timings, a larger open venue, live screens across the city, the organiser's liability and bond.\n- Put reasons in writing and brief superiors and the DM transparently.\n- If overruled, record dissent and still maximise safety measures.\n\n**Many hands:** the organiser, police, the venue and political leaders all share responsibility, so fix written responsibility in advance (Dennis Thompson's 'problem of many hands').\n\n**Communication:** explain to the public that safety is a form of respect for the celebration.\n\n**Conclude:** saying 'no' or 'not like this' is sometimes the most caring act of an administrator."
+      },
+      {
+       "label": "(b)",
+       "text": "Is political neutrality the same as moral neutrality? Discuss how a civil servant can remain non-partisan and yet not be indifferent to injustice.",
+       "marks": 10,
+       "words": 150,
+       "topic": "Political neutrality vs moral commitment",
+       "confidence": "medium",
+       "why": "Non-partisanship is a foundational value asked in 2021 Q5(b). The 2026 cases explicitly test a 'non-partisan image' (Q11(b)). 'Committed bureaucracy' and dissent are recurring debates, and UPSC likes conceptual distinctions (2023, 2026).",
+       "related_pyq": [
+        "2021 Q5(b): Impartiality and non-partisanship",
+        "2026 Q11(b): Option protecting non-partisan image without compromising ethics",
+        "2023 Q10(b): Politicisation of bureaucracy"
+       ],
+       "answer_outline": "**Distinguish:**\n- Political neutrality means no party preference: serving any elected government loyally, and giving fearless, frank advice.\n- Moral neutrality would mean indifference to right and wrong, which is a vice in public service.\n\n**Committed to what?** The Constitution and its values (justice, equality, fraternity), not a party: Indira-era 'committed bureaucracy' vs constitutional commitment.\n\n**Ways to be non-partisan yet not indifferent:**\n- Uphold the law impartially.\n- Record dissent on file.\n- Speak truth to power privately and professionally.\n- Use whistle-blower channels.\n- Protect the vulnerable within one's mandate.\n- Refuse illegal orders (with reasons).\n\n**Examples:**\n- Officers enforcing the model code equally against all parties.\n- An officer protecting a minority locality during a riot.\n\n**Pitfalls:** activism on social media, public criticism of policy (conduct rules), selective zeal.\n\n**Conclude:** neutral between parties, never neutral between justice and injustice."
+      }
+     ],
+     "topic": "GS4 · (a) Prudence, duty of care and saying no (crowd safety) | (b) Political neutrality vs moral commitment",
+     "confidence": "medium",
+     "why": "**(a)** (medium) Fatal crowd crushes in 2024–25 (Hathras July 2024, the Maha Kumbh Jan 2025, the Bengaluru stadium celebration June 2025, the Karur rally Sep 2025) raised questions of administrative accountability. 2026 introduced police mini-cases and cases (Q8, Q11). The prompt follows the 2026 'How should an administrator strike a balance…' style.\n\n**(b)** (medium) Non-partisanship is a foundational value asked in 2021 Q5(b). The 2026 cases explicitly test a 'non-partisan image' (Q11(b)). 'Committed bureaucracy' and dissent are recurring debates, and UPSC likes conceptual distinctions (2023, 2026).",
+     "related_pyq": [
+      "(a) 2026 Q5(a): Balance between enforcement of rules and children’s rights",
+      "(a) 2024 Q9: SP facing tribal women protesters",
+      "(a) 2019 Q7: Rescue operations amid angry crowds",
+      "(b) 2021 Q5(b): Impartiality and non-partisanship",
+      "(b) 2026 Q11(b): Option protecting non-partisan image without compromising ethics",
+      "(b) 2023 Q10(b): Politicisation of bureaucracy"
+     ],
+     "answer_outline": "#### (a) Prudence, duty of care and saying no (crowd safety)\n\n**Values:** duty of care and the right to life vs public sentiment and political pressure; prudence and moral courage; accountability.\n\n**Approach:**\n- Base the decision on evidence: crowd modelling, capacity, entry and exit points, a medical plan.\n- Do not give blanket permission.\n- Offer a conditional alternative: ticketed or limited entry, staggered timings, a larger open venue, live screens across the city, the organiser's liability and bond.\n- Put reasons in writing and brief superiors and the DM transparently.\n- If overruled, record dissent and still maximise safety measures.\n\n**Many hands:** the organiser, police, the venue and political leaders all share responsibility, so fix written responsibility in advance (Dennis Thompson's 'problem of many hands').\n\n**Communication:** explain to the public that safety is a form of respect for the celebration.\n\n**Conclude:** saying 'no' or 'not like this' is sometimes the most caring act of an administrator.\n\n#### (b) Political neutrality vs moral commitment\n\n**Distinguish:**\n- Political neutrality means no party preference: serving any elected government loyally, and giving fearless, frank advice.\n- Moral neutrality would mean indifference to right and wrong, which is a vice in public service.\n\n**Committed to what?** The Constitution and its values (justice, equality, fraternity), not a party: Indira-era 'committed bureaucracy' vs constitutional commitment.\n\n**Ways to be non-partisan yet not indifferent:**\n- Uphold the law impartially.\n- Record dissent on file.\n- Speak truth to power privately and professionally.\n- Use whistle-blower channels.\n- Protect the vulnerable within one's mandate.\n- Refuse illegal orders (with reasons).\n\n**Examples:**\n- Officers enforcing the model code equally against all parties.\n- An officer protecting a minority locality during a riot.\n\n**Pitfalls:** activism on social media, public criticism of policy (conduct rules), selective zeal.\n\n**Conclude:** neutral between parties, never neutral between justice and injustice."
+    },
+    {
+     "no": 6,
+     "text": "",
+     "subparts": [
+      {
+       "label": "(a)",
+       "text": "Where does courtesy end and corruption begin? Examine the ethical issues relating to the acceptance of gifts and hospitality by public servants.",
+       "marks": 10,
+       "words": 150,
+       "topic": "Probity: gifts, hospitality and the code of conduct",
+       "confidence": "medium",
+       "why": "Codes of conduct and ethics were asked in 2024 Q5(a) and 2025 Q6(a), and probity is asked every year. Gifts are the most common grey zone in codes, so a short 'Examine' item fits the Q5/Q6 slots.",
+       "related_pyq": [
+        "2024 Q5(a): Model code of ethics vs code of conduct",
+        "2025 Q6(a): Code of ethics in every organisation",
+        "2019 Q2(b): Non-performance of duty as corruption"
+       ],
+       "answer_outline": "**Grey zone:** social customs (festival sweets, wedding gifts) vs gifts that create obligation (reciprocity bias).\n\n**Tests:**\n- Value.\n- Source: does the giver have, or is he likely to have, official dealings?\n- Timing: before or after a decision.\n- Frequency.\n- Transparency: would you be comfortable if it were disclosed?\n\n**Rules:** CCS (Conduct) Rules, 1964 (Rule 13) and AIS (Conduct) Rules require reporting or permission above set limits and bar gifts from persons with official dealings. The Prevention of Corruption Act (as amended in 2018) covers undue advantage.\n\n**Hospitality:** sponsored travel and conferences, which carry a risk of conflict of interest.\n\n**Organisational measures:**\n- A gift register and toshakhana.\n- A 'no gift' policy for regulated entities.\n- Return with courtesy.\n- Training on the grey areas.\n\n**Conclude:** courtesy builds relationships, gifts can build obligations. The public servant's loyalty must stay undivided."
+      },
+      {
+       "label": "(b)",
+       "text": "Corporate claims of being 'green', 'sustainable' or 'carbon-neutral' are often not backed by evidence. Discuss the ethical issues involved in greenwashing and suggest measures to ensure corporate honesty in environmental claims.",
+       "marks": 10,
+       "words": 150,
+       "topic": "Corporate governance: greenwashing and honesty",
+       "confidence": "low",
+       "why": "Corporate governance and CSR were asked in 2022 Q6(b) and 2023 Q1(a), and corporate cases are due back. The CCPA's 2024 guidelines on greenwashing, SEBI's BRSR Core disclosures and the carbon credit trading scheme (2025–26) make green claims a live ethics-of-business issue.",
+       "related_pyq": [
+        "2022 Q6(b): CSR — efficient and sufficient?",
+        "2023 Q1(a): Moral integrity and professional efficiency in corporate governance",
+        "2024 Q7: Tech company’s rising emissions"
+       ],
+       "answer_outline": "**Define:** greenwashing means misleading environmental claims: vague terms, hidden trade-offs, offset-only 'net zero', irrelevant claims.\n\n**Ethical issues:**\n- Deception of consumers and investors (a breach of honesty and fairness).\n- Undermining real climate action.\n- Unfair competition against genuinely green firms.\n- Erosion of trust in ESG.\n- Shifting moral responsibility onto consumers.\n\n**Measures:**\n- Regulation: CCPA greenwashing guidelines (evidence-backed, specific claims), SEBI BRSR Core with assurance, standard definitions and labels, penalties.\n- Corporate: board-level sustainability committees, third-party audits, honest disclosure of limits, scope-3 accounting.\n- Society: media scrutiny, consumer awareness, whistle-blower channels.\n\n**Conclude:** sustainability is a practice, not a slogan. Honesty is the first green virtue."
+      }
+     ],
+     "topic": "GS4 · (a) Probity: gifts, hospitality and the code of conduct | (b) Corporate governance: greenwashing and honesty",
+     "confidence": "medium",
+     "why": "**(a)** (medium) Codes of conduct and ethics were asked in 2024 Q5(a) and 2025 Q6(a), and probity is asked every year. Gifts are the most common grey zone in codes, so a short 'Examine' item fits the Q5/Q6 slots.\n\n**(b)** (low) Corporate governance and CSR were asked in 2022 Q6(b) and 2023 Q1(a), and corporate cases are due back. The CCPA's 2024 guidelines on greenwashing, SEBI's BRSR Core disclosures and the carbon credit trading scheme (2025–26) make green claims a live ethics-of-business issue.",
+     "related_pyq": [
+      "(a) 2024 Q5(a): Model code of ethics vs code of conduct",
+      "(a) 2025 Q6(a): Code of ethics in every organisation",
+      "(a) 2019 Q2(b): Non-performance of duty as corruption",
+      "(b) 2022 Q6(b): CSR — efficient and sufficient?",
+      "(b) 2023 Q1(a): Moral integrity and professional efficiency in corporate governance",
+      "(b) 2024 Q7: Tech company’s rising emissions"
+     ],
+     "answer_outline": "#### (a) Probity: gifts, hospitality and the code of conduct\n\n**Grey zone:** social customs (festival sweets, wedding gifts) vs gifts that create obligation (reciprocity bias).\n\n**Tests:**\n- Value.\n- Source: does the giver have, or is he likely to have, official dealings?\n- Timing: before or after a decision.\n- Frequency.\n- Transparency: would you be comfortable if it were disclosed?\n\n**Rules:** CCS (Conduct) Rules, 1964 (Rule 13) and AIS (Conduct) Rules require reporting or permission above set limits and bar gifts from persons with official dealings. The Prevention of Corruption Act (as amended in 2018) covers undue advantage.\n\n**Hospitality:** sponsored travel and conferences, which carry a risk of conflict of interest.\n\n**Organisational measures:**\n- A gift register and toshakhana.\n- A 'no gift' policy for regulated entities.\n- Return with courtesy.\n- Training on the grey areas.\n\n**Conclude:** courtesy builds relationships, gifts can build obligations. The public servant's loyalty must stay undivided.\n\n#### (b) Corporate governance: greenwashing and honesty\n\n**Define:** greenwashing means misleading environmental claims: vague terms, hidden trade-offs, offset-only 'net zero', irrelevant claims.\n\n**Ethical issues:**\n- Deception of consumers and investors (a breach of honesty and fairness).\n- Undermining real climate action.\n- Unfair competition against genuinely green firms.\n- Erosion of trust in ESG.\n- Shifting moral responsibility onto consumers.\n\n**Measures:**\n- Regulation: CCPA greenwashing guidelines (evidence-backed, specific claims), SEBI BRSR Core with assurance, standard definitions and labels, penalties.\n- Corporate: board-level sustainability committees, third-party audits, honest disclosure of limits, scope-3 accounting.\n- Society: media scrutiny, consumer awareness, whistle-blower channels.\n\n**Conclude:** sustainability is a practice, not a slogan. Honesty is the first green virtue."
+    }
+   ]
+  },
+  {
+   "name": "SECTION B",
+   "note": "",
+   "questions": [
+    {
+     "no": 7,
+     "text": "Prakash Verma is the District Magistrate of Devgarh. After clashes during a religious procession, in which a policeman was injured and several vehicles were burnt, the police arrested twenty-three persons. The next morning, a senior official of the state government telephoned Prakash and conveyed that the 'houses of the rioters' must be demolished within forty-eight hours as a 'strong message'. The houses were quickly identified as 'encroachments' by the municipal body.\n\nPrakash finds that most of the houses stand on land that has been occupied for decades. Some have received municipal water connections and property-tax demands. In several of these houses, the families of the accused include elderly parents, women and school-going children who are not accused of any offence. The guidelines laid down by the Supreme Court require prior notice, an opportunity of hearing and a reasoned order before any demolition. Television channels are running debates on 'weak administration', and a local leader has threatened a protest if no action is taken. Prakash also knows that his promotion is due soon.",
+     "marks": 20,
+     "words": 250,
+     "subparts": [
+      {
+       "label": "(a)",
+       "text": "What are the ethical issues involved in this case?"
+      },
+      {
+       "label": "(b)",
+       "text": "Discuss the options available to Prakash. Which option would uphold the rule of law without appearing to defy the elected government? Justify.",
+       "words": 250
+      }
+     ],
+     "topic": "GS4 · Case · District administration: punitive demolitions and rule of law",
+     "confidence": "medium",
+     "why": "The district magistrate is the top case setting (10 of 48). Integrity vs political pressure is the most common dilemma (10 tags). Punitive demolitions and the Supreme Court's Nov 2024 guidelines (notice, hearing, reasoned order) are a widely debated ethics-of-power issue. The 'without appearing to defy / without compromising ethics' wording echoes 2026 Q11(b).",
+     "related_pyq": [
+      "2026 Q11: DM Rajan — non-partisan image without compromising ethics",
+      "2022 Q8: Pressure to withdraw a report",
+      "2019 Q10: Politicisation of bureaucracy"
+     ],
+     "answer_outline": "**Stakeholders:** the accused (presumed innocent); their families; victims of the violence; communities on both sides; the state government; the municipal body; police; media; the local leader; Prakash.\n\n**Ethical issues:**\n- Rule of law and due process vs a political demand for 'swift justice'.\n- Collective punishment of innocent family members (Art 21, the right to shelter).\n- Selective and targeted use of encroachment law (equality, Art 14).\n- Contempt of the Supreme Court's guidelines.\n- Impartiality between communities.\n- Career vs conscience.\n- Public order vs the image of 'weak administration'.\n\n**Options:**\n1. *Comply within 48 hours.* Pleases superiors, but is illegal, unjust and harms innocents; it creates personal liability (contempt) and inflames communal tension.\n2. *Refuse outright.* Lawful, but confrontational, and may lead to a transfer and a successor who complies.\n3. *Principled, firm and visible lawful action.*\n   - Swift prosecution of the rioters with evidence, and compensation to victims.\n   - Increased security.\n   - Respond to the government in writing: explain the legal requirements (notice, hearing, reasoned order) and the risk of contempt; offer to follow due process for genuine encroachments, applied uniformly to all encroachers in the area.\n   - Brief the media factually on the action taken against offenders.\n\n**Recommended:** option 3.\n- Upholds constitutional morality and impartiality.\n- Shows the administration is strong through lawful speed, not extra-legal punishment.\n- Keeps the elected government informed and protected from legal embarrassment, so it is not defiance.\n- If given an oral order, seek it in writing (the officer's protection).\n\n**Justification:** Ambedkar on constitutional morality; Kant (no one punished for others' acts); long-term trust and peace."
+    },
+    {
+     "no": 8,
+     "text": "Neha Saxena is the Superintendent of Police of a district where the body of a seven-year-old girl was found three days ago with signs of sexual assault. The incident has caused a public uproar. Candle marches, road blockades and social-media campaigns demand that the culprit be 'shot dead'. Within twenty-four hours, the police arrested a twenty-year-old migrant labourer based on CCTV footage that shows him near the spot. DNA results are awaited.\n\nA local legislator publicly demands 'instant justice'. In a private conversation, an officer senior to Neha remarks that if the accused were to be killed 'while trying to escape', the anger would subside and the force would be praised, as happened in a neighbouring state. Some of her own officers seem to agree. Meanwhile, Neha's investigating officer tells her that the footage is unclear and that a second suspect, the son of a local contractor, was also seen near the area but has not been questioned.",
+     "marks": 20,
+     "words": 250,
+     "subparts": [
+      {
+       "label": "(a)",
+       "text": "Discuss the ethical issues involved in public demands for ‘instant justice’ in such cases."
+      },
+      {
+       "label": "(b)",
+       "text": "What are the options open to Neha? How should she balance public sentiment with the requirements of due process? Justify the course of action you recommend.",
+       "words": 250
+      }
+     ],
+     "topic": "GS4 · Case · Police: custodial killing pressure, due process and public anger",
+     "confidence": "medium",
+     "why": "Police cases are frequent and rising: 2019, 2022, 2024 (two) and 2026 (two). Rule of law against populism and extra-judicial 'encounters' is a classic GS4 dilemma; the Sirpurkar Commission found the 2019 Hyderabad encounter fake. 2026 asks such as 'How should he balance X with Y' are used.",
+     "related_pyq": [
+      "2024 Q9: SP Rohit and naxal arrests under pressure",
+      "2026 Q8: SP Ravi — alternatives that optimise compliance with ethics",
+      "2019 Q11: SP vs narcotics–politics nexus"
+     ],
+     "answer_outline": "**Stakeholders:** the victim's family; the accused (presumption of innocence); the second suspect; the public; the police force and its morale; the legislator; the senior officer; the media; the justice system.\n\n**Ethical issues:**\n- Retributive anger vs due process and the rule of law.\n- Extra-judicial killing as murder, and as a violation of Art 21 and police ethics.\n- Risk of punishing the wrong man: class and migrant bias, with a powerful suspect not questioned.\n- Pressure from a superior to commit a crime.\n- Truth-seeking.\n- Justice for the victim, which means real conviction, not spectacle.\n- Public trust.\n\n**Options:**\n1. *Go along with the 'encounter' talk, or turn a blind eye.* Brings short-term applause, but is criminal and immoral; the real culprit may go free.\n2. *Rely on the arrest and close the case quickly.* Placates the public, but risks a wrongful conviction.\n3. *Fair, fast, transparent investigation.*\n   - Protect the accused in custody: medical examination, videography, a rotating guard.\n   - Question the second suspect without fear or favour.\n   - Expedite DNA analysis and a POCSO fast-track chargesheet within the statutory time.\n   - Victim support and compensation.\n   - Regular briefings to the public and media without naming the accused.\n   - Document and report the senior's suggestion through the proper channel.\n\n**Recommended:** option 3.\n- Due process is the only path to true justice for the child.\n- Speed and transparency answer legitimate public anger.\n- The officer's oath is to the Constitution, not to the crowd.\n- Moral courage and EI: engage the family with empathy.\n\n**Long term:** forensic capacity, POCSO courts, community policing, training against 'encounter culture'."
+    },
+    {
+     "no": 9,
+     "text": "Dr. Sanjay Kulkarni is the Medical Superintendent of a large private hospital known for kidney transplants, which earn a significant part of its revenue. As chairperson of the hospital's transplant authorisation committee, he is reviewing an application in which a 29-year-old woman from a poor rural family is to donate a kidney to a wealthy 58-year-old businessman from another state. She is described as his 'cousin'.\n\nDuring the interview, the woman avoids eye contact, and her answers about the family relationship are inconsistent. A hospital social worker informs Dr. Sanjay that the woman's husband recently repaid a large debt. The documents of relationship, however, are complete and attested by a notary. The recipient's condition is deteriorating, and his family has offered to make a large donation to the hospital's charity wing. The hospital's chief executive reminds Dr. Sanjay that rejecting applications on 'suspicion' has caused losses before and that the documents are in order.",
+     "marks": 20,
+     "words": 250,
+     "subparts": [
+      {
+       "label": "(a)",
+       "text": "What are the ethical issues involved in this case?"
+      },
+      {
+       "label": "(b)",
+       "text": "Discuss the options available to Dr. Sanjay. Which course of action should he adopt, and why?",
+       "words": 250
+      }
+     ],
+     "topic": "GS4 · Case · Health: organ donation, consent and commercial exploitation",
+     "confidence": "medium",
+     "why": "Health and medical cases are the newest cluster: 2024 Q10 and Q12, and 2026 Q7 (consent) plus two mini-cases. Organ trafficking rackets exploiting poor donors (for example, the kidney racket busted in Delhi in 2024) recur in the news. The case tests informed consent, which was the core of 2026 Q7, in a different setting.",
+     "related_pyq": [
+      "2026 Q7: Hysterectomy on a relative’s consent",
+      "2024 Q10: Sneha — hospital procurement and conflict of interest",
+      "2024 Q12: Pressure to fudge drug-trial data"
+     ],
+     "answer_outline": "**Stakeholders:** the donor (and her family); the recipient; the hospital; Dr. Sanjay and the committee; regulators (THOTA authorities); society and the organ allocation system.\n\n**Ethical issues:**\n- Validity of consent: voluntariness under poverty or coercion, and inducement.\n- Commodification of the body and exploitation of the poor (THOTA prohibits commercial dealing).\n- Beneficence to a dying recipient vs non-maleficence to the donor.\n- Conflict of interest: hospital revenue and the 'donation'.\n- Integrity of the committee as a gatekeeper.\n- Pressure from management.\n- Truth vs paperwork compliance.\n\n**Options:**\n1. *Approve because the documents are in order.* Legally defensible on paper, but ethically complicit in likely trafficking; risk to the donor; scandal.\n2. *Reject outright.* Protects the donor, but may deny the recipient a legitimate transplant if the relationship is genuine.\n3. *Defer and verify.*\n   - Separate, confidential interview of the donor in her language with an independent counsellor.\n   - Verification of the relationship (genetic test if needed) and of the financial transactions.\n   - Refer to the state authorisation committee as the law requires for unrelated or doubtful cases.\n   - Refuse the 'donation' offer.\n   - Explore the deceased-donor waitlist and dialysis for the recipient.\n   - Report to the appropriate authority if trafficking is indicated.\n\n**Recommended:** option 3.\n- The donor's autonomy and dignity cannot be traded.\n- The committee exists precisely to look beyond documents.\n- Protects the recipient from complicity and the hospital from criminal liability.\n- Kant: never use a person merely as a means.\n- Record his reasons and resist the chief executive with professional courage.\n\n**Long term:** independent donor advocates, a strong deceased-donation programme, audit of transplant committees."
+    },
+    {
+     "no": 10,
+     "text": "Farhan Siddiqui, the Municipal Commissioner of a large city, has overseen the installation of 8,000 AI-enabled cameras for traffic management and women's safety. The system recognises vehicle number plates, detects crowding and flags 'suspicious behaviour'. Since its launch, response times to distress calls have improved.\n\nThe municipal corporation now faces a budget shortfall for operating the system. The vendor proposes to meet the costs if it is allowed to sell 'anonymised' footage analytics, such as footfall patterns, age and gender profiles of shoppers and vehicle movements, to retail chains, advertisers and insurance companies. A committee of councillors favours the proposal as 'innovative financing'. A data-protection expert warns Farhan that such data can often be re-identified, that citizens never consented to commercial use, and that obligations under the new data protection law will apply in full shortly. Some women's groups fear that the data could be misused for stalking, while traders' associations want even more cameras.",
+     "marks": 20,
+     "words": 250,
+     "subparts": [
+      {
+       "label": "(a)",
+       "text": "What are the ethical issues involved in the use of public surveillance data in this case?"
+      },
+      {
+       "label": "(b)",
+       "text": "Discuss the options available to Farhan. How should he balance the financial sustainability of the project with citizens’ privacy and consent?",
+       "words": 250
+      }
+     ],
+     "topic": "GS4 · Case · Technology: surveillance data, consent and monetisation",
+     "confidence": "medium",
+     "why": "Technology and AI ethics in cases rose from 2023 to 2026 (2024 Q7, 2026 Q8 and Q10). Under the DPDP Rules 2025, most obligations apply from about May 2027, just before Mains. The Sanchar Saathi pre-installation order was withdrawn in Dec 2025 after privacy objections. 'How should he balance X with Y' follows 2026 Q10.",
+     "related_pyq": [
+      "2026 Q8: AI predictive policing and data bias",
+      "2026 Q10: Technology as gatekeeper in PDS",
+      "2024 Q7: AI innovation vs environmental footprint"
+     ],
+     "answer_outline": "**Stakeholders:** citizens (especially women, minorities and the poor in public spaces); the municipal corporation; councillors; the vendor; buyers (retailers, insurers); police; women's groups; traders; the data-protection regulator.\n\n**Ethical issues:**\n- Purpose limitation: data collected for safety would be used for profit, a breach of trust.\n- Lack of consent and transparency.\n- Re-identification risk; profiling and discrimination (insurers).\n- Stalking and other misuse.\n- Function creep and a surveillance society (Puttaswamy: privacy requires legality, necessity and proportionality).\n- Public–private power asymmetry.\n- Fiscal sustainability of a beneficial service.\n\n**Options:**\n1. *Accept the vendor's proposal.* Solves the budget, but violates privacy and trust, carries legal risk under DPDP, and sets a precedent for selling citizens' data.\n2. *Scrap or scale down the system.* Protects privacy, but loses the safety gains.\n3. *Sustain the project ethically.*\n   - Reject sale of personal or re-identifiable data.\n   - Fund through the municipal budget reallocation, a smart-city or state grant, a user-fee on commercial parking, or CSR for safety.\n   - Publish only aggregate open data under strict anonymisation standards, with a public consultation.\n   - Privacy impact assessment and an independent audit.\n   - Data minimisation and retention limits; access logs; an ethics oversight committee including women's groups.\n   - Signage and a citizen grievance channel.\n\n**Recommended:** option 3.\n- Purpose, consent and proportionality; the public trust doctrine (the city holds data as a trustee).\n- Long-term legitimacy of technology depends on trust.\n- Gandhian trusteeship applied to data.\n\n**Conclude:** safety must not become a pretext for selling citizens' lives."
+    },
+    {
+     "no": 11,
+     "text": "Rohan Mehta is a senior engineer in the national water commission. He heads a cell that monitors river flows in a basin shared with a neighbouring country. After a major terror attack, the government placed the water-sharing treaty with that country 'in abeyance', and routine data exchange was stopped. Relations remain hostile.\n\nIn the middle of an unusually heavy monsoon, a cloudburst upstream forces the release of large volumes of water from a dam on the Indian side. Rohan's models show that within thirty-six hours several low-lying villages across the border, home to about two lakh people, will be flooded. Some humanitarian organisations and a former diplomat urge that a flood warning be passed on. Within the ministry, some officials argue that any communication would undermine the government's position, while others point out that a warning could be conveyed through diplomatic channels 'on humanitarian grounds' without reviving the treaty. Rohan has been asked to prepare a note with recommendations by the evening.",
+     "marks": 20,
+     "words": 250,
+     "subparts": [
+      {
+       "label": "(a)",
+       "text": "What are the ethical issues involved in this case?"
+      },
+      {
+       "label": "(b)",
+       "text": "What should Rohan recommend? How can national strategic interests be balanced with humanitarian obligations? Justify.",
+       "words": 250
+      }
+     ],
+     "topic": "GS4 · Case · International/strategic: humanitarian duty vs hostile neighbour",
+     "confidence": "low",
+     "why": "International ethics appears every year, and 2026 put a ministry official at the centre of a national-interest vs ethics choice (Q12, Ajit). The Indus Waters Treaty has been held in abeyance since April 2025, with India rejecting the Court of Arbitration rulings in 2026, and Himalayan cloudbursts recur. Here these are fictionalised as an unnamed basin and country.",
+     "related_pyq": [
+      "2026 Q12: Ajit — economic and strategic interests vs ethics",
+      "2025 Q12: Ashok at the border — humanitarian vs legal",
+      "2025 Q2(a): Clausewitz — war as diplomacy by other means"
+     ],
+     "answer_outline": "**Stakeholders:** about two lakh civilians across the border; Indian citizens and the government; the hostile government; the ministry; humanitarian organisations; the international community; Rohan as a professional.\n\n**Ethical issues:**\n- Right to life of innocent foreign civilians vs strategic leverage.\n- Collective punishment of civilians for state or terrorist acts.\n- Duty of rescue: preventable harm, since we know and can warn at almost no cost.\n- Professional duty to give frank technical advice vs the political line.\n- International humanitarian norms; reputation and soft power.\n- Precedent and reciprocity (India is itself downstream of other rivers).\n\n**Options:**\n1. *No warning.* Consistent with the policy line, but causes foreseeable mass harm and moral and reputational cost; it hands the adversary a propaganda win.\n2. *Revive data sharing under the treaty.* Humane, but reverses policy and is not Rohan's call.\n3. *A one-time humanitarian flood alert through diplomatic channels or a neutral intermediary (UN agency or the third country), explicitly 'without prejudice' to the treaty's status, plus a public statement.* Saves lives and retains leverage.\n\n**Recommended:** option 3, with the technical facts, risk estimates and legal and ethical reasoning set out in the note; the final decision rests with the political executive.\n- Fearless, frank advice is the civil servant's duty.\n- Humanity and Vasudhaiva Kutumbakam; strategic autonomy with ethical restraint (Tagore's humanism).\n- Distinguishes punishing a state from harming civilians.\n- Enhances India's moral standing.\n\n**Conclude:** water may be a lever of statecraft, but a flood warning is a matter of human life."
+    },
+    {
+     "no": 12,
+     "text": "Priya Nair is Head of Quality Assurance at Medivance, a mid-sized pharmaceutical company that manufactures syrups for children. Facing price pressure from government tenders, the company recently switched to a cheaper supplier of a key solvent. Routine retesting by Priya's team finds that one batch of a paediatric cough syrup contains a toxic contaminant above permissible limits. Part of the batch has already been shipped to a country in Africa, and part has been supplied under a state government tender to primary health centres.\n\nThe Managing Director instructs Priya to quietly replace the remaining stock and not to inform the regulator. He argues that the contamination is 'marginal', that a public recall would end the company's export licence, and that 600 employees would lose their jobs. Two days later, a newspaper in the importing country reports that several children in one city have been hospitalised with kidney complications, though the cause has not been established. Priya is a single mother whose daughter has just begun college.",
+     "marks": 20,
+     "words": 250,
+     "subparts": [
+      {
+       "label": "(a)",
+       "text": "What are the ethical issues involved in this case?"
+      },
+      {
+       "label": "(b)",
+       "text": "Discuss the options available to Priya. Which option should she adopt and why?",
+       "words": 250
+      }
+     ],
+     "topic": "GS4 · Case · Corporate: drug safety, cover-up and whistle-blowing",
+     "confidence": "medium",
+     "why": "This is the second corporate case across the two sets (gig platforms are in Set A). Corporate cases are due back after 2025–26, and profit vs public safety recurred in 2021 Q11, 2022 Q10 and 2024 Q12. Contaminated Indian-made cough syrups were linked to child deaths in Gambia and Uzbekistan (2022), and drug-quality lapses were in the news again in 2025.",
+     "related_pyq": [
+      "2024 Q12: Dr. Srinivasan — shortcuts in drug trials",
+      "2021 Q11: Food company sells rejected export products domestically",
+      "2022 Q10: Inspector told to clear defective consignment"
+     ],
+     "answer_outline": "**Stakeholders:** children who consumed the syrup (in India and abroad); parents; the importing country; regulators (CDSCO, state drug controllers); the state health department; the company, its employees and the MD; Priya and her family; the reputation of Indian pharma.\n\n**Ethical issues:**\n- Right to life and health vs profits and jobs.\n- Honesty and the duty to disclose: a cover-up is a crime under the Drugs and Cosmetics Act.\n- Cost-cutting that compromises quality.\n- Personal risk vs professional integrity: whistle-blowing.\n- Global responsibility and India's credibility as the 'pharmacy of the world'.\n- Hierarchy vs conscience.\n\n**Options:**\n1. *Obey the MD (quiet replacement).* Protects the job and the company in the short run, but may kill children; criminal liability for Priya too.\n2. *Resign silently.* Protects her own integrity but abandons the victims; the harm continues.\n3. *Escalate internally first, within hours:* put it in writing to the MD and board and the independent directors and audit committee, recommending an immediate recall and notification. If they refuse, report to CDSCO and the state drug controller (who can alert WHO), using whistle-blower protections. Pros: saves lives, lawful. Cons: job risk.\n4. *Go to the media first.* Fast, but less orderly and may cause panic; use only if regulators fail.\n\n**Recommended:** option 3.\n- Non-maleficence and the sanctity of children's lives outweigh commercial loss.\n- A Kantian duty of truthfulness.\n- Professional codes of quality assurance.\n- An urgent recall limits harm and, in the long run, protects the firm and its jobs.\n- Document every step; support from family and peers (EI, courage).\n\n**Systemic:** supplier qualification, mandatory testing of excipients, an independent quality function, stronger export testing."
+    }
+   ]
+  }
+ ],
+ "notes": "**How these two sets were built**\n\n- **Exact format of the real paper.** The 2026 cover instructions are reproduced verbatim. Three hours, 250 marks.\n  - Section A: Q1–Q6 as 13 sub-questions of 10 marks / 150 words. The three-part thinkers block is Q3, as it has been every year since 2021.\n  - Section B: six case studies of 20 marks / 250 words. Each has two asks, as in every 2026 case.\n- **Built on the 2019–2026 analysis.** I tagged all 104 Section A sub-questions and 48 cases from the official papers. The weights follow what the data shows:\n  - Civil-service values and public-administration ethics is the largest area (5–6 of 13 items in 2022, 2024 and 2026).\n  - Every year has three thinkers (mostly Indian, with one non-repeating Western name).\n  - 2026 introduced mini-cases (6 of 13) and applied thinker questions.\n  - Case studies are written in third person with named officers.\n  - District administration is the top case setting.\n  - Bioethics, AI/technology and security-vs-rights are rising.\n  - Emotional intelligence and attitude are due back after a two-year gap, and so is a corporate case.\n- **Sets A and B are complementary.** No thinker or core concept repeats across them, so attempting both covers about 26 distinct Section A concepts and 12 case types.\n  - Set A: Vivekananda, Kautilya, Rawls, Buddha, Basavanna; AI accountability, legality vs legitimacy, end-of-life care, the revolving door, persuasion, appearance of propriety; cases on illegal mining, an internet shutdown, an outbreak, a gig platform, wartime evacuation, an exam leak.\n  - Set B: Gandhi, Tagore, Mill, Ambedkar, Kabir; deepfakes, mule accounts, sanctions, climate justice, crowd safety, neutrality, gifts, greenwashing; cases on demolitions, encounter pressure, organ donation, surveillance data, flood data to a hostile neighbour, contaminated syrup.\n- **Current affairs (2025–26)** were used only as inspiration and are fictionalised. Places and people are invented, and no item depends on a fact flagged [unverified] in our digests.\n\n**How to use**\n\n1. Write the paper in three hours under exam conditions: about 7 minutes per 10-marker, about 14 minutes per case.\n2. Open each 'Outline & rationale' only afterwards. Outlines give the skeleton: definitions, administrative examples, stakeholders, options with their pros and cons, and a justified recommendation.\n3. 'Likelihood' is honest. High means the theme is strongly supported by the trend; low means a plausible but speculative choice (especially specific thinker names). Expect the themes to recur more often than the exact wording.\n4. In Section B the word limit is printed once, after the last ask, as on the real paper.\n"
+}

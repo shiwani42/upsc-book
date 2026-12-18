@@ -1,0 +1,1553 @@
+{
+ "exam": "prelims",
+ "paper": "CSAT",
+ "set": "B",
+ "order": 31,
+ "title": "Prelims 2027 · CSAT · Set B",
+ "description": "80 original CSAT items at about the 2023/2026 difficulty level (harder, DS block first, 2026-style RC), with verified answers and a safe-66+ attempt plan.",
+ "code": "PREDICTED SET B · CSE (P) 2027 · PAPER II",
+ "paper_title": "General Studies Paper II (CSAT)",
+ "subtitle": "Civil Services (Preliminary) Examination, 2027 · Predicted",
+ "time": "Two Hours",
+ "max_marks": 200,
+ "instructions": [
+  "IMMEDIATELY AFTER THE COMMENCEMENT OF THE EXAMINATION, YOU SHOULD CHECK THAT THIS TEST BOOKLET *DOES NOT* HAVE ANY UNPRINTED OR TORN OR MISSING PAGES OR ITEMS, ETC. IF SO, GET IT REPLACED BY A COMPLETE TEST BOOKLET.",
+  "**Please note that it is the candidate's responsibility to encode and fill in the Roll Number and Test Booklet Series A, B, C or D carefully and without any omission or discrepancy at the appropriate places in the OMR Answer Sheet. Any omission/discrepancy will render the Answer Sheet liable for rejection.**",
+  "You have to enter your Roll Number on the Test Booklet in the Box provided alongside. *DO NOT* write *anything else* on the Test Booklet.",
+  "This Test Booklet contains **80** items (questions). Each item is printed both in **Hindi** and **English**. Each item comprises four responses (answers). You will select the response which you want to mark on the Answer Sheet. In case you feel that there is more than one correct response, mark the response which you consider the best. In any case, choose *ONLY ONE* response for each item.",
+  "You have to mark all your responses *ONLY* on the separate Answer Sheet provided. See directions in the Answer Sheet.",
+  "***All*** items carry equal marks.",
+  "Before you proceed to mark in the Answer Sheet the response to various items in the Test Booklet, you have to fill in some particulars in the Answer Sheet as per instructions sent to you with your Admission Certificate.",
+  "After you have completed filling in all your responses on the Answer Sheet and the examination has concluded, you should hand over to the Invigilator *only the Answer Sheet*. You are permitted to take away with you the Test Booklet.",
+  "Sheets for rough work are appended in the Test Booklet at the end.",
+  "**Penalty for wrong answers :** THERE WILL BE PENALTY FOR WRONG ANSWERS MARKED BY A CANDIDATE.\n\n(i) There are four alternatives for the answer to every question. For each question for which a wrong answer has been given by the candidate, **one-third** of the marks assigned to that question will be deducted as penalty.\n\n(ii) If a candidate gives more than one answer, it will be treated as a **wrong answer** even if one of the given answers happens to be correct and there will be same penalty as above to that question.\n\n(iii) If a question is left blank, i.e., no answer is given by the candidate, there will be **no penalty** for that question."
+ ],
+ "sections": [
+  {
+   "name": "",
+   "note": "",
+   "questions": [
+    {
+     "no": 1,
+     "text": "Directions : The item contains a question followed by two statements. Answer the item using the following instructions.\n\n**Question :** X receives four coins, all of different denominations, chosen from coins of ₹1, ₹2, ₹5, ₹10, ₹20 and ₹50. If the total amount received by X is ₹m, does X receive a ₹5 coin?\n\n**Statement I :** m is an odd number.\n\n**Statement II :** m is divisible by 3.",
+     "options": {
+      "a": "The question can be answered using one of the statements alone, but cannot be answered using the other statement alone",
+      "b": "The question can be answered using either statement alone",
+      "c": "The question can be answered using both the statements together, but cannot be answered using either statement alone",
+      "d": "The question cannot be answered even using both the statements"
+     },
+     "answer": "c",
+     "explanation": "The 15 possible totals: without ₹5 → 33, 63, 73, 81, 82; with ₹5 → 18, 28, 36, 37, 58, 66, 67, 76, 77, 85.\n\nI alone: odd totals 33, 63, 73, 81 (no ₹5) and 37, 67, 77, 85 (₹5) → not sufficient. II alone: 33, 63, 81 (no ₹5) and 18, 36, 66 (₹5) → not sufficient.\n\nTogether: odd and divisible by 3 → 33, 63 or 81, none of which uses ₹5 → answer 'No' → (c).",
+     "topic": "CSAT · Data Sufficiency · Coin combinations (parity and divisibility of the total)",
+     "confidence": "high",
+     "why": "DS opened the 2026 paper (Q1–5) and has had 5–11 items every year since 2023 (2023 Q56–60, 2024 Q59–73, 2025 Q68–74). A coin-total DS item was 2026 Q1.",
+     "related_pyq": [
+      "2026 Q1: three coins from 1, 2, 5, 10, 20; is there a ₹5 coin?",
+      "2023 Q69: silver coins of 2, 5, 10, 25, 50 gm"
+     ]
+    },
+    {
+     "no": 2,
+     "text": "Directions : The item contains a question followed by two statements. Answer the item using the following instructions.\n\n**Question :** For two distinct real numbers x and y, is y greater than x?\n\n**Statement I :** x³ < xy²\n\n**Statement II :** y³ > x²y",
+     "options": {
+      "a": "The question can be answered using one of the statements alone, but cannot be answered using the other statement alone",
+      "b": "The question can be answered using either statement alone",
+      "c": "The question can be answered using both the statements together, but cannot be answered using either statement alone",
+      "d": "The question cannot be answered even using both the statements"
+     },
+     "answer": "c",
+     "explanation": "I: x(x² − y²) < 0 → either x > 0 with |y| > x, or x < 0 with |y| < |x|. (x, y) = (1, 2) gives 'yes', (1, −2) gives 'no' → not sufficient.\n\nII: y(y² − x²) > 0 → either y > 0 with |y| > |x|, or y < 0 with |y| < |x|. (1, 2) 'yes', (2, −1) 'no' → not sufficient.\n\nTogether: if x > 0, then |y| > x, so y < 0 would clash with II; hence y > 0 and y > x. If x < 0, then |y| < |x|, so y > 0 would clash with II; hence y < 0 and x < y < 0. Either way y > x → (c). Trap: (d), from testing only one statement's cases.",
+     "topic": "CSAT · Data Sufficiency · Inequalities (signs and squares)",
+     "confidence": "high",
+     "why": "DS opened the 2026 paper (Q1–5) and has had 5–11 items every year since 2023 (2023 Q56–60, 2024 Q59–73, 2025 Q68–74). Sign/square inequality DS: 2023 Q56 (p² > q²), 2025 Q74, 2026 Q2 (x² < y < 1).",
+     "related_pyq": [
+      "2026 Q2: x² < y < 1 and y < √x < 1; which is bigger?",
+      "2023 Q56: is p > q given pq > 0 and p² > q²"
+     ]
+    },
+    {
+     "no": 3,
+     "text": "Directions : The item contains a question followed by two statements. Answer the item using the following instructions.\n\n**Question :** T is a collection of at least two distinct natural numbers. Is every number in T odd?\n\n**Statement I :** For any two different numbers p and q of T, pq + p + q is even.\n\n**Statement II :** For any two different numbers p and q of T, p² + q is even.",
+     "options": {
+      "a": "The question can be answered using one of the statements alone, but cannot be answered using the other statement alone",
+      "b": "The question can be answered using either statement alone",
+      "c": "The question can be answered using both the statements together, but cannot be answered using either statement alone",
+      "d": "The question cannot be answered even using both the statements"
+     },
+     "answer": "a",
+     "explanation": "I: pq + p + q = (p + 1)(q + 1) − 1. It is even only when (p + 1)(q + 1) is odd, i.e. when p and q are both even. So every number of T is even and the answer is a definite 'No' → I alone is sufficient.\n\nII: p² + q is even when p and q have the same parity. T = {1, 3} gives 'yes', T = {2, 4} gives 'no' → not sufficient.\n\nAnswer (a). Trap: treating a definite 'No' as 'cannot be answered'.",
+     "topic": "CSAT · Data Sufficiency · Parity of members of a set",
+     "confidence": "high",
+     "why": "DS opened the 2026 paper (Q1–5) and has had 5–11 items every year since 2023 (2023 Q56–60, 2024 Q59–73, 2025 Q68–74). Set-parity DS was 2026 Q4 ('(p − 1)q is even'); parity DS also in 2026 Q3 and 2024 Q64.",
+     "related_pyq": [
+      "2026 Q4: is every number of T from Y (sum of two even, (p − 1)q even)",
+      "2026 Q3: is x even given x²y² even"
+     ]
+    },
+    {
+     "no": 4,
+     "text": "Directions : The item contains a question followed by two statements. Answer the item using the following instructions.\n\n**Question :** If x, y and z are integers, each greater than 1, is x an even number?\n\n**Statement I :** xy² = 648\n\n**Statement II :** x³z = 640",
+     "options": {
+      "a": "The question can be answered using one of the statements alone, but cannot be answered using the other statement alone",
+      "b": "The question can be answered using either statement alone",
+      "c": "The question can be answered using both the statements together, but cannot be answered using either statement alone",
+      "d": "The question cannot be answered even using both the statements"
+     },
+     "answer": "b",
+     "explanation": "I: 648 = 2³ × 3⁴. y² carries an even power of 2, so x keeps an odd power of 2 → x is even (x can be 162, 72, 18, 8 or 2, but all are even) → sufficient.\n\nII: 640 = 2⁷ × 5. x³ must divide 640 with x > 1; 5 cannot occur as a cube, so x = 2 or 4 → even → sufficient.\n\nEach statement alone answers 'Yes' → (b). Trap: (d) or (a), because x is not unique.",
+     "topic": "CSAT · Data Sufficiency · Factorisation (xy^k = constant)",
+     "confidence": "high",
+     "why": "DS opened the 2026 paper (Q1–5) and has had 5–11 items every year since 2023 (2023 Q56–60, 2024 Q59–73, 2025 Q68–74). The 'x, y, z > 1, xy² = 116' factorisation item was 2026 Q5; xy = 12 parity was 2024 Q64.",
+     "related_pyq": [
+      "2026 Q5: is x prime given xy² = 116 and xz = 261",
+      "2024 Q64: x and y from xy = 12"
+     ]
+    },
+    {
+     "no": 5,
+     "text": "Directions : The item contains a question followed by two statements. Answer the item using the following instructions.\n\n**Question :** p is a two-digit prime number. What is the value of p?\n\n**Statement I :** The sum of p and the number obtained by reversing the digits of p is 110.\n\n**Statement II :** p exceeds the number obtained by reversing its digits by 36.",
+     "options": {
+      "a": "The question can be answered using one of the statements alone, but cannot be answered using the other statement alone",
+      "b": "The question can be answered using either statement alone",
+      "c": "The question can be answered using both the statements together, but cannot be answered using either statement alone",
+      "d": "The question cannot be answered even using both the statements"
+     },
+     "answer": "a",
+     "explanation": "Let p = 10a + b. I: 11(a + b) = 110 → a + b = 10 → 19, 37, 73 are prime (28, 46, 55, 64, 82, 91 are not) → not unique.\n\nII: 9(a − b) = 36 → a − b = 4 → 40, 51, 62, 73, 84, 95; only 73 is prime (51 = 3 × 17, 95 = 5 × 19) → p = 73.\n\nII alone suffices, I does not → (a). Trap: (c), combining the statements without testing II alone.",
+     "topic": "CSAT · Data Sufficiency · Primes and digit reversal",
+     "confidence": "high",
+     "why": "DS opened the 2026 paper (Q1–5) and has had 5–11 items every year since 2023 (2023 Q56–60, 2024 Q59–73, 2025 Q68–74). Prime/digit DS: 2024 Q67 (three primes), 2024 Q73 (reversed-digit ages), 2025 Q68.",
+     "related_pyq": [
+      "2024 Q73: ages with reversed digits",
+      "2024 Q67: three distinct primes with a prime sum"
+     ]
+    },
+    {
+     "no": 6,
+     "text": "Directions : The item contains a question followed by two statements. Answer the item using the following instructions.\n\n**Question :** Six friends J, K, L, M, N and O sit around a circular table at equal distances from one another, all facing the centre. Who sits opposite K?\n\n**Statement I :** L sits to the immediate right of K, and M is adjacent to neither K nor L.\n\n**Statement II :** O sits next to both M and N.",
+     "options": {
+      "a": "The question can be answered using one of the statements alone, but cannot be answered using the other statement alone",
+      "b": "The question can be answered using either statement alone",
+      "c": "The question can be answered using both the statements together, but cannot be answered using either statement alone",
+      "d": "The question cannot be answered even using both the statements"
+     },
+     "answer": "d",
+     "explanation": "Number the seats 0–5 clockwise with K at 0; facing the centre, K's immediate right is seat 5, so L = 5. Seat 3 is opposite K.\n\nI: M is not next to K (seats 1, 5) or L (seats 4, 0) → M is at 2 or 3; anyone could still be at 3 → not sufficient. II alone fixes nobody.\n\nTogether: M at 3 → O at 2, N at 1, J at 4 → M is opposite K. M at 2 → O at 3 (O at 1 leaves no seat for N), N at 4, J at 1 → O is opposite K. Two answers → (d). Trap: (c), stopping after the first arrangement.",
+     "topic": "CSAT · Data Sufficiency · Seating (circular, six persons)",
+     "confidence": "high",
+     "why": "DS opened the 2026 paper (Q1–5) and has had 5–11 items every year since 2023 (2023 Q56–60, 2024 Q59–73, 2025 Q68–74). Relation/seating DS: 2023 Q39 (family of five), 2025 Q70 (gender unknown, key d); circular seating 2026 Q14.",
+     "related_pyq": [
+      "2025 Q70: blood-relation DS, gender unknown (d)",
+      "2026 Q14: eight persons around a round table"
+     ]
+    },
+    {
+     "no": 7,
+     "text": "Passage :\n\nWhen a government runs large deficits year after year, the central bank cannot remain a bystander. Heavier borrowing pushes up the yield the state must offer on its bonds. If the central bank buys those bonds to hold yields down, it adds liquidity that can feed inflation; if it refuses, rising interest costs eat into the budget and crowd out spending on schools and roads. Economists call the extreme case 'fiscal dominance', in which monetary policy is set not by the inflation target but by the need to keep the debt affordable. In some economies, interest payments already absorb more than a fifth of government revenue. Inflation briefly lightens the real burden of debt, but savers and pensioners pay for that relief. A credible path of deficit reduction, announced in advance and then honoured, is therefore the best ally a central bank can have.\n\nWhich of the following conclusions is/are valid?\n\n1. A central bank that buys government bonds to keep yields down risks adding to inflation.\n\n2. Under fiscal dominance, monetary policy is guided by the inflation target rather than by the need to keep the debt affordable.\n\n3. Inflation lightens the real burden of public debt for a time, but the cost falls on savers and pensioners.\n\n4. If the central bank declines to buy government bonds, heavier borrowing will leave the budget unaffected.\n\nSelect the correct answer using the code given below.",
+     "options": {
+      "a": "1 and 2 only",
+      "b": "2, 3 and 4",
+      "c": "1, 3 and 4",
+      "d": "1 and 3 only"
+     },
+     "answer": "d",
+     "explanation": "**1** restates 'adds liquidity that can feed inflation'. **3** restates 'briefly lightens … savers and pensioners pay'. **2** swaps the two drivers: under fiscal dominance policy is set *not* by the inflation target *but* by debt affordability. **4** contradicts 'rising interest costs eat into the budget'. Trap: option (a) for readers who skim the definition in 2.",
+     "topic": "CSAT · Reading Comprehension · Inference (valid conclusions)",
+     "confidence": "high",
+     "why": "2026 made inference/conclusion the dominant RC stem (12 of 23 RC items), mostly with 3–4 statements and codes such as '1 and 2 only | 2, 3 and 4'; Set B mirrors this.",
+     "related_pyq": [
+      "2026 Q6: valid conclusions on the Kalagram feature (4 statements)",
+      "2026 Q26: valid conclusions",
+      "2024 Q3–4: fiscal spending, inflation and monetary policy (inference, assumptions)"
+     ]
+    },
+    {
+     "no": 8,
+     "text": "Passage :\n\nWhen a government runs large deficits year after year, the central bank cannot remain a bystander. Heavier borrowing pushes up the yield the state must offer on its bonds. If the central bank buys those bonds to hold yields down, it adds liquidity that can feed inflation; if it refuses, rising interest costs eat into the budget and crowd out spending on schools and roads. Economists call the extreme case 'fiscal dominance', in which monetary policy is set not by the inflation target but by the need to keep the debt affordable. In some economies, interest payments already absorb more than a fifth of government revenue. Inflation briefly lightens the real burden of debt, but savers and pensioners pay for that relief. A credible path of deficit reduction, announced in advance and then honoured, is therefore the best ally a central bank can have.\n\nWith reference to the above passage, the following assumptions have been made :\n\n1. Expectations about future government borrowing influence how monetary policy can be conducted today.\n\n2. A central bank can always keep both inflation and bond yields low, whatever the size of the government's deficit.\n\nWhich of the assumptions given above is/are valid?",
+     "options": {
+      "a": "1 only",
+      "b": "2 only",
+      "c": "Both 1 and 2",
+      "d": "Neither 1 nor 2"
+     },
+     "answer": "a",
+     "explanation": "**1** is valid: the writer values a path 'announced in advance', which helps only if expectations of future borrowing matter for today's policy. **2** is contrary to the passage, whose whole point is that large deficits force a trade-off between yields and inflation. Hence 1 only.",
+     "topic": "CSAT · Reading Comprehension · Assumption",
+     "confidence": "high",
+     "why": "The 1/2 assumption stem was 13 of 29 RC items in 2025 and recurs in 2023 (Q31, Q33, Q63, Q64) and 2026 (Q17, Q31); 'Neither' and 'Both' are the most frequent keys 2022–2026.",
+     "related_pyq": [
+      "2025 Q2: validity of two assumptions",
+      "2026 Q31: valid assumptions",
+      "2024 Q3–4: fiscal spending, inflation and monetary policy (inference, assumptions)"
+     ]
+    },
+    {
+     "no": 9,
+     "text": "Between 3 o'clock and 4 o'clock, the hour hand and the minute hand of a clock make an angle of exactly 40° at two moments. How many minutes apart are these two moments?",
+     "options": {
+      "a": "12 8/11",
+      "b": "13 7/11",
+      "c": "14 2/11",
+      "d": "14 6/11"
+     },
+     "answer": "d",
+     "explanation": "At m minutes past 3 the angle is |90 − 5·5m|°. Setting it to 40: m = 50/5·5 = 9 1/11 or m = 130/5·5 = 23 7/11.\n\nGap = 23 7/11 − 9 1/11 = 14 6/11 minutes → (d). (In general the two moments are 2θ/5·5 apart.)",
+     "topic": "CSAT · Quantitative Aptitude · Clocks (angle between hands)",
+     "confidence": "medium",
+     "why": "Clock-angle items are 60–83% easy in our tags and recur in older papers; a two-moment variant fits the Set B multi-step style.",
+     "related_pyq": [
+      "2022 Q46: clock offset from trip times"
+     ]
+    },
+    {
+     "no": 10,
+     "text": "p and q are prime numbers such that p < q < 30. For how many pairs (p, q) is p² + q also a prime number?",
+     "options": {
+      "a": "4",
+      "b": "5",
+      "c": "6",
+      "d": "More than 6"
+     },
+     "answer": "a",
+     "explanation": "If p and q are both odd, p² + q is even and greater than 2, so not prime. Since p < q, q cannot be 2; hence p = 2.\n\n4 + q for q = 3, 5, 7, 11, 13, 17, 19, 23, 29 gives 7, 9, 11, 15, 17, 21, 23, 27, 33. Primes: 7, 11, 17, 23.\n\n4 pairs → (a).",
+     "topic": "CSAT · Quantitative Aptitude · Number system (primes and parity)",
+     "confidence": "high",
+     "why": "Prime-expression counts: 2025 Q27 (p² + k prime below 30), 2025 Q6 (primes in AP), 2024 Q67 (DS on three primes with prime sum).",
+     "related_pyq": [
+      "2025 Q27: p² + k prime and less than 30",
+      "2025 Q6: primes below 20 in arithmetic progression"
+     ]
+    },
+    {
+     "no": 11,
+     "text": "Eight persons A, B, C, D, E, F, G and H sit around a round table in eight seats placed at equal distances from one another. C is adjacent to both A and E. B is adjacent to both D and G. H sits opposite E. G is not adjacent to H. If, while going clockwise around the table from A, one meets C before meeting F, then how many persons does G cross while moving clockwise around the table before meeting H?",
+     "options": {
+      "a": "4",
+      "b": "1",
+      "c": "2",
+      "d": "5"
+     },
+     "answer": "c",
+     "explanation": "A–C–E and D–B–G are blocks of three with C and B in the middle. Put E at seat 0 and H opposite at seat 4 (seats numbered clockwise).\n\nIf C, A are at 1, 2, the free seats are 3, 5, 6, 7; the D–B–G block takes 5–6–7, G must avoid H → G 7, B 6, D 5, F 3. But then, clockwise from A, F (seat 3) comes before C → rejected.\n\nSo C, A are at 7, 6: the block takes 1–2–3 with G at 1 (away from H), B 2, D 3, F 5. Clockwise from G: B, D, then H → 2 persons → (c). Trap: 4 (counting anticlockwise).",
+     "topic": "CSAT · Logical Reasoning · Seating arrangement (circular, 8 persons)",
+     "confidence": "high",
+     "why": "An 8-person round table with 'adjacent to both' clues and a clockwise condition was 2026 Q14; circular seating appears in most recent papers.",
+     "related_pyq": [
+      "2026 Q14: eight persons P–W, clockwise count from Q to W"
+     ]
+    },
+    {
+     "no": 12,
+     "text": "How many 3-digit numbers are there which are equal to 19 times the sum of their digits?",
+     "options": {
+      "a": "11",
+      "b": "10",
+      "c": "6",
+      "d": "5"
+     },
+     "answer": "a",
+     "explanation": "100a + 10b + c = 19(a + b + c) → 81a = 9b + 18c → 9a = b + 2c.\n\na = 1: b + 2c = 9 → c = 0 to 4 → 5 numbers (190, 171, 152, 133, 114).\na = 2: b + 2c = 18 → c = 5 to 9 → 5 numbers (285, 266, 247, 228, 209).\na = 3: b + 2c = 27 → only b = c = 9 → 399.\n\nTotal 11 → (a). Trap: 10 (missing 399).",
+     "topic": "CSAT · Quantitative Aptitude · Digits & number formation (number vs digit sum)",
+     "confidence": "medium",
+     "why": "Number-to-digit-sum relations: 2023 Q10 (least ratio of a 3-digit number to its digit sum), 2023 Q59 (DS on digit sum = product), 2026 Q66 (reversed digits).",
+     "related_pyq": [
+      "2023 Q10: 3-digit number with least number/digit-sum ratio",
+      "2026 Q66: A − B multiple of 27 for reversed digits"
+     ]
+    },
+    {
+     "no": 13,
+     "text": "Passage :\n\nEconomists once expected poor countries to grow faster than rich ones simply because they had less capital: each new machine adds more output where machines are scarce. The evidence is kinder to a conditional version of this idea. Poorer economies do catch up, but only towards a level set by their own institutions, skills and openness. Manufacturing has long been the fastest route, because a factory worker in a developing country can quickly approach the productivity of workers abroad once the same machines are installed, even while the rest of the economy lags. Services were thought incapable of such convergence. Digital trade is now challenging that view: software, design and back-office work show catch-up rates comparable to those of manufacturing in some studies. Whether these activities can absorb workers with modest education, as factories once did, remains the unanswered question.\n\nWhich one of the following statements best reflects the crux of the passage?",
+     "options": {
+      "a": "Poor countries grow faster than rich ones because each new machine adds more output where capital is scarce.",
+      "b": "Catch-up is conditional; tradable digital services may now offer a route like manufacturing, but whether they can employ less-educated workers is unresolved.",
+      "c": "Digital trade has made manufacturing irrelevant to the convergence of poor and rich economies.",
+      "d": "Institutions and skills matter more than technology in raising a country's productivity."
+     },
+     "answer": "b",
+     "explanation": "(b) carries the whole arc: conditional convergence → manufacturing as the old route → digital services as a possible new one → the open question about absorbing workers. (a) is the *unconditional* idea the passage says the evidence does not support. (c) overstates ('irrelevant'); (d) is a side detail turned into a comparison the passage never makes.",
+     "topic": "CSAT · Reading Comprehension · Main idea (crux)",
+     "confidence": "high",
+     "why": "Crux/central-idea items are a staple every year (2023 Q13, Q32; 2025 Q33, Q72), though their share fell in 2026.",
+     "related_pyq": [
+      "2025 Q33: crux of the passage",
+      "2023 Q13: crux, food systems and nutrition",
+      "2025 Q21: corollary on growth divergence across sectors"
+     ]
+    },
+    {
+     "no": 14,
+     "text": "Passage :\n\nEconomists once expected poor countries to grow faster than rich ones simply because they had less capital: each new machine adds more output where machines are scarce. The evidence is kinder to a conditional version of this idea. Poorer economies do catch up, but only towards a level set by their own institutions, skills and openness. Manufacturing has long been the fastest route, because a factory worker in a developing country can quickly approach the productivity of workers abroad once the same machines are installed, even while the rest of the economy lags. Services were thought incapable of such convergence. Digital trade is now challenging that view: software, design and back-office work show catch-up rates comparable to those of manufacturing in some studies. Whether these activities can absorb workers with modest education, as factories once did, remains the unanswered question.\n\nWhat is the most logical and rational corollary to the passage?",
+     "options": {
+      "a": "Countries should stop promoting manufacturing and concentrate on software exports.",
+      "b": "Poor countries will soon overtake rich countries in productivity in every sector.",
+      "c": "If digital services are to repeat the role once played by factories, countries will also need ways to bring workers with modest education into them.",
+      "d": "Capital accumulation plays no part in the growth of poor economies."
+     },
+     "answer": "c",
+     "explanation": "A corollary follows from what the passage establishes. Since the open question is whether digital services can absorb workers with modest education, a country relying on them must solve that problem: (c). (a) and (b) are extreme and unsupported; (d) contradicts the opening, which grants capital a role.",
+     "topic": "CSAT · Reading Comprehension · Corollary",
+     "confidence": "low",
+     "why": "Corollary stems are rare but recur (2025 Q21, earlier 2019–2020); one per set is a hedge.",
+     "related_pyq": [
+      "2025 Q21: corollary to a passage on growth divergence",
+      "2025 Q21: corollary on growth divergence across sectors"
+     ]
+    },
+    {
+     "no": 15,
+     "text": "Two blasts are set off at a quarry exactly 10 minutes apart. A sensor fitted on a vehicle that is moving straight towards the quarry at a uniform speed records the sounds of the two blasts 9 minutes 36 seconds apart. The vehicle does not reach the quarry in this period. If the speed of sound is 320 m/s, what is the speed of the vehicle in km per hour?",
+     "options": {
+      "a": "36",
+      "b": "45",
+      "c": "48",
+      "d": "54"
+     },
+     "answer": "c",
+     "explanation": "The second sound arrives 24 s 'early' because the vehicle has moved closer; that saving equals the distance the vehicle covered between the two recordings.\n\nDistance = 320 × 24 = 7,680 m, covered in 576 s → 13⅓ m/s = 13⅓ × 18/5 = 48 km/h → (c).",
+     "topic": "CSAT · Quantitative Aptitude · Time-speed-distance (sound delay)",
+     "confidence": "medium",
+     "why": "2026 Q41 (explosion, sound sensor and drones) made sound-delay TSD a live type; event-plus-sensor framing fits the 2026 style.",
+     "related_pyq": [
+      "2026 Q41: explosion heard at a camp, drones sent to the spot"
+     ]
+    },
+    {
+     "no": 16,
+     "text": "In a family, A is the father of B. C is the sister of B. D is the mother of A, and E is the husband of D. F is the son of C.\n\nHow many of the following statements are definitely true?\n\n1. E is the grandfather of C.\n\n2. B is the uncle of F.\n\n3. F is the nephew of B.\n\n4. D is the grandmother of F.\n\nSelect the correct answer using the code given below.",
+     "options": {
+      "a": "Only one",
+      "b": "Only two",
+      "c": "Only three",
+      "d": "All four"
+     },
+     "answer": "b",
+     "explanation": "E and D are A's parents; A's children are B and C; C's son is F.\n\n1: C is A's daughter and A is E's son → E is C's grandfather → true.\n\n2: B's gender is not given; B could be F's aunt → not definite.\n\n3: F is male and is the child of B's sister → F is B's nephew whatever B's gender → true.\n\n4: D is A's mother, A is C's father, C is F's mother → D is F's great-grandmother, not grandmother → false.\n\nTwo statements (1 and 3) → (b). Trap: treating 2 and 3 as equivalent.",
+     "topic": "CSAT · Logical Reasoning · Blood relations (definitely true statements)",
+     "confidence": "medium",
+     "why": "'How many of the following are definitely true' blood-relation items: 2025 Q55; relation items also 2026 Q44 and 2023 Q39 (DS).",
+     "related_pyq": [
+      "2025 Q55: P is the brother of Q and R… how many definitely true",
+      "2026 Q44: how is Q related to S"
+     ]
+    },
+    {
+     "no": 17,
+     "text": "x, y and z are positive integers such that x + 2y + 3z = 30. What is the maximum possible value of xyz?",
+     "options": {
+      "a": "150",
+      "b": "160",
+      "c": "162",
+      "d": "165"
+     },
+     "answer": "d",
+     "explanation": "xyz = (x)(2y)(3z)/6. With x + 2y + 3z = 30 the product is largest when x, 2y, 3z are close to 10, but 2y must be even and 3z a multiple of 3.\n\nCandidates: (x, 2y, 3z) = (11, 10, 9) → 11 × 5 × 3 = 165; (9, 12, 9) → 162; (10, 8, 12) and (8, 10, 12) → 160.\n\nMaximum 165 → (d). Trap: 162 or 160 from forcing 'nice' values.",
+     "topic": "CSAT · Quantitative Aptitude · Inequalities & max-min (integer optimisation)",
+     "confidence": "medium",
+     "why": "Max–min items with integer variables: 2023 Q26 ((p + q)(r + s) with distinct digits), 2025 Q76–77, 2026 Q29 (xy + z with distinct values 2–5).",
+     "related_pyq": [
+      "2026 Q29: largest and smallest value of xy + z",
+      "2023 Q26: greatest value of (p + q)(r + s)"
+     ]
+    },
+    {
+     "no": 18,
+     "text": "P and Q start running at the same time from the same point of a circular track, in the same direction, each at a uniform speed. When P completes 5 rounds, Q completes 3 rounds. At the moment Q completes 6 rounds, P turns back and runs in the opposite direction at his same speed, while Q continues as before. They stop when Q completes 11 rounds. How many times do P and Q meet after the start? (A meeting at the moment P turns back counts once.)",
+     "options": {
+      "a": "18",
+      "b": "17",
+      "c": "16",
+      "d": "13"
+     },
+     "answer": "b",
+     "explanation": "Take P = 5 and Q = 3 rounds per unit time. Q completes 6 rounds at t = 2; P has done 10 rounds, so both are at the start point: a meeting.\n\nPhase 1 (same direction, relative speed 2 rounds/unit, 0 < t ≤ 2): meetings at t = 0·5, 1, 1·5, 2 → 4.\n\nPhase 2 (opposite, relative speed 8, from t = 2 to t = 11/3, i.e. 5/3 unit): 8 × 5/3 = 13·33 → 13 more meetings, none at the stopping instant.\n\nTotal 17 → (b). Traps: 16 (missing the meeting at the turn), 18 (rounding 13·33 up).",
+     "topic": "CSAT · Quantitative Aptitude · Time-speed-distance (circular track, direction change)",
+     "confidence": "medium",
+     "why": "2026 Q37 (runners on a circular track, one reverses at double speed) and 2025 Q37 (crossings between two times); circular-track items are in the hard 15–28% band.",
+     "related_pyq": [
+      "2026 Q37: X and Y on a circular track, Y reverses after 5 rounds",
+      "2025 Q37: P and Q crossing on a circular track"
+     ]
+    },
+    {
+     "no": 19,
+     "text": "Passage :\n\nEvery morning Dinanath sat on the raised platform of his shop with a ledger as thick as a brick, and the village came to him the way water runs to the lowest field. He never raised his voice. He lent to the widow for her daughter's wedding and to the potter whose kiln had cracked, and he smiled as he wrote, for every smile was entered somewhere in red ink. When the rains failed, he forgave a month's interest to three families, and the temple priest praised his generosity at the evening prayer. Dinanath bowed his head. He knew that a debtor who is grateful returns sooner than one who is afraid, and that a month forgiven now would be a field mortgaged later. His kindness was real; it was simply never free.\n\nWhich of the following conclusions is/are valid?\n\n1. Dinanath's forgiveness of interest was partly calculated to secure repayment and future gain.\n\n2. The villagers approached Dinanath chiefly because they were afraid of him.\n\n3. The public praise of Dinanath's generosity did not capture the whole of his motive.\n\n4. The writer presents Dinanath's kindness as entirely a pretence.\n\nSelect the correct answer using the code given below.",
+     "options": {
+      "a": "1 only",
+      "b": "1 and 3 only",
+      "c": "1, 3 and 4",
+      "d": "2 and 4"
+     },
+     "answer": "b",
+     "explanation": "**1**: 'a month forgiven now would be a field mortgaged later' shows calculation. **3**: the priest praised generosity while Dinanath 'bowed his head', knowing the gain behind it. **2** is wrong: he 'never raised his voice', and he prefers grateful debtors to afraid ones; the villagers come out of need. **4** is the trap: 'His kindness was real; it was simply never free'. Real, not a pretence.",
+     "topic": "CSAT · Reading Comprehension · Inference (valid conclusions)",
+     "confidence": "high",
+     "why": "2026 made inference/conclusion the dominant RC stem (12 of 23 RC items), mostly with 3–4 statements and codes such as '1 and 2 only | 2, 3 and 4'; Set B mirrors this.",
+     "related_pyq": [
+      "2026 Q6: valid conclusions on the Kalagram feature (4 statements)",
+      "2026 Q26: valid conclusions",
+      "2026 Q54: conclusions from a literary excerpt (Godaan, a landlord's character)"
+     ]
+    },
+    {
+     "no": 20,
+     "text": "Passage :\n\nEvery morning Dinanath sat on the raised platform of his shop with a ledger as thick as a brick, and the village came to him the way water runs to the lowest field. He never raised his voice. He lent to the widow for her daughter's wedding and to the potter whose kiln had cracked, and he smiled as he wrote, for every smile was entered somewhere in red ink. When the rains failed, he forgave a month's interest to three families, and the temple priest praised his generosity at the evening prayer. Dinanath bowed his head. He knew that a debtor who is grateful returns sooner than one who is afraid, and that a month forgiven now would be a field mortgaged later. His kindness was real; it was simply never free.\n\nIn the context of the passage, what does the phrase 'the village came to him the way water runs to the lowest field' most likely convey?",
+     "options": {
+      "a": "The villagers turned to Dinanath as naturally and unavoidably as water flows downhill, because their needs left them little choice.",
+      "b": "Dinanath's shop stood at the lowest point of the village.",
+      "c": "Dinanath looked down upon the villagers who borrowed from him.",
+      "d": "Dinanath supplied water to the villagers' fields in years of drought."
+     },
+     "answer": "a",
+     "explanation": "The simile is about inevitability: water does not choose to run downhill, and the needy (the widow, the potter) have nowhere else to go. (b) and (d) read the image literally; (c) borrows 'lowest' to impute contempt, which the passage never shows.",
+     "topic": "CSAT · Reading Comprehension · Figurative phrase in context",
+     "confidence": "medium",
+     "why": "2026 had two figurative-meaning items (Q61 'mild surrender', Q62 'unexpected ace'), a new type worth one or two items per set.",
+     "related_pyq": [
+      "2026 Q62: meaning of 'unexpected ace' in context",
+      "2026 Q61: interpretation of figurative lines",
+      "2026 Q54: conclusions from a literary excerpt (Godaan, a landlord's character)"
+     ]
+    },
+    {
+     "no": 21,
+     "text": "Passage :\n\nEvery morning Dinanath sat on the raised platform of his shop with a ledger as thick as a brick, and the village came to him the way water runs to the lowest field. He never raised his voice. He lent to the widow for her daughter's wedding and to the potter whose kiln had cracked, and he smiled as he wrote, for every smile was entered somewhere in red ink. When the rains failed, he forgave a month's interest to three families, and the temple priest praised his generosity at the evening prayer. Dinanath bowed his head. He knew that a debtor who is grateful returns sooner than one who is afraid, and that a month forgiven now would be a field mortgaged later. His kindness was real; it was simply never free.\n\nWhich of the following statements is/are not correct?\n\n1. Dinanath lent money to a potter whose kiln had cracked.\n\n2. When the rains failed, Dinanath forgave two months' interest to three families.\n\n3. The temple priest criticised Dinanath at the evening prayer.\n\n4. Dinanath forgave interest to some families in a year when the rains failed.\n\nSelect the correct answer using the code given below.",
+     "options": {
+      "a": "2 only",
+      "b": "2 and 3 only",
+      "c": "1, 2 and 3",
+      "d": "3 and 4"
+     },
+     "answer": "b",
+     "explanation": "**2** misquotes the number (the passage says 'a month's interest'). **3** reverses the priest's response (he *praised* the generosity). 1 and 4 are stated. Trap: (a) for readers who catch the number but not the reversal.",
+     "topic": "CSAT · Reading Comprehension · Detail check (not correct)",
+     "confidence": "high",
+     "why": "'Not correct' detail checks with altered qualifiers and numbers appeared three times in 2026 (Q7, Q32, Q55); 6 of 23 RC items in 2026 were detail checks.",
+     "related_pyq": [
+      "2026 Q7: which statement is not correct (Kalagram)",
+      "2026 Q32: not-correct statements on AI in agriculture",
+      "2026 Q54: conclusions from a literary excerpt (Godaan, a landlord's character)"
+     ]
+    },
+    {
+     "no": 22,
+     "text": "A cuboid of dimensions 6 cm × 4 cm × 2 cm is painted on all its faces: the two 6 cm × 4 cm faces red, the two 6 cm × 2 cm faces green and the two 4 cm × 2 cm faces blue. It is then cut into 48 cubes, each of side 1 cm. How many of these cubes have exactly two different colours on them?",
+     "options": {
+      "a": "24",
+      "b": "16",
+      "c": "20",
+      "d": "32"
+     },
+     "answer": "a",
+     "explanation": "The thickness is 2 cm, so every small cube lies in the top or the bottom layer and carries red.\n\nIn each 6 × 4 layer: cubes on a long (green) edge but not at a corner = 2 × 4 = 8; cubes on a short (blue) edge but not at a corner = 2 × 2 = 4. These carry exactly red + one other colour → 12 per layer.\n\nTwo layers → 24 → (a). Traps: 16 (green edges only), 32 (adding the 8 three-colour corner cubes).",
+     "topic": "CSAT · Logical Reasoning · Cubes (painted cuboid, colours)",
+     "confidence": "medium",
+     "why": "Painted cuboid / cube-cutting items every year: 2023 Q18 and Q79 (7 × 5 × 3 cuboid in three colours), 2024 Q5, 2025 Q15, 2026 Q24.",
+     "related_pyq": [
+      "2023 Q79: 7 cm × 5 cm × 3 cm cuboid painted red, green, blue",
+      "2025 Q15: painted cube cut into 60 pieces"
+     ]
+    },
+    {
+     "no": 23,
+     "text": "How many sets {a, b, c} of three distinct natural numbers are there whose LCM is 105 and whose HCF is 1?",
+     "options": {
+      "a": "28",
+      "b": "32",
+      "c": "36",
+      "d": "More than 36"
+     },
+     "answer": "b",
+     "explanation": "105 = 3 × 5 × 7. For LCM 105 each prime must divide at least one of the three numbers; for HCF 1 it must not divide all three. So each prime goes to a non-empty proper subset of the three places: 6 ways each → 6^3 = 216 ordered triples.\n\nTriples with two equal entries: a = b needs each prime in {a, b} or in {c} only → 2^3 = 8; likewise for b = c and a = c → 24 (all three equal is impossible).\n\nDistinct ordered triples = 192; as sets 192 ÷ 6 = 32 → (b). Trap: 36 (216 ÷ 6, without removing repeats).",
+     "topic": "CSAT · Quantitative Aptitude · LCM-HCF (triples with given LCM)",
+     "confidence": "medium",
+     "why": "2025 Q28 asked for sets with LCM 1001 and HCF 1 (key 'More than 8'); LCM/HCF items appear in 2022, 2023, 2024, 2025 and 2026.",
+     "related_pyq": [
+      "2025 Q28: sets of three positive integers with LCM 1001 and HCF 1"
+     ]
+    },
+    {
+     "no": 24,
+     "text": "N = 999…9 × 47, where the first factor is the number formed by writing the digit 9 fifty times. What is the sum of the digits of N?",
+     "options": {
+      "a": "450",
+      "b": "441",
+      "c": "459",
+      "d": "461"
+     },
+     "answer": "a",
+     "explanation": "999…9 (50 nines) × 47 = 47 × 10^50 − 47 = 46 followed by 48 nines followed by 53.\n\nDigit sum = 4 + 6 + 48 × 9 + 5 + 3 = 450 → (a). (For any k < 10^n, the digit sum of k × (10^n − 1) is 9n.)\n\nTraps: 441 (counting 49 nines), 461 (writing 47 + 9 × 46).",
+     "topic": "CSAT · Quantitative Aptitude · Number system (digit sum of a product)",
+     "confidence": "medium",
+     "why": "Digit-sum and repunit items: 2023 Q28 (111111111², digit sum 81), 2023 Q27 (99 nines mod 13), 2025 Q40 (digits of √12345678987654321).",
+     "related_pyq": [
+      "2023 Q28: digit sum of 111111111 × 111111111",
+      "2025 Q40: N² = 12345678987654321"
+     ]
+    },
+    {
+     "no": 25,
+     "text": "The following string of 15 characters is formed by writing a certain block of the characters a, b and c two or more times in succession. Some characters are hidden and shown as × :\n\na × × × a × c × × × × × b b ×\n\nWhat are the 4th and the 10th characters from the left, respectively?",
+     "options": {
+      "a": "ab",
+      "b": "ba",
+      "c": "bb",
+      "d": "ca"
+     },
+     "answer": "b",
+     "explanation": "15 = 3 × 5 = 5 × 3, so the block has length 3 or 5 (length 1 is ruled out by a ≠ c).\n\nLength 3 would make positions 1 and 7 equal, but they are a and c → the block has length 5, and the string is a c b b a repeated thrice (positions 1, 6, 11 = a; 2, 7, 12 = c; 3, 8, 13 = b; 4, 9, 14 = b; 5, 10, 15 = a).\n\n4th = b, 10th = a → 'ba' → (b).",
+     "topic": "CSAT · Logical Reasoning · Series (repeating pattern with blanks)",
+     "confidence": "high",
+     "why": "Letter-pattern strings with blanks appear every year: 2023 Q75, 2024 Q24, 2025 Q30, 2026 Q18 (block of a and b).",
+     "related_pyq": [
+      "2026 Q18: × b × a × a × × a × a × bab",
+      "2025 Q30: AB_CC_A_BCCC_BBC_C"
+     ]
+    },
+    {
+     "no": 26,
+     "text": "What is the largest integer k such that 12^k divides 50! (that is, 1 × 2 × 3 × … × 50)?",
+     "options": {
+      "a": "22",
+      "b": "23",
+      "c": "24",
+      "d": "47"
+     },
+     "answer": "a",
+     "explanation": "12 = 2^2 × 3.\n\nPower of 2 in 50! = 25 + 12 + 6 + 3 + 1 = 47 → at most 23 copies of 2^2.\nPower of 3 in 50! = 16 + 5 + 1 = 22.\n\nk = min(23, 22) = 22 → (a). Trap: 23 (checking only the 2s).",
+     "topic": "CSAT · Quantitative Aptitude · Number system (prime power in a factorial)",
+     "confidence": "high",
+     "why": "Factorial prime powers: 2022 Q74 (3^m in 15!), 2024 Q9 (trailing zeros), 2025 Q35 (35^n), 2026 Q19 (10^m); the binding prime is the classic trap.",
+     "related_pyq": [
+      "2022 Q74: 15! = 3^m × n",
+      "2025 Q35: maximum n such that a product is divisible by 35^n"
+     ]
+    },
+    {
+     "no": 27,
+     "text": "Passage :\n\nFor nine days each winter, the hill town of Tamsing turns into what its organisers call 'a museum that breathes'. Fourteen villages send their dancers, weavers and cooks, and about 300 artisans work in open courtyards rather than behind glass. The grounds are divided into four zones, namely loom, kiln, kitchen and stage, each laid out like the courtyard of a traditional house. Visitors can watch a shawl grow by a few inches an hour or sit with a potter at the wheel. Only two of the fourteen villages still perform the bamboo-mask dance, and the festival pays their troupes for a full year of rehearsal. Critics worry that performances staged for tourists lose their meaning. The organisers reply that a tradition nobody watches is a tradition nobody inherits.\n\nWhich one of the following statements is not correct?",
+     "options": {
+      "a": "Artisans at the festival work in open courtyards rather than behind glass.",
+      "b": "The festival grounds are divided into four zones.",
+      "c": "Three of the fourteen villages still perform the bamboo-mask dance.",
+      "d": "The festival pays the mask-dance troupes for a full year of rehearsal."
+     },
+     "answer": "c",
+     "explanation": "The passage says *only two* of the fourteen villages still perform the dance; (c) changes the number by one notch. (a), (b) and (d) are stated.",
+     "topic": "CSAT · Reading Comprehension · Detail check (not correct)",
+     "confidence": "high",
+     "why": "'Not correct' detail checks with altered qualifiers and numbers appeared three times in 2026 (Q7, Q32, Q55); 6 of 23 RC items in 2026 were detail checks.",
+     "related_pyq": [
+      "2026 Q7: which statement is not correct (Kalagram)",
+      "2026 Q32: not-correct statements on AI in agriculture",
+      "2026 Q6–7: Kalagram feature at the Maha Kumbh (sports/culture feature)"
+     ]
+    },
+    {
+     "no": 28,
+     "text": "Passage :\n\nFor nine days each winter, the hill town of Tamsing turns into what its organisers call 'a museum that breathes'. Fourteen villages send their dancers, weavers and cooks, and about 300 artisans work in open courtyards rather than behind glass. The grounds are divided into four zones, namely loom, kiln, kitchen and stage, each laid out like the courtyard of a traditional house. Visitors can watch a shawl grow by a few inches an hour or sit with a potter at the wheel. Only two of the fourteen villages still perform the bamboo-mask dance, and the festival pays their troupes for a full year of rehearsal. Critics worry that performances staged for tourists lose their meaning. The organisers reply that a tradition nobody watches is a tradition nobody inherits.\n\nWhich of the following statements is/are correct?\n\n1. The phrase 'a museum that breathes' suggests that heritage is shown being practised by living people rather than kept as objects on display.\n\n2. The organisers' reply, 'a tradition nobody watches is a tradition nobody inherits', implies that an audience can help pass a tradition on to the next generation.\n\n3. The phrase 'watch a shawl grow' implies that the shawls on display are made of a material that expands after weaving.\n\nSelect the correct answer using the code given below.",
+     "options": {
+      "a": "1 only",
+      "b": "2 and 3",
+      "c": "1, 2 and 3",
+      "d": "1 and 2 only"
+     },
+     "answer": "d",
+     "explanation": "**1**: artisans work 'in open courtyards rather than behind glass', so the museum is alive. **2**: the reply answers the critics by tying viewers to inheritance. **3** reads a figure literally: the shawl 'grows' because it is being woven a few inches an hour.",
+     "topic": "CSAT · Reading Comprehension · Figurative phrase in context",
+     "confidence": "medium",
+     "why": "2026 had two figurative-meaning items (Q61 'mild surrender', Q62 'unexpected ace'), a new type worth one or two items per set.",
+     "related_pyq": [
+      "2026 Q62: meaning of 'unexpected ace' in context",
+      "2026 Q61: interpretation of figurative lines",
+      "2026 Q6–7: Kalagram feature at the Maha Kumbh (sports/culture feature)"
+     ]
+    },
+    {
+     "no": 29,
+     "text": "A 4-digit number has the form ABBA, where A and B are digits (not necessarily distinct) and A ≠ 0. Consider the following statements :\n\n1. ABBA is always divisible by 11.\n\n2. ABBA is divisible by 7 if and only if B is 0 or 7.\n\n3. There are exactly two values of B for which ABBA is divisible by 13.\n\nWhich of the statements given above is/are correct?",
+     "options": {
+      "a": "1 only",
+      "b": "1 and 2 only",
+      "c": "1 and 3 only",
+      "d": "1, 2 and 3"
+     },
+     "answer": "b",
+     "explanation": "ABBA = 1000A + 100B + 10B + A = 1001A + 110B = 11(91A + 10B) → 1 is correct.\n\n1001A is a multiple of 7 and 13. 110B is a multiple of 7 only when B is 0 or 7 → 2 is correct.\n\n110 ≡ 6 (mod 13), so 13 | 110B only when B = 0: one value, not two → 3 is wrong. Answer (b).",
+     "topic": "CSAT · Quantitative Aptitude · Divisibility & remainders (palindromic numbers)",
+     "confidence": "medium",
+     "why": "Form-based divisibility appears in 2023 Q17 (XYZXYZ), 2025 Q47 (QQQ and 481) and 2026 Q60 (divisibility by 11); statement-code maths is now routine.",
+     "related_pyq": [
+      "2023 Q17: XYZXYZ divisible by 7, 11 and 13",
+      "2025 Q47: HCF of QQQ and 481"
+     ]
+    },
+    {
+     "no": 30,
+     "text": "In the following equation, P stands for ÷, Q for +, R for × and S for − :\n\n18 P 6 Q 4 R 3 S 12 = 13\n\nWhich one of the following interchanges of two symbols will make the equation correct?",
+     "options": {
+      "a": "Q and S",
+      "b": "Q and R",
+      "c": "R and P",
+      "d": "P and S"
+     },
+     "answer": "d",
+     "explanation": "As written: 18 ÷ 6 + 4 × 3 − 12 = 3 + 12 − 12 = 3.\n\n(a) Q↔S: 18 ÷ 6 − 4 × 3 + 12 = 3. (b) Q↔R: 18 ÷ 6 × 4 + 3 − 12 = 3. (c) R↔P: 18 × 6 + 4 ÷ 3 − 12 ≈ 97·3.\n\n(d) P↔S: 18 − 6 + 4 × 3 ÷ 12 = 18 − 6 + 1 = 13 ✓ → (d).",
+     "topic": "CSAT · Logical Reasoning · Symbol-operation substitution",
+     "confidence": "high",
+     "why": "Symbol substitution and operator items: 2023 Q24 and Q70, 2024 Q75 (a + b means a − b…), 2025 Q38 (P = +, Q = −, R = ×, S = ÷).",
+     "related_pyq": [
+      "2025 Q38: P = +, Q = −, R = ×, S = ÷; insert notations",
+      "2024 Q75: if a + b means a − b…"
+     ]
+    },
+    {
+     "no": 31,
+     "text": "a and b are natural numbers with a < b, whose HCF is 6 and whose LCM is 180. Consider the following statements :\n\nI. There are exactly three such pairs (a, b).\n\nII. For every such pair, b − a is a multiple of 12.\n\nWhich of the statements given above is/are correct?",
+     "options": {
+      "a": "I only",
+      "b": "II only",
+      "c": "Both I and II",
+      "d": "Neither I nor II"
+     },
+     "answer": "d",
+     "explanation": "a = 6m, b = 6n with m < n co-prime and mn = 180/6 = 30: (m, n) = (1, 30), (2, 15), (3, 10), (5, 6).\n\nPairs: (6, 180), (12, 90), (18, 60), (30, 36): four pairs → I is wrong.\n\nDifferences 174, 78, 42, 6: 6 (and 174, 78, 42) are not multiples of 12 → II is wrong. Answer (d).",
+     "topic": "CSAT · Quantitative Aptitude · LCM-HCF (pairs with given HCF and LCM)",
+     "confidence": "medium",
+     "why": "HCF × LCM statement items: 2026 Q59 (HCF × LCM is the cube of one number, I/II code), 2024 Q19, 2025 Q47; 'Neither' is the most common key in I/II items (13 of 40, 2022–2026).",
+     "related_pyq": [
+      "2026 Q59: HCF × LCM equals the cube of one of the numbers"
+     ]
+    },
+    {
+     "no": 32,
+     "text": "In an election between two candidates, 20% of the registered voters did not vote and 5% of the votes cast were declared invalid. There was no NOTA option. The winner got 55% of the valid votes and won by 3,800 votes. How many voters were registered?",
+     "options": {
+      "a": "40,000",
+      "b": "45,000",
+      "c": "47,500",
+      "d": "50,000"
+     },
+     "answer": "d",
+     "explanation": "Valid votes = 0·80 × 0·95 × R = 0·76R. Margin = (55% − 45%) of valid = 0·076R = 3,800.\n\nR = 50,000 → (d). Traps: 47,500 (dropping the 5% invalid step: 0·08R = 3,800), 40,000 (taking the margin as 10% of the votes cast).",
+     "topic": "CSAT · Quantitative Aptitude · Percentages (two-step election)",
+     "confidence": "medium",
+     "why": "2022 Q64 (80% turnout, X got 56% and won by 1,440) is the model; two-step percentage items appear most years (2024 Q26–28, 2026 Q43).",
+     "related_pyq": [
+      "2022 Q64: election with 80% turnout and a 1,440-vote margin"
+     ]
+    },
+    {
+     "no": 33,
+     "text": "Passage :\n\nDengue and tuberculosis test a surveillance system in opposite ways. Dengue arrives in bursts: cases can double within two weeks around the peak of the monsoon, so a report that reaches the district office a month late describes an outbreak that is already over. Dengue surveillance needs speed, even at some cost to accuracy. Tuberculosis moves slowly and hides; a patient may cough for months before reaching a clinic, and many patients are treated by private practitioners who never report them. Here the weakness is not delay but omission. Where private doctors were required to notify cases and were paid a small sum for each notification, reported cases rose sharply without any change in the true burden of disease. A single dashboard that treats both diseases alike, counting cases weekly and nothing more, will therefore serve neither well.\n\nWhich of the following inferences is/are correct?\n\n1. For dengue, a timely but approximate report is more useful than an accurate but late one.\n\n2. The rise in reported tuberculosis cases after notification was made compulsory shows that the disease was spreading faster.\n\n3. Missing cases are a bigger weakness in tuberculosis surveillance than in dengue surveillance.\n\n4. Weekly case counts are adequate for tuberculosis but not for dengue.\n\nSelect the correct answer using the code given below.",
+     "options": {
+      "a": "1 and 3 only",
+      "b": "1 and 2",
+      "c": "3 and 4",
+      "d": "1, 3 and 4"
+     },
+     "answer": "a",
+     "explanation": "**1**: 'speed, even at some cost to accuracy'. **3**: for TB 'the weakness is not delay but omission', for dengue it is delay. **2** swaps cause: cases rose 'without any change in the true burden', i.e. from better reporting. **4**: a weekly-count dashboard 'will serve neither well'.",
+     "topic": "CSAT · Reading Comprehension · Inference (correct inferences)",
+     "confidence": "high",
+     "why": "Inference items with 3–4 statements: 2026 Q28, Q46, Q53, Q64 (12 of 23 RC items were inference/conclusion in 2026).",
+     "related_pyq": [
+      "2026 Q28: logical inferences",
+      "2026 Q64: correct statements with misreading traps"
+     ]
+    },
+    {
+     "no": 34,
+     "text": "Passage :\n\nDengue and tuberculosis test a surveillance system in opposite ways. Dengue arrives in bursts: cases can double within two weeks around the peak of the monsoon, so a report that reaches the district office a month late describes an outbreak that is already over. Dengue surveillance needs speed, even at some cost to accuracy. Tuberculosis moves slowly and hides; a patient may cough for months before reaching a clinic, and many patients are treated by private practitioners who never report them. Here the weakness is not delay but omission. Where private doctors were required to notify cases and were paid a small sum for each notification, reported cases rose sharply without any change in the true burden of disease. A single dashboard that treats both diseases alike, counting cases weekly and nothing more, will therefore serve neither well.\n\nWhich of the following statements is/are not correct?\n\n1. Dengue cases can double within two weeks around the peak of the monsoon.\n\n2. Many tuberculosis patients treated by private practitioners are not reported.\n\n3. Private doctors who failed to notify tuberculosis cases were fined a small sum for each case.\n\n4. The passage recommends a single common dashboard for dengue and tuberculosis.\n\nSelect the correct answer using the code given below.",
+     "options": {
+      "a": "3 only",
+      "b": "1 and 3",
+      "c": "3 and 4 only",
+      "d": "2, 3 and 4"
+     },
+     "answer": "c",
+     "explanation": "**3** turns a payment for notifying into a fine for not notifying. **4** reverses the conclusion (a single dashboard 'will serve neither well'). 1 and 2 are stated.",
+     "topic": "CSAT · Reading Comprehension · Detail check (not correct)",
+     "confidence": "high",
+     "why": "'Not correct' detail checks with altered qualifiers and numbers appeared three times in 2026 (Q7, Q32, Q55); 6 of 23 RC items in 2026 were detail checks.",
+     "related_pyq": [
+      "2026 Q7: which statement is not correct (Kalagram)",
+      "2026 Q32: not-correct statements on AI in agriculture"
+     ]
+    },
+    {
+     "no": 35,
+     "text": "Postage of exactly ₹50 is to be put on a parcel using ₹3, ₹5 and ₹7 stamps only. At least one stamp of each value must be used, and not more than six ₹3 stamps may be used. In how many ways (different combinations of numbers of stamps) can this be done?",
+     "options": {
+      "a": "5",
+      "b": "6",
+      "c": "9",
+      "d": "More than 9"
+     },
+     "answer": "b",
+     "explanation": "Let a, b, c be the numbers of ₹3, ₹5, ₹7 stamps: 3a + 5b + 7c = 50, a, b, c ≥ 1, a ≤ 6.\n\nc = 1: 3a + 5b = 43 → (1, 8), (6, 5); c = 2: 3a + 5b = 36 → (2, 6) [(7, 3) has a > 6]; c = 3: 3a + 5b = 29 → (3, 4) [(8, 1) excluded]; c = 4: 3a + 5b = 22 → (4, 2); c = 5: 3a + 5b = 15 → none; c = 6: 3a + 5b = 8 → (1, 1).\n\nTotal 6 → (b). Trap: 9 (ignoring the six-stamp limit, which removes (7, 3, 2), (8, 1, 3), (11, 2, 1)).",
+     "topic": "CSAT · Quantitative Aptitude · Diophantine/integer solutions (stamps with limits)",
+     "confidence": "high",
+     "why": "Coin/weight combination counts with min–max limits: 2022 Q8 (₹50/20/10 notes), 2023 Q69 (silver coins), 2026 Q23 (1, 2, 5, 10 kg weights with 8 to 11 one-kg weights).",
+     "related_pyq": [
+      "2026 Q23: ways to measure 20 kg with 8 to 11 one-kg weights",
+      "2022 Q8: bill of ₹1,840 in ₹50, ₹20, ₹10 notes"
+     ]
+    },
+    {
+     "no": 36,
+     "text": "Ten coins look identical. Nine of them have the same weight, and the tenth is counterfeit: it is either heavier or lighter than each of the others, but it is not known which. Using only a two-pan balance (no weights), what is the minimum number of weighings that guarantees identifying the counterfeit coin and also telling whether it is heavier or lighter?",
+     "options": {
+      "a": "2",
+      "b": "3",
+      "c": "4",
+      "d": "5"
+     },
+     "answer": "b",
+     "explanation": "There are 10 × 2 = 20 possibilities, and each weighing has 3 outcomes; two weighings give only 3² = 9 outcomes < 20, so at least 3 are needed.\n\nThree suffice: weigh 3 v 3. If they balance, the coin is among the other 4 and the 6 weighed coins are genuine; weigh 3 of the 4 against 3 genuine coins and finish with one more weighing. If they do not balance, there are 6 suspects: H1, H2, H3 (possibly heavy) and L1, L2, L3 (possibly light). Weigh H1 + L1 against H2 + L2: each outcome leaves exactly two suspects (H1/L2, H2/L1 or H3/L3), and weighing one of them against a genuine coin settles it.\n\nMinimum = 3 → (b). Trap: 2 (as for 9 coins with a known lighter one).",
+     "topic": "CSAT · Logical Reasoning · Balance weighings (counterfeit coin)",
+     "confidence": "medium",
+     "why": "A minimum-weighings item was 2026 Q51 (seven cubes, one lighter); Set B raises it to an unknown heavier/lighter coin.",
+     "related_pyq": [
+      "2026 Q51: seven cubes, one lighter; minimum weighings"
+     ]
+    },
+    {
+     "no": 37,
+     "text": "A, B and C, working alone, can complete a piece of work in 10, 15 and 20 days, respectively. A alone works on the 1st day, B alone on the 2nd day, C alone on the 3rd day, A alone again on the 4th day, and so on in the same order. Consider the following statements :\n\nI. At the end of the 9th day, 7/20 of the work remains.\n\nII. If the order were C, B, A instead (C alone on the 1st day, and so on), the work would be completed on the 13th day.\n\nWhich of the statements given above is/are correct?",
+     "options": {
+      "a": "I only",
+      "b": "II only",
+      "c": "Both I and II",
+      "d": "Neither I nor II"
+     },
+     "answer": "a",
+     "explanation": "Take the work as 60 units: A, B, C do 6, 4, 3 units a day; one 3-day cycle = 13 units.\n\nI: 3 cycles = 39 units → 21/60 = 7/20 remains → correct.\n\nII: in order C, B, A, 4 cycles = 52 units by day 12; day 13 (C) → 55, day 14 (B) → 59, day 15 (A) → done. Completed on the 15th day, not the 13th → wrong. (In the order A, B, C it ends on day 14.)\n\nAnswer (a).",
+     "topic": "CSAT · Quantitative Aptitude · Time & work (workers on alternate days)",
+     "confidence": "medium",
+     "why": "Rotating-worker items: 2023 Q20 (A, B, C on Mon/Tue/Wed, I/II code), 2024 Q8 (no worker on consecutive hours); time-and-work appears in most years.",
+     "related_pyq": [
+      "2023 Q20: A, B, C work on successive days, which day is the work finished",
+      "2024 Q8: X, Y, Z alternate hours"
+     ]
+    },
+    {
+     "no": 38,
+     "text": "A sum of ₹16,000 is invested at 10% per annum. Consider the following statements :\n\nI. Interest compounded half-yearly for 1 year exceeds the simple interest for 1 year by ₹40.\n\nII. Interest compounded annually for 3 years exceeds the simple interest for 3 years by ₹480.\n\nWhich of the statements given above is/are correct?",
+     "options": {
+      "a": "I only",
+      "b": "II only",
+      "c": "Both I and II",
+      "d": "Neither I nor II"
+     },
+     "answer": "a",
+     "explanation": "I: half-yearly at 5% for 2 periods → 16,000 × 1·05² = 17,640; CI = 1,640, SI = 1,600; difference ₹40 → correct.\n\nII: 16,000 × 1·1³ = 21,296; CI = 5,296, SI = 4,800; difference ₹496, not ₹480 → wrong. (The 480 slip forgets the r³ term: P(3r² + r³) = 16,000 × 0·031 = 496.)\n\nAnswer (a).",
+     "topic": "CSAT · Quantitative Aptitude · Interest (CI vs SI, half-yearly compounding)",
+     "confidence": "medium",
+     "why": "2023 Q44 compared half-yearly with annual compounding; interest items are rare but recur as statement codes.",
+     "related_pyq": [
+      "2023 Q44: half-yearly at R% vs annual at S% giving the same amount"
+     ]
+    },
+    {
+     "no": 39,
+     "text": "Passage :\n\nUnder the draft Groundwater Extraction Rules of a State, every unit drawing groundwater for commercial use is placed in one of three tiers. A 'minor user' draws less than 10 cubic metres a day and needs only to register online. A 'regulated user' draws 10 cubic metres or more, but less than 100, a day; it must obtain a permit, install a meter and file quarterly returns. A 'bulk user' draws 100 cubic metres or more a day; in addition to everything required of a regulated user, it must recharge at least half of what it draws, and its permit lapses after three years unless renewed. A unit's tier is decided by the highest daily draw recorded in the previous year, not by its average draw. In blocks notified as over-exploited, both thresholds are halved, and no new bulk-user permit can be issued.\n\nWhich of the following conclusions is/are valid?\n\n1. In an ordinary block, a unit whose average daily draw last year was 8 cubic metres, but whose highest daily draw was 12 cubic metres, is a regulated user.\n\n2. In an over-exploited block, a unit drawing 6 cubic metres a day needs only to register online.\n\n3. A bulk user must install a meter.\n\nSelect the correct answer using the code given below.",
+     "options": {
+      "a": "1 only",
+      "b": "1 and 3 only",
+      "c": "2 and 3 only",
+      "d": "1, 2 and 3"
+     },
+     "answer": "b",
+     "explanation": "**1**: tier is set by the *highest* daily draw (12 ≥ 10 and < 100), not the average, so regulated user. **2**: in an over-exploited block the thresholds halve to 5 and 50; 6 ≥ 5, so the unit is a regulated user needing a permit. **3**: a bulk user must do 'everything required of a regulated user', which includes a meter. Trap: (d) for readers who forget the halving.",
+     "topic": "CSAT · Reading Comprehension · Inference (valid conclusions)",
+     "confidence": "high",
+     "why": "2026 made inference/conclusion the dominant RC stem (12 of 23 RC items), mostly with 3–4 statements and codes such as '1 and 2 only | 2, 3 and 4'; Set B mirrors this.",
+     "related_pyq": [
+      "2026 Q6: valid conclusions on the Kalagram feature (4 statements)",
+      "2026 Q26: valid conclusions",
+      "2026 Q39: valid conclusions, serious vs heinous offences (JJ Act thresholds)",
+      "2026 Q40: definitions restated"
+     ]
+    },
+    {
+     "no": 40,
+     "text": "Passage :\n\nUnder the draft Groundwater Extraction Rules of a State, every unit drawing groundwater for commercial use is placed in one of three tiers. A 'minor user' draws less than 10 cubic metres a day and needs only to register online. A 'regulated user' draws 10 cubic metres or more, but less than 100, a day; it must obtain a permit, install a meter and file quarterly returns. A 'bulk user' draws 100 cubic metres or more a day; in addition to everything required of a regulated user, it must recharge at least half of what it draws, and its permit lapses after three years unless renewed. A unit's tier is decided by the highest daily draw recorded in the previous year, not by its average draw. In blocks notified as over-exploited, both thresholds are halved, and no new bulk-user permit can be issued.\n\nWhich of the following statements is/are not correct?\n\n1. A regulated user must file returns every quarter.\n\n2. A bulk user must recharge at least half of what it draws.\n\n3. A bulk user's permit lapses after five years unless renewed.\n\n4. In an ordinary block, a unit whose highest daily draw last year was exactly 100 cubic metres is a regulated user.\n\nSelect the correct answer using the code given below.",
+     "options": {
+      "a": "3 only",
+      "b": "4 only",
+      "c": "2, 3 and 4",
+      "d": "3 and 4 only"
+     },
+     "answer": "d",
+     "explanation": "**3** misquotes the period (three years). **4** misreads the boundary: 'regulated' is *less than* 100, and 100 or more is 'bulk'. 1 and 2 are stated.",
+     "topic": "CSAT · Reading Comprehension · Detail check (not correct)",
+     "confidence": "high",
+     "why": "'Not correct' detail checks with altered qualifiers and numbers appeared three times in 2026 (Q7, Q32, Q55); 6 of 23 RC items in 2026 were detail checks.",
+     "related_pyq": [
+      "2026 Q7: which statement is not correct (Kalagram)",
+      "2026 Q32: not-correct statements on AI in agriculture",
+      "2026 Q39: valid conclusions, serious vs heinous offences (JJ Act thresholds)",
+      "2026 Q40: definitions restated"
+     ]
+    },
+    {
+     "no": 41,
+     "text": "Passage :\n\nUnder the draft Groundwater Extraction Rules of a State, every unit drawing groundwater for commercial use is placed in one of three tiers. A 'minor user' draws less than 10 cubic metres a day and needs only to register online. A 'regulated user' draws 10 cubic metres or more, but less than 100, a day; it must obtain a permit, install a meter and file quarterly returns. A 'bulk user' draws 100 cubic metres or more a day; in addition to everything required of a regulated user, it must recharge at least half of what it draws, and its permit lapses after three years unless renewed. A unit's tier is decided by the highest daily draw recorded in the previous year, not by its average draw. In blocks notified as over-exploited, both thresholds are halved, and no new bulk-user permit can be issued.\n\nWhich of the following statements is/are correct?\n\n1. In an over-exploited block, a unit drawing 60 cubic metres a day falls in the tier for which no new permit can be issued.\n\n2. In an ordinary block, a minor user is not required to file quarterly returns.\n\n3. In an over-exploited block, a unit drawing 4 cubic metres a day must obtain a permit.\n\n4. The recharge obligation applies to every unit that must hold a permit.\n\nSelect the correct answer using the code given below.",
+     "options": {
+      "a": "1 and 2 only",
+      "b": "1, 2 and 3",
+      "c": "2 and 4",
+      "d": "1, 3 and 4"
+     },
+     "answer": "a",
+     "explanation": "Over-exploited thresholds: minor < 5, regulated 5 to < 50, bulk ≥ 50. **1**: 60 ≥ 50 → bulk, and no new bulk-user permit can be issued there. **2**: a minor user 'needs only to register online'. **3**: 4 < 5 → minor user, registration only. **4**: recharge is required only of bulk users, while regulated users also hold permits.",
+     "topic": "CSAT · Reading Comprehension · Inference (correct inferences)",
+     "confidence": "high",
+     "why": "Inference items with 3–4 statements: 2026 Q28, Q46, Q53, Q64 (12 of 23 RC items were inference/conclusion in 2026).",
+     "related_pyq": [
+      "2026 Q28: logical inferences",
+      "2026 Q64: correct statements with misreading traps",
+      "2026 Q39: valid conclusions, serious vs heinous offences (JJ Act thresholds)",
+      "2026 Q40: definitions restated"
+     ]
+    },
+    {
+     "no": 42,
+     "text": "Consider the following three statements, namely S1, S2 and S3 :\n\nS1. Neighbourhoods with a large tree canopy record lower peak summer temperatures than neighbourhoods with little tree cover.\n\nS2. Trees shade roads and roofs, and the water vapour released through their leaves cools the surrounding air.\n\nS3. In some cities, the neighbourhoods with the most trees also lie next to large lakes, which themselves lower air temperatures.\n\nWhich of the following relationships based on the statements given above is/are correct?\n\n1. S2 could be the reason for S1.\n\n2. S3 offers a possible alternative explanation for what S1 describes.\n\n3. S3 contradicts S2.\n\nSelect the correct answer using the code given below.",
+     "options": {
+      "a": "1 and 2 only",
+      "b": "1 only",
+      "c": "2 and 3 only",
+      "d": "1, 2 and 3"
+     },
+     "answer": "a",
+     "explanation": "1 is correct: S2 gives the mechanism (shade and evaporative cooling) by which more trees would produce the lower temperatures that S1 reports.\n\n2 is correct: S3 points to a confounding factor. Tree-rich areas also sit beside lakes, so the cooler temperatures in S1 might be due partly or wholly to the lakes.\n\n3 is wrong: S3 does not deny that trees cool the air; both trees and lakes can cool a neighbourhood at the same time. Calling an alternative explanation a contradiction is the trap → (a).",
+     "topic": "CSAT · Logical Reasoning · Relationship between statements (reason / alternative explanation)",
+     "confidence": "medium",
+     "why": "2026 Q71 introduced the S1/S2/S3 'counterpoint / unconnected / could be the reason' format; earlier S1–S2 pairs appear in 2019 Q79–80 and the 2020 DS items.",
+     "related_pyq": [
+      "2026 Q71: S1–S3 on climate (counterpoint, unconnected, reason)"
+     ]
+    },
+    {
+     "no": 43,
+     "text": "In the multiplication AB × C = DDC, AB is a 2-digit number, DDC is a 3-digit number, and A, B, C and D are distinct digits. How many different values can the 3-digit number DDC take?",
+     "options": {
+      "a": "4",
+      "b": "5",
+      "c": "6",
+      "d": "More than 6"
+     },
+     "answer": "c",
+     "explanation": "C × B must end in C. C = 0 is impossible (product 0); C = 5 needs B odd; C = 2, 4, 8 need B = 6 (or 1, which forces DDC < 100 or fails).\n\nTrying each: 23 × 5 = 115, 67 × 5 = 335, 89 × 5 = 445, 56 × 2 = 112, 56 × 4 = 224, 56 × 8 = 448.\n\nSix values: 112, 115, 224, 335, 445, 448 → (c). Trap: stopping at the three C = 5 cases or at the 56-family.",
+     "topic": "CSAT · Quantitative Aptitude · Digits & number formation (cryptarithm)",
+     "confidence": "high",
+     "why": "A cryptarithm appears every year: 2023 Q16 (ABC × D = 37DD), 2023 Q76, 2024 Q48 (AB + CD = 1CE), 2025 Q29 (PQR − PS = PPT); tagged 'hard' in 15–28% of cases.",
+     "related_pyq": [
+      "2023 Q16: ABC × D = 37DD",
+      "2024 Q48: AB + CD = 1CE"
+     ]
+    },
+    {
+     "no": 44,
+     "text": "In how many distinct ways can the letters of the word BALLOON be arranged so that the two L's are together but the two O's are not together? (The arrangements need not be meaningful words.)",
+     "options": {
+      "a": "120",
+      "b": "180",
+      "c": "240",
+      "d": "360"
+     },
+     "answer": "c",
+     "explanation": "Treat LL as one block: B, A, (LL), O, O, N → 6!/2! = 360 arrangements with the L's together.\n\nOf these, O's also together (OO as a block): B, A, (LL), (OO), N → 5! = 120.\n\nRequired = 360 − 120 = 240 → (c). Traps: 360 (ignoring the O condition), 120 (the subtracted case).",
+     "topic": "CSAT · Quantitative Aptitude · P&C/Counting (arrangements with blocks)",
+     "confidence": "medium",
+     "why": "Word arrangements with block conditions: 2026 Q9 (QUEUE with Q always followed by U), 2022 Q24, 2023 Q19 (restricted positions); 0–1 such item a year since 2024.",
+     "related_pyq": [
+      "2026 Q9: arrangements of QUEUE with Q followed by U",
+      "2023 Q19: rearranging 11223344 with parity positions"
+     ]
+    },
+    {
+     "no": 45,
+     "text": "There are three types of rectangular tiles: 2′ × 3′, 2′ × 5′ and 2′ × 8′. A rectangular strip of size 2′ × 60′ is to be covered exactly with these tiles, without breaking or overlapping them (any number of tiles of each type may be used, including none). If x and y are the maximum and the minimum numbers of tiles that can be used, then what is x − y?",
+     "options": {
+      "a": "9",
+      "b": "10",
+      "c": "11",
+      "d": "12"
+     },
+     "answer": "c",
+     "explanation": "Each tile spans the 2′ width, so 3a + 5b + 8c = 60.\n\nMaximum: all 3′ tiles → 20 tiles.\n\nMinimum: with n tiles, 60 − 3n = 2b + 5c. n = 8 gives 2b + 5c = 36 with b + c ≤ 8 → impossible; n = 9 works (5 × 8′ + 4 × 5′ = 60).\n\nx − y = 20 − 9 = 11 → (c). Trap: 10 (taking 6 × 8′ + 4 × 3′ = 10 tiles as the minimum).",
+     "topic": "CSAT · Quantitative Aptitude · Diophantine/integer solutions (tiling a strip)",
+     "confidence": "high",
+     "why": "2026 Q68 (3′ × 3′, 3′ × 7′, 3′ × 11′ tiles on 3′ × 100′) and 2023 Q5 (x + 4y + 6z = 25) show linear-Diophantine counting is a staple of the hard set.",
+     "related_pyq": [
+      "2026 Q68: tiles 3′ × 3′, 3′ × 7′, 3′ × 11′ on a 3′ × 100′ strip",
+      "2023 Q5: ways to score 25 runs with 1s, 4s and 6s"
+     ]
+    },
+    {
+     "no": 46,
+     "text": "Passage :\n\nA weak monsoon is no longer the simple story of a poor harvest and dear grain. Irrigated wheat and rice, backed by public stocks, now cushion staple prices in most dry years. The shock travels instead through vegetables and pulses, which are grown largely on rain-fed land and have short shelf lives and thin stocks. A delay of three weeks in the onset of rain can push up tomato and onion prices sharply even when the season's total rainfall ends up normal, because sowing windows are missed. Food carries a large weight in the consumer price index, so these spikes show up in headline inflation and in the central bank's deliberations. Yet raising interest rates does not bring rain. Better storage, crop-wise price monitoring and timely imports of pulses address the cause; monetary tightening addresses only the symptom.\n\nWith reference to the above passage, the following assumptions have been made :\n\n1. Price spikes in vegetables and pulses after erratic rainfall arise mainly from shortfalls in supply rather than from excess demand.\n\n2. The present arrangements for storing perishable produce and pulses are inadequate.\n\nWhich of the assumptions given above is/are valid?",
+     "options": {
+      "a": "1 only",
+      "b": "2 only",
+      "c": "Both 1 and 2",
+      "d": "Neither 1 nor 2"
+     },
+     "answer": "c",
+     "explanation": "**1** is needed for the claim that interest-rate increases treat 'only the symptom'; tightening works on demand, so the writer must take the spikes to be supply-driven. **2** is implied by prescribing 'better storage' as a remedy for the cause. Both are valid.",
+     "topic": "CSAT · Reading Comprehension · Assumption",
+     "confidence": "high",
+     "why": "The 1/2 assumption stem was 13 of 29 RC items in 2025 and recurs in 2023 (Q31, Q33, Q63, Q64) and 2026 (Q17, Q31); 'Neither' and 'Both' are the most frequent keys 2022–2026.",
+     "related_pyq": [
+      "2025 Q2: validity of two assumptions",
+      "2026 Q31: valid assumptions"
+     ]
+    },
+    {
+     "no": 47,
+     "text": "Passage :\n\nA weak monsoon is no longer the simple story of a poor harvest and dear grain. Irrigated wheat and rice, backed by public stocks, now cushion staple prices in most dry years. The shock travels instead through vegetables and pulses, which are grown largely on rain-fed land and have short shelf lives and thin stocks. A delay of three weeks in the onset of rain can push up tomato and onion prices sharply even when the season's total rainfall ends up normal, because sowing windows are missed. Food carries a large weight in the consumer price index, so these spikes show up in headline inflation and in the central bank's deliberations. Yet raising interest rates does not bring rain. Better storage, crop-wise price monitoring and timely imports of pulses address the cause; monetary tightening addresses only the symptom.\n\nWhich one of the following statements best reflects the crux of the passage?",
+     "options": {
+      "a": "Public stocks of grain have insulated food prices from the monsoon.",
+      "b": "The central bank should ignore food prices while setting interest rates.",
+      "c": "A delayed onset of rain is a greater threat to farmers than deficient total rainfall.",
+      "d": "Monsoon-driven food inflation now arises mainly in perishables and pulses, and it calls for supply-side remedies rather than reliance on higher interest rates."
+     },
+     "answer": "d",
+     "explanation": "(d) joins the diagnosis (the shock has shifted to perishables and pulses) to the prescription (storage, monitoring, imports, not tightening). (a) overstates: stocks cushion *staples* in *most* dry years. (b) is an extreme the passage does not advise. (c) is a supporting detail turned into a comparison.",
+     "topic": "CSAT · Reading Comprehension · Main idea (crux)",
+     "confidence": "high",
+     "why": "Crux/central-idea items are a staple every year (2023 Q13, Q32; 2025 Q33, Q72), though their share fell in 2026.",
+     "related_pyq": [
+      "2025 Q33: crux of the passage",
+      "2023 Q13: crux, food systems and nutrition"
+     ]
+    },
+    {
+     "no": 48,
+     "text": "Six students P, Q, R, S, T and U are ranked 1 to 6 in a test, with no ties (rank 1 is the highest). The rank of R is 4. The rank of P is neither 1 nor 6. The ranks of S and U are consecutive numbers. The rank of Q is an odd number. T has a lower rank than P (that is, the rank number of T is greater than that of P).\n\nWhich of the following is/are correct?\n\nI. If the rank of Q is 1, then the rank of T is 6.\n\nII. If the rank of P is 2, then the rank of S is 5.\n\nSelect the correct answer using the code given below.",
+     "options": {
+      "a": "I only",
+      "b": "II only",
+      "c": "Both I and II",
+      "d": "Neither I nor II"
+     },
+     "answer": "d",
+     "explanation": "Q is 1, 3 or 5. The only arrangements are: Q P T R S U, Q P T R U S, Q S U R P T, Q U S R P T, S U P R Q T, U S P R Q T, S U Q R P T, U S Q R P T (8 in all).\n\nI: Q = 1 allows Q P T R S U, where T is 3 → not necessarily 6 → incorrect.\n\nII: P = 2 allows Q P T R U S, where S is 6 → incorrect.\n\nNeither → (d).",
+     "topic": "CSAT · Logical Reasoning · Ranking (conditional statements)",
+     "confidence": "high",
+     "why": "Conditional ranking with 'If the rank of S is 3, then…' statements was 2026 Q33 (key d); ordering items also in 2023 Q38.",
+     "related_pyq": [
+      "2026 Q33: P, Q, R, S, T ranked 1–5 with if-then statements",
+      "2023 Q38: age ordering, statements needed"
+     ]
+    },
+    {
+     "no": 49,
+     "text": "If 10^m × 100 × n = 45^20 × 16^15 × 125^7, where n is a natural number not divisible by 10, then what is the value of m?",
+     "options": {
+      "a": "19",
+      "b": "38",
+      "c": "39",
+      "d": "41"
+     },
+     "answer": "c",
+     "explanation": "45^20 = 3^40 × 5^20; 16^15 = 2^60; 125^7 = 5^21.\n\nPower of 5 = 20 + 21 = 41; power of 2 = 60, so the product holds exactly 10^41 (n keeps 2^19 × 3^40).\n\n10^m × 10^2 = 10^41 → m = 39 → (c). Trap: 41 (forgetting the factor 100).",
+     "topic": "CSAT · Quantitative Aptitude · Number system (highest power of 10)",
+     "confidence": "high",
+     "why": "Highest-power items appear every recent year: 2022 Q74 (3^m in 15!), 2024 Q9 (zeros in 1^2×2^4×…), 2025 Q35 (35^n), 2026 Q19 (10^m in 75^25×25^32×32^75).",
+     "related_pyq": [
+      "2026 Q19: 10^m × 1000 × n = 75^25 × 25^32 × 32^75",
+      "2025 Q35: maximum n with 35^n dividing a product"
+     ]
+    },
+    {
+     "no": 50,
+     "text": "Three alloys X, Y and Z contain 30%, 50% and 80% copper by weight, respectively, the rest being zinc. A 100 kg alloy containing 54% copper is made by melting together some X, some Y and some Z, using equal weights of X and Y. How many kg of Z are used?",
+     "options": {
+      "a": "30",
+      "b": "35",
+      "c": "40",
+      "d": "45"
+     },
+     "answer": "b",
+     "explanation": "Let X = Y = w kg and Z = 100 − 2w. Copper: 0·3w + 0·5w + 0·8(100 − 2w) = 54 → 0·8w + 80 − 1·6w = 54 → w = 32·5.\n\nZ = 100 − 65 = 35 kg → (b). Check: 9·75 + 16·25 + 28 = 54.",
+     "topic": "CSAT · Quantitative Aptitude · Mixtures & alligation (three alloys)",
+     "confidence": "medium",
+     "why": "Alloy/mixture items in 2022 Q69, 2024 Q16, 2026 Q65 (alloys P and Q) and 2026 Q79 (repeated replacement); a three-component version adds one condition.",
+     "related_pyq": [
+      "2026 Q65: alloys P and Q mixed for equal copper and zinc",
+      "2026 Q79: repeated replacement of chemical A by B"
+     ]
+    },
+    {
+     "no": 51,
+     "text": "Two identical straight strips are each divided into five equal parts along the length, and the five parts of each strip are painted in five distinct colours. On one strip the parts are marked A1, A2, A3, A4 and A5, and on the other B1, B2, B3, B4 and B5 (not necessarily in that order). When the strips are kept side by side, A2 matches B4, A5 matches B1 or B3, and B2 matches A1 or A4. A3 is at one end of its strip, and B5 is adjacent to B4.\n\nIf B4 is at the middle portion of its strip, which of the following is/are possible?\n\nI. A3 and B5 match.\n\nII. A1 and B5 match.\n\nSelect the correct answer using the code given below.",
+     "options": {
+      "a": "I only",
+      "b": "II only",
+      "c": "Both I and II",
+      "d": "Neither I nor II"
+     },
+     "answer": "b",
+     "explanation": "B4 is in the middle (position 3), so A2 is also in the middle and B5 is at position 2 or 4, never at an end.\n\nI: A3 is at an end, B5 is not → they cannot match → impossible.\n\nII: example: A = A3, A1, A2, A4, A5 and B = B1, B5, B4, B2, B3 (positions 1–5). Check: A2–B4 ✓, A5–B3 ✓, B2–A4 ✓, A3 at an end ✓, B5 next to B4 ✓, and A1 matches B5 → possible.\n\nII only → (b).",
+     "topic": "CSAT · Logical Reasoning · Matching positions on two strips",
+     "confidence": "medium",
+     "why": "Two colour-coded rods with 'P1 and Q3 match, P4 matches Q1 or Q2' clues and a 'which is possible' code was 2026 Q34; a new 2026 puzzle type likely to recur.",
+     "related_pyq": [
+      "2026 Q34: two rods, five colours, P1–Q3 match"
+     ]
+    },
+    {
+     "no": 52,
+     "text": "Passage :\n\nThe minerals that power batteries, wind turbines and chips, such as lithium, cobalt, nickel and the rare earths, are not as rare as their reputation. What is concentrated is processing. A single country refines well over half of the world's supply of several of them, and the expertise, chemicals and cheap power that refining needs cannot be assembled in a year. A country that buys mines abroad but still sends the ore to the same refineries has diversified its ownership, not its risk. Building domestic refining is slow and often polluting, and new plants cannot compete on cost at first. Recycling spent batteries offers a partial hedge, but the volume of discarded batteries will remain small for a decade because most electric vehicles on the road are still young. Security, in short, will be bought at a price, and the bill will arrive before the benefits.\n\nWhich of the following conclusions is/are valid?\n\n1. Owning mines abroad does not by itself reduce supply risk if processing remains concentrated.\n\n2. Scarcity of these minerals in the earth's crust is the main source of supply risk.\n\n3. Recycling can replace fresh supplies of battery minerals within the coming decade.\n\n4. New domestic refineries may need support in their early years because they cannot at first compete on cost.\n\nSelect the correct answer using the code given below.",
+     "options": {
+      "a": "1, 2 and 4",
+      "b": "1 and 4 only",
+      "c": "2 and 3",
+      "d": "1, 3 and 4"
+     },
+     "answer": "b",
+     "explanation": "**1** restates 'diversified its ownership, not its risk'. **4** follows from 'cannot compete on cost at first' and 'security will be bought at a price'. **2** contradicts 'not as rare as their reputation'. **3** contradicts 'partial hedge' and 'small for a decade'.",
+     "topic": "CSAT · Reading Comprehension · Inference (valid conclusions)",
+     "confidence": "high",
+     "why": "2026 made inference/conclusion the dominant RC stem (12 of 23 RC items), mostly with 3–4 statements and codes such as '1 and 2 only | 2, 3 and 4'; Set B mirrors this.",
+     "related_pyq": [
+      "2026 Q6: valid conclusions on the Kalagram feature (4 statements)",
+      "2026 Q26: valid conclusions"
+     ]
+    },
+    {
+     "no": 53,
+     "text": "Passage :\n\nThe minerals that power batteries, wind turbines and chips, such as lithium, cobalt, nickel and the rare earths, are not as rare as their reputation. What is concentrated is processing. A single country refines well over half of the world's supply of several of them, and the expertise, chemicals and cheap power that refining needs cannot be assembled in a year. A country that buys mines abroad but still sends the ore to the same refineries has diversified its ownership, not its risk. Building domestic refining is slow and often polluting, and new plants cannot compete on cost at first. Recycling spent batteries offers a partial hedge, but the volume of discarded batteries will remain small for a decade because most electric vehicles on the road are still young. Security, in short, will be bought at a price, and the bill will arrive before the benefits.\n\nBased on the above passage, the following assumptions have been made :\n\n1. A country that controls most of the world's refining capacity could restrict supplies to others if it chose to.\n\n2. Batteries from electric vehicles cannot be recycled with present technology.\n\nWhich of the assumptions given above is/are valid?",
+     "options": {
+      "a": "1 only",
+      "b": "2 only",
+      "c": "Both 1 and 2",
+      "d": "Neither 1 nor 2"
+     },
+     "answer": "a",
+     "explanation": "**1** underlies the whole argument: concentration of refining is a *risk* only if the refiner could withhold supply. **2** is contrary to the passage, which treats recycling as available but limited by the small *volume* of spent batteries, not by technology.",
+     "topic": "CSAT · Reading Comprehension · Assumption",
+     "confidence": "high",
+     "why": "The 1/2 assumption stem was 13 of 29 RC items in 2025 and recurs in 2023 (Q31, Q33, Q63, Q64) and 2026 (Q17, Q31); 'Neither' and 'Both' are the most frequent keys 2022–2026.",
+     "related_pyq": [
+      "2025 Q2: validity of two assumptions",
+      "2026 Q31: valid assumptions"
+     ]
+    },
+    {
+     "no": 54,
+     "text": "Passage :\n\nThe minerals that power batteries, wind turbines and chips, such as lithium, cobalt, nickel and the rare earths, are not as rare as their reputation. What is concentrated is processing. A single country refines well over half of the world's supply of several of them, and the expertise, chemicals and cheap power that refining needs cannot be assembled in a year. A country that buys mines abroad but still sends the ore to the same refineries has diversified its ownership, not its risk. Building domestic refining is slow and often polluting, and new plants cannot compete on cost at first. Recycling spent batteries offers a partial hedge, but the volume of discarded batteries will remain small for a decade because most electric vehicles on the road are still young. Security, in short, will be bought at a price, and the bill will arrive before the benefits.\n\nWhich of the following reflect the intent of the writer in the above passage?\n\n1. To argue that countries should stop importing critical minerals.\n\n2. To point out that supply security depends on processing and not merely on mining.\n\n3. To caution that the costs of diversifying supply will be felt before its gains.\n\nSelect the correct answer using the code given below.",
+     "options": {
+      "a": "1 and 2",
+      "b": "2 only",
+      "c": "2 and 3 only",
+      "d": "None of the above"
+     },
+     "answer": "c",
+     "explanation": "**2** is the passage's pivot ('What is concentrated is processing'). **3** is its last line ('the bill will arrive before the benefits'). **1** is never argued; the writer discusses where ore is refined, not ending imports.",
+     "topic": "CSAT · Reading Comprehension · Author's view (intent of the writer)",
+     "confidence": "medium",
+     "why": "2026 Q27 asked for 'the intent of the writer' with statement codes; 2023 Q71 asked what the author most likely believes.",
+     "related_pyq": [
+      "2026 Q27: intent of the writer"
+     ]
+    },
+    {
+     "no": 55,
+     "text": "A bag contains 12 red, 9 blue, 7 green and 5 yellow balls. Balls are drawn one at a time without looking. What is the minimum number of balls that must be drawn to be certain of having at least 4 balls of each of at least two different colours?",
+     "options": {
+      "a": "16",
+      "b": "21",
+      "c": "22",
+      "d": "25"
+     },
+     "answer": "c",
+     "explanation": "Worst case: only one colour reaches 4. Take all 12 red and 3 each of blue, green and yellow → 21 balls with just one colour at 4 or more.\n\nThe 22nd ball must make a second colour reach 4 → 22 → (c). Traps: 16 (3 of each + 4 of one, i.e. guaranteeing only one colour), 21 (forgetting the +1).",
+     "topic": "CSAT · Quantitative Aptitude · P&C/Counting (pigeonhole, worst case)",
+     "confidence": "medium",
+     "why": "Worst-case draws: 2023 Q4 (shoes), 2023 Q36 (coloured balls); counting items fell to 0–1 a year after 2023 but pigeonhole is the most persistent of them.",
+     "related_pyq": [
+      "2023 Q36: smallest n balls guaranteeing a colour",
+      "2023 Q4: picking shoes to get a red pair"
+     ]
+    },
+    {
+     "no": 56,
+     "text": "A 75-digit number N is formed by writing the 3-digit number 524 one after another 25 times (N = 524524524…524). What is the remainder when N is divided by 13?",
+     "options": {
+      "a": "0",
+      "b": "4",
+      "c": "6",
+      "d": "9"
+     },
+     "answer": "b",
+     "explanation": "524524 = 524 × 1001 and 1001 = 7 × 11 × 13, so every pair of blocks is divisible by 13.\n\nN = (first 24 blocks) × 1000 + 524, and the first 24 blocks form 12 such pairs → divisible by 13.\n\nRemainder = 524 mod 13 = 524 − 520 = 4 → (b). Traps: 0 (assuming 25 blocks pair up), 6 (524 mod 7).",
+     "topic": "CSAT · Quantitative Aptitude · Divisibility & remainders (1001 = 7 × 11 × 13)",
+     "confidence": "high",
+     "why": "Block/repunit remainders recur: 2023 Q17 (XYZXYZ divisible by 7, 11, 13), 2023 Q27 (99 nines mod 13), 2022 Q58 (product mod 1261 = 13 × 97).",
+     "related_pyq": [
+      "2023 Q27: number of 99 nines divided by 13",
+      "2023 Q17: XYZXYZ divisible by 7, 11 and 13"
+     ]
+    },
+    {
+     "no": 57,
+     "text": "How many natural numbers less than 100 have exactly six divisors (including 1 and the number itself)?",
+     "options": {
+      "a": "13",
+      "b": "14",
+      "c": "15",
+      "d": "More than 15"
+     },
+     "answer": "d",
+     "explanation": "Six divisors means n = p^5 or n = p^2 × q (p, q distinct primes).\n\np^5 < 100: 32. p = 2: 4q with q = 3, 5, 7, 11, 13, 17, 19, 23 → 8 numbers; p = 3: 9q with q = 2, 5, 7, 11 → 4; p = 5: 25q with q = 2, 3 → 2; p = 7: 49 × 2 = 98 → 1.\n\nTotal 1 + 8 + 4 + 2 + 1 = 16 → more than 15 → (d). Trap: forgetting 32 (15).",
+     "topic": "CSAT · Quantitative Aptitude · Number system (number of divisors)",
+     "confidence": "medium",
+     "why": "Divisor-structure items: 2023 Q25 (x divides 7x + 96), 2024 Q19 (number of divisors of an HCF), 2025 Q5 (N as the sum of three distinct factors), 2025 Q64 (number of factors).",
+     "related_pyq": [
+      "2025 Q5: numbers below 50 that are a sum of three distinct factors",
+      "2024 Q19: number of possible bottle sizes (divisors of 133)"
+     ]
+    },
+    {
+     "no": 58,
+     "text": "A window was broken by exactly one of three children P, Q and R. When asked, they said :\n\nP : \"R broke the window.\"\n\nQ : \"P is lying.\"\n\nR : \"Q did not break the window.\"\n\nIf exactly one of the three statements is true, who broke the window and who spoke the truth?",
+     "options": {
+      "a": "R broke it; Q spoke the truth",
+      "b": "P broke it; R spoke the truth",
+      "c": "Q broke it; Q spoke the truth",
+      "d": "Q broke it; P spoke the truth"
+     },
+     "answer": "c",
+     "explanation": "If P's statement were true, R broke it; then R's statement ('Q did not') is also true → two true statements → impossible.\n\nSo P's statement is false, which makes Q's statement ('P is lying') true. Then R's statement must be false → Q broke the window. Check: R did not break it, so P is indeed false ✓.\n\nQ broke it and Q spoke the truth → (c).",
+     "topic": "CSAT · Logical Reasoning · Truth-tellers and liars",
+     "confidence": "low",
+     "why": "No pure truth-lie item since 2019, but the same case-testing on truth values drives 2026 Q36 and 2023 Q78; kept as one multi-condition logic item for Set B.",
+     "related_pyq": [
+      "2026 Q36: truth values of linked statements X, Y, Z, W",
+      "2023 Q78: if P is true then Q and S are true…"
+     ]
+    },
+    {
+     "no": 59,
+     "text": "Passage :\n\nWe often speak as if freedom and responsibility were rivals, as if every duty were a fence around the field of choice. The relation is closer than that. Only a being who could have acted otherwise can be praised or blamed; a stone that falls on a traveller is not guilty of anything. Freedom is thus the ground of responsibility. But the dependence also runs the other way. A person who disowns the consequences of his choices, who says that the circumstances, the crowd or the order from above made him do it, does not thereby become freer; he hands his freedom over to whatever he blames. To accept responsibility is to claim one's actions as one's own. The excuse that seems to lighten the burden in fact shrinks the self that carries it.\n\nWhich one among the following statements most appropriately reflects the point of view of the given passage?",
+     "options": {
+      "a": "Freedom and responsibility sustain each other: freedom makes responsibility possible, and owning one's choices keeps one free.",
+      "b": "Every duty is a fence around choice, so a free society should keep duties to a minimum.",
+      "c": "Circumstances and orders from superiors can fully excuse a person's actions.",
+      "d": "A person becomes freer by refusing to accept the consequences of his choices."
+     },
+     "answer": "a",
+     "explanation": "The passage argues the dependence 'runs the other way' too: freedom grounds responsibility, and accepting responsibility keeps freedom. (b) is the view the writer rejects in the first line; (c) and (d) are the excuses the writer says shrink the self.",
+     "topic": "CSAT · Reading Comprehension · Author's view (point of view)",
+     "confidence": "medium",
+     "why": "2026 Q52 introduced 'point of view of the given passage'; main-idea items appear every year since 2016.",
+     "related_pyq": [
+      "2026 Q52: point of view of the given passage (AI and customer service)",
+      "2023 Q73: ultimate goal of the state (philosophical passage)"
+     ]
+    },
+    {
+     "no": 60,
+     "text": "Passage :\n\nWe often speak as if freedom and responsibility were rivals, as if every duty were a fence around the field of choice. The relation is closer than that. Only a being who could have acted otherwise can be praised or blamed; a stone that falls on a traveller is not guilty of anything. Freedom is thus the ground of responsibility. But the dependence also runs the other way. A person who disowns the consequences of his choices, who says that the circumstances, the crowd or the order from above made him do it, does not thereby become freer; he hands his freedom over to whatever he blames. To accept responsibility is to claim one's actions as one's own. The excuse that seems to lighten the burden in fact shrinks the self that carries it.\n\nWhich of the following inferences is/are correct?\n\n1. Praise and blame make sense only where the agent could have acted differently.\n\n2. A person who attributes his actions to orders from above thereby enlarges his own freedom.\n\n3. According to the writer, excuses diminish the person who offers them.\n\n4. The writer holds that natural events can be blamed when they cause harm.\n\nSelect the correct answer using the code given below.",
+     "options": {
+      "a": "1 only",
+      "b": "1, 2 and 3",
+      "c": "3 and 4",
+      "d": "1 and 3 only"
+     },
+     "answer": "d",
+     "explanation": "**1**: 'Only a being who could have acted otherwise can be praised or blamed'. **3**: the excuse 'shrinks the self that carries it'. **2** reverses the claim: he 'hands his freedom over to whatever he blames'. **4** contradicts the falling-stone example.",
+     "topic": "CSAT · Reading Comprehension · Inference (correct inferences)",
+     "confidence": "high",
+     "why": "Inference items with 3–4 statements: 2026 Q28, Q46, Q53, Q64 (12 of 23 RC items were inference/conclusion in 2026).",
+     "related_pyq": [
+      "2026 Q28: logical inferences",
+      "2026 Q64: correct statements with misreading traps",
+      "2023 Q73: ultimate goal of the state (philosophical passage)"
+     ]
+    },
+    {
+     "no": 61,
+     "text": "Today is Thursday. What day of the week will it be after (10^6 + 10^3) days from today?",
+     "options": {
+      "a": "Wednesday",
+      "b": "Thursday",
+      "c": "Friday",
+      "d": "Saturday"
+     },
+     "answer": "b",
+     "explanation": "10 ≡ 3 (mod 7); 10^3 ≡ 27 ≡ 6 and 10^6 = (10^3)^2 ≡ 36 ≡ 1 (mod 7).\n\n10^6 + 10^3 ≡ 1 + 6 = 7 ≡ 0 (mod 7) → the same day, Thursday → (b). Traps: Friday (using only 10^6), Wednesday (using only 10^3).",
+     "topic": "CSAT · Quantitative Aptitude · Calendar (odd days with powers of 10)",
+     "confidence": "medium",
+     "why": "Calendar/day-of-week items: 2021 Q75 (next common Sunday), 2024 Q10 (dates in 2023); remainder-of-power logic as in 2023 Q74 and 2025 Q67.",
+     "related_pyq": [
+      "2021 Q75: three persons meet again on which day",
+      "2023 Q74: 2^192 mod 6"
+     ]
+    },
+    {
+     "no": 62,
+     "text": "ABCD is a square. Three distinct points are chosen on side AB, two on side BC, three on side CD and one on side DA; none of the chosen points is a vertex of the square. How many triangles can be formed with three of these nine points as vertices?",
+     "options": {
+      "a": "78",
+      "b": "80",
+      "c": "82",
+      "d": "84"
+     },
+     "answer": "c",
+     "explanation": "Any 3 of the 9 points: C(9, 3) = 84. Three points on the same side are collinear: C(3, 3) on AB + C(3, 3) on CD = 2 (BC and DA have fewer than 3 points).\n\nTriangles = 84 − 2 = 82 → (c). Traps: 84 (no subtraction), 80 (also subtracting for BC/DA).",
+     "topic": "CSAT · Quantitative Aptitude · Geometry/Mensuration (triangles from points)",
+     "confidence": "medium",
+     "why": "2023 Q30 (triangles from points on the sides of square ABCD) and 2022 Q56 (right triangles from 8 points on a circle) are the parent items.",
+     "related_pyq": [
+      "2023 Q30: triangles from points chosen on the sides of square ABCD",
+      "2022 Q56: right-angled triangles from 8 points on a circle"
+     ]
+    },
+    {
+     "no": 63,
+     "text": "Starting from a point O, a man walks 30 m towards East. He then turns 135° anticlockwise and walks 20√2 m. Next, he turns 225° clockwise and walks 20 m. Where is he now with respect to O, and which direction is he facing?",
+     "options": {
+      "a": "10 m East of O, facing South",
+      "b": "10 m West of O, facing South",
+      "c": "30 m East of O, facing North",
+      "d": "10 m East of O, facing North"
+     },
+     "answer": "a",
+     "explanation": "Facing East, a 135° anticlockwise turn points him North-West; 20√2 m North-West = 20 m West + 20 m North → he is at 10 m East, 20 m North of O.\n\nFrom North-West, 225° clockwise = North-West → North (45°) → East → South (225° in all), so he faces South. Walking 20 m South brings him back to the East-West line through O.\n\nHe is 10 m East of O, facing South → (a).",
+     "topic": "CSAT · Logical Reasoning · Directions (135° and 225° turns)",
+     "confidence": "high",
+     "why": "Turn-angle direction items: 2024 Q57 (225° clockwise turn), 2024 Q56, 2026 Q56 (net displacement and facing direction).",
+     "related_pyq": [
+      "2024 Q57: 100 m West, left 100 m, then 225° clockwise",
+      "2026 Q56: facing East, 4 km, right 3 km…"
+     ]
+    },
+    {
+     "no": 64,
+     "text": "For 1 < x < y < 3, which of the following statements is/are always correct?\n\n1. x² − 4x < y² − 4y\n\n2. (x − 1)/x < (y − 1)/y\n\n3. x³ − 3x < y³ − 3y\n\nSelect the correct answer using the code given below.",
+     "options": {
+      "a": "1 and 2 only",
+      "b": "2 and 3 only",
+      "c": "1 and 3 only",
+      "d": "1, 2 and 3"
+     },
+     "answer": "b",
+     "explanation": "1. t² − 4t = (t − 2)² − 4 falls on (1, 2) and rises on (2, 3); x = 1·5, y = 2 gives −3·75 > −4 → not always.\n\n2. (t − 1)/t = 1 − 1/t increases for t > 0 → always.\n\n3. t³ − 3t has slope 3t² − 3 > 0 for t > 1 → increasing → always.\n\nAnswer (b).",
+     "topic": "CSAT · Quantitative Aptitude · Inequalities & max-min (monotonic functions)",
+     "confidence": "medium",
+     "why": "2026 Q21 (t + 1/t and √(1 + t²)/t on 1/3 < x < y < 2) and 2025 Q79 (powers of x in (0, 1)) show monotonicity statement items in consecutive years.",
+     "related_pyq": [
+      "2026 Q21: for 1/3 < x < y < 2, which inequalities always hold",
+      "2025 Q79: statements on powers of x in (0, 1)"
+     ]
+    },
+    {
+     "no": 65,
+     "text": "What is the unit digit of the product of all prime numbers less than 50, other than 2 and 5?",
+     "options": {
+      "a": "1",
+      "b": "3",
+      "c": "7",
+      "d": "9"
+     },
+     "answer": "a",
+     "explanation": "Primes: 3, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47 (13 primes). Unit digits: 3, 7, 1, 3, 7, 9, 3, 9, 1, 7, 1, 3, 7.\n\nPair 3 × 7 → 1: there are four 3s and four 7s → 1. Two 9s → 81 → 1. The 1s change nothing.\n\nUnit digit = 1 → (a).",
+     "topic": "CSAT · Quantitative Aptitude · Number system (unit digit of a product)",
+     "confidence": "high",
+     "why": "Unit-digit items in 2023 Q8, 2024 Q17, 2025 Q20 (1 × 3 × 5 × … × 999) and 2026 Q42; one appears almost every year.",
+     "related_pyq": [
+      "2025 Q20: unit digit of 1 × 3 × 5 × … × 999",
+      "2026 Q42: unit digit of 6^129 × 7^307"
+     ]
+    },
+    {
+     "no": 66,
+     "text": "Match List-I with List-II and select the answer using the code given below the Lists :\n\n**List-I (Direction of communication)**\n\nA. Upward\n\nB. Downward\n\nC. Lateral\n\nD. Diagonal\n\n**List-II (Example)**\n\n1. A section officer in the finance wing writes directly to the deputy secretary of the works wing to clarify a bill.\n\n2. A field inspector submits a monthly progress report to the district officer.\n\n3. The district officer issues a circular to all block officers on a new procedure.\n\n4. Two block officers of neighbouring blocks agree on the dates of a joint vaccination drive.",
+     "options": {
+      "a": "A-2, B-3, C-1, D-4",
+      "b": "A-2, B-3, C-4, D-1",
+      "c": "A-3, B-2, C-4, D-1",
+      "d": "A-3, B-2, C-1, D-4"
+     },
+     "answer": "b",
+     "explanation": "Upward = subordinate to superior (inspector → district officer, 2). Downward = superior to subordinates (circular to block officers, 3). Lateral = same level (two block officers, 4). Diagonal = across departments *and* levels (finance-wing section officer → works-wing deputy secretary, 1).",
+     "topic": "CSAT · Decision Making · Communication (direction of communication, match)",
+     "confidence": "medium",
+     "why": "2026 introduced a decision-making/communication block (Q72–77: three List-I/List-II matches, a questionnaire design, circular letters and a conflict directive), all easy; Set B carries 3 such items as a hedge.",
+     "related_pyq": [
+      "2026 Q72: communication type by relationship (match)",
+      "2026 Q75: barriers to communication (match)"
+     ]
+    },
+    {
+     "no": 67,
+     "text": "You are asked to design a questionnaire, to be filled in by women who enrolled in the evening digital-literacy classes at a community centre but have stopped attending, for the following objective :\n\n\"To find out why enrolled women are not attending the evening classes, so that the classes can be rescheduled or reorganised.\"\n\nWhich of the following heads would you include in the questionnaire to make it most appropriate for your purpose?\n\n1. Convenience of the class timings\n\n2. Distance and safety of the route to the centre\n\n3. Brand of mobile phone owned\n\n4. Childcare or household duties at the time of the class\n\nSelect the correct answer using the code given below.",
+     "options": {
+      "a": "1 and 2 only",
+      "b": "1, 3 and 4",
+      "c": "2 and 4 only",
+      "d": "1, 2 and 4"
+     },
+     "answer": "d",
+     "explanation": "The objective is the *reasons for non-attendance* that rescheduling or reorganising could address. Timing (1), the route (2) and competing duties at class time (4) all bear directly on attendance. The brand of phone (3) says nothing about why a woman cannot come to an evening class. Trap: (a) drops 4, the most common time clash for this group.",
+     "topic": "CSAT · Decision Making · Communication (questionnaire design)",
+     "confidence": "medium",
+     "why": "2026 introduced a decision-making/communication block (Q72–77: three List-I/List-II matches, a questionnaire design, circular letters and a conflict directive), all easy; Set B carries 3 such items as a hedge.",
+     "related_pyq": [
+      "2026 Q76: questionnaire design for a resort feasibility study"
+     ]
+    },
+    {
+     "no": 68,
+     "text": "Two section heads in your office keep disputing which of their sections should handle citizens' complaints that involve both sections. Files are delayed, and staff in both sections have begun to complain. As head of the office, which of the following would constitute the most appropriate directive(s)?\n\n1. Call a joint meeting of both section heads, hear each side, and lay down in writing which section takes the lead on such complaints\n\n2. Tell both section heads to settle the matter between themselves and not to bring it to you again\n\n3. Issue show-cause notices to both section heads for the delay in files before hearing them\n\n4. Fix a common time limit for disposing of such complaints and review compliance at the next monthly meeting\n\nSelect the correct answer using the code given below.",
+     "options": {
+      "a": "1 only",
+      "b": "2 and 3",
+      "c": "1 and 4",
+      "d": "1, 3 and 4"
+     },
+     "answer": "c",
+     "explanation": "**1** resolves the cause (unclear ownership) through a fair hearing and a written rule. **4** protects citizens from further delay and adds follow-up. **2** abdicates responsibility for a dispute that the parties have already failed to settle. **3** punishes before hearing, which hardens positions rather than resolving the conflict.",
+     "topic": "CSAT · Decision Making · Conflict resolution (directive)",
+     "confidence": "medium",
+     "why": "2026 introduced a decision-making/communication block (Q72–77: three List-I/List-II matches, a questionnaire design, circular letters and a conflict directive), all easy; Set B carries 3 such items as a hedge.",
+     "related_pyq": [
+      "2026 Q74: most appropriate directive for interpersonal conflict in a culturally diverse office",
+      "2026 Q77: circular letters"
+     ]
+    },
+    {
+     "no": 69,
+     "text": "Passage :\n\nA carbon credit is a promise that one tonne of carbon dioxide was kept out of the air, or taken out of it, because someone paid. The market rests on that promise, and the promise is hard to check. A forest protected with credit money may never have been at risk of felling; the credit then pays for nothing that would not have happened anyway. Logging blocked in one district may simply move to the next. Trees planted today may burn in twenty years, returning the carbon they stored. Each of these problems, namely additionality, leakage and permanence, can be measured, but only with satellite data, field audits and buffer reserves that raise the cost of every credit. Buyers who want cheap offsets and sellers who want volume both gain from looking away. A credit market will be trusted only when it deliberately becomes more expensive.\n\nWhich of the following statements is/are not correct?\n\n1. Leakage refers to avoided emissions in one place being offset by activity that shifts to another place.\n\n2. The permanence problem arises because stored carbon may later be released, for example by fire.\n\n3. According to the passage, additionality, leakage and permanence cannot be measured.\n\n4. The passage suggests that both buyers and sellers of credits have reasons to overlook weaknesses in them.\n\nSelect the correct answer using the code given below.",
+     "options": {
+      "a": "1 and 3",
+      "b": "3 only",
+      "c": "3 and 4",
+      "d": "1, 3 and 4"
+     },
+     "answer": "b",
+     "explanation": "**3** is not correct: they 'can be measured', but only at a cost. 1 matches the logging that 'may simply move to the next' district, 2 matches 'trees … may burn', and 4 matches 'both gain from looking away'.",
+     "topic": "CSAT · Reading Comprehension · Detail check (not correct)",
+     "confidence": "high",
+     "why": "'Not correct' detail checks with altered qualifiers and numbers appeared three times in 2026 (Q7, Q32, Q55); 6 of 23 RC items in 2026 were detail checks.",
+     "related_pyq": [
+      "2026 Q7: which statement is not correct (Kalagram)",
+      "2026 Q32: not-correct statements on AI in agriculture"
+     ]
+    },
+    {
+     "no": 70,
+     "text": "Passage :\n\nA carbon credit is a promise that one tonne of carbon dioxide was kept out of the air, or taken out of it, because someone paid. The market rests on that promise, and the promise is hard to check. A forest protected with credit money may never have been at risk of felling; the credit then pays for nothing that would not have happened anyway. Logging blocked in one district may simply move to the next. Trees planted today may burn in twenty years, returning the carbon they stored. Each of these problems, namely additionality, leakage and permanence, can be measured, but only with satellite data, field audits and buffer reserves that raise the cost of every credit. Buyers who want cheap offsets and sellers who want volume both gain from looking away. A credit market will be trusted only when it deliberately becomes more expensive.\n\nWith reference to the above passage, the following assumptions have been made :\n\n1. Buyers of carbon credits are unaware of the weaknesses in the credits they buy.\n\n2. A higher price will by itself make carbon credits trustworthy.\n\nWhich of the assumptions given above is/are valid?",
+     "options": {
+      "a": "1 only",
+      "b": "2 only",
+      "c": "Both 1 and 2",
+      "d": "Neither 1 nor 2"
+     },
+     "answer": "d",
+     "explanation": "**1** is contrary to the passage: buyers 'gain from looking away', which implies they know what they are ignoring. **2** turns a necessary condition into a sufficient one: the writer says trust needs costly verification (satellite data, audits, buffers), which raises the price; a higher price alone does not create trust. Neither is valid.",
+     "topic": "CSAT · Reading Comprehension · Assumption",
+     "confidence": "high",
+     "why": "The 1/2 assumption stem was 13 of 29 RC items in 2025 and recurs in 2023 (Q31, Q33, Q63, Q64) and 2026 (Q17, Q31); 'Neither' and 'Both' are the most frequent keys 2022–2026.",
+     "related_pyq": [
+      "2025 Q2: validity of two assumptions",
+      "2026 Q31: valid assumptions"
+     ]
+    },
+    {
+     "no": 71,
+     "text": "A bus has to cover 600 km. If it runs into heavy rain, its speed falls to two-thirds of its speed at that time; if it meets a road diversion, its speed falls to half of its speed at that time. Once reduced, the speed is not regained. On a trip, the bus runs into heavy rain after 120 km and meets a diversion 240 km after that. Had it met the diversion after 120 km and the heavy rain 240 km after that, the trip would have taken 2 hours more. What was the original speed of the bus, in km per hour?",
+     "options": {
+      "a": "40",
+      "b": "50",
+      "c": "60",
+      "d": "80"
+     },
+     "answer": "c",
+     "explanation": "Let the original speed be v. Actual trip: 120/v + 240/(2v/3) + 240/(v/3) = (120 + 360 + 720)/v = 1200/v.\n\nOther order: 120/v + 240/(v/2) + 240/(v/3) = (120 + 480 + 720)/v = 1320/v.\n\n120/v = 2 → v = 60 → (c). The last 240 km is run at v/3 in both cases, so only the middle stretch differs.",
+     "topic": "CSAT · Quantitative Aptitude · Time-speed-distance (two scenarios with speed cuts)",
+     "confidence": "medium",
+     "why": "2026 Q69 (train with a minor accident and a mechanical defect, two orders compared) introduced this two-scenario form; TSD has 1–3 items every year.",
+     "related_pyq": [
+      "2026 Q69: 800 km train journey, accident and defect in two orders"
+     ]
+    },
+    {
+     "no": 72,
+     "text": "There are four statements X, Y, Z and W. Their relations are as follows :\n\nIf X is correct, then Y is incorrect; if Z is incorrect, then X is correct; if W is correct, then Z is incorrect.\n\nWhich of the following is/are correct?\n\nI. If Y is correct, then W is incorrect.\n\nII. If X is incorrect, then Z is correct and W is incorrect.\n\nSelect the correct answer using the code given below.",
+     "options": {
+      "a": "I only",
+      "b": "II only",
+      "c": "Both I and II",
+      "d": "Neither I nor II"
+     },
+     "answer": "c",
+     "explanation": "Contrapositives: Y correct → X incorrect; X incorrect → Z correct; Z correct → W incorrect.\n\nI: Y correct → X incorrect → Z correct → W incorrect → correct.\n\nII: X incorrect → Z correct → W incorrect → correct.\n\nBoth → (c). Trap: reading 'if Z is incorrect then X is correct' as 'if X is correct then Z is incorrect' (the converse).",
+     "topic": "CSAT · Logical Reasoning · Logical connectives (chained conditionals)",
+     "confidence": "high",
+     "why": "Four-statement if-then chains: 2026 Q36 (X, Y, Z, W), 2023 Q78 (P–T), 2024 Q74 (either-or pairs).",
+     "related_pyq": [
+      "2026 Q36: if X is incorrect then so is Z…",
+      "2023 Q78: if P is true then both Q and S are true…"
+     ]
+    },
+    {
+     "no": 73,
+     "text": "How many 3-digit numbers are there in which the product of the digits is 24?",
+     "options": {
+      "a": "15",
+      "b": "18",
+      "c": "19",
+      "d": "More than 19"
+     },
+     "answer": "d",
+     "explanation": "Digit sets with product 24: {1, 3, 8}, {1, 4, 6}, {2, 3, 4} (6 arrangements each) and {2, 2, 6} (3 arrangements).\n\nTotal = 6 + 6 + 6 + 3 = 21 → more than 19 → (d). Traps: 18 (missing {2, 2, 6}), 15 (missing {1, 3, 8} and counting {2, 2, 6} as 3).",
+     "topic": "CSAT · Quantitative Aptitude · Digits & number formation (counting by digit condition)",
+     "confidence": "medium",
+     "why": "Digit-counting items: 2022 Q18 (3-digit numbers with odd digits divisible by 5), 2024 Q45, 2026 Q49; open-ended '(d) More than…' keys in 5 of 17 such items 2019–2026.",
+     "related_pyq": [
+      "2022 Q18: 3-digit numbers with odd digits divisible by 5",
+      "2026 Q49: how many times 5 appears in two-digit numbers"
+     ]
+    },
+    {
+     "no": 74,
+     "text": "30 children numbered 1 to 30 stand clockwise in a circle. Child 1 holds a ring and passes it clockwise. The first pass moves the ring 1 place (to child 2), the second pass moves it 3 places (to child 5), the third pass moves it 5 places (to child 10), and so on, each pass moving it 2 places more than the previous pass. If the passing goes on indefinitely, how many children will never hold the ring?",
+     "options": {
+      "a": "12",
+      "b": "15",
+      "c": "18",
+      "d": "20"
+     },
+     "answer": "c",
+     "explanation": "After k passes the ring has moved 1 + 3 + … + (2k − 1) = k² places, so it is with child (k² mod 30) + 1.\n\nSquares mod 30 repeat with period 30 and take the values 0, 1, 4, 6, 9, 10, 15, 16, 19, 21, 24, 25: 12 values (2 × 2 × 3 from mod 2, 3, 5).\n\nSo 12 children ever hold it; 30 − 12 = 18 never do → (c). Trap: 12 (the number who do hold it).",
+     "topic": "CSAT · Quantitative Aptitude · Divisibility & remainders (cycles on a circle)",
+     "confidence": "medium",
+     "why": "2023 Q54 (ring passed among 40 children with growing jumps) is the parent; cyclic-remainder items recur in 2023 Q74 and 2025 Q46.",
+     "related_pyq": [
+      "2023 Q54: ring passed among 40 children, child-1 → 2 → 4 → 7 …"
+     ]
+    },
+    {
+     "no": 75,
+     "text": "Passage :\n\nOn a summer afternoon, the air over a city's tin-roofed settlements can be four to six degrees hotter than the air over its leafy neighbourhoods. For the construction labourer, the street vendor and the delivery rider, this is not a matter of comfort but of earnings. Their work cannot be moved indoors, and a day lost to heat exhaustion is a day's wage lost. Heat action plans in several cities issue warnings and open cooling centres, but a warning means little to a worker who is paid by the piece, and cooling centres are rarely near the places where people work. Shifting outdoor working hours to the cooler parts of the day, shaded rest points at labour markets, and insurance that pays out automatically when temperatures cross a set threshold would reach these workers where they are. Heat is a labour issue before it is a weather event.\n\nWhich of the following conclusions is/are valid?\n\n1. For many informal outdoor workers, extreme heat causes a direct loss of income.\n\n2. Heat warnings by themselves are of limited use to workers who are paid by the piece.\n\n3. Cooling centres are generally located close to the places where people work.\n\n4. Leafy neighbourhoods are always four to six degrees cooler than tin-roofed settlements.\n\nSelect the correct answer using the code given below.",
+     "options": {
+      "a": "1, 2 and 3",
+      "b": "2 and 4",
+      "c": "1 and 2 only",
+      "d": "1, 2 and 4"
+     },
+     "answer": "c",
+     "explanation": "**1**: 'a day lost to heat exhaustion is a day's wage lost'. **2**: 'a warning means little to a worker who is paid by the piece'. **3** reverses 'rarely near'. **4** hardens 'can be … on a summer afternoon' into 'always'.",
+     "topic": "CSAT · Reading Comprehension · Inference (valid conclusions)",
+     "confidence": "high",
+     "why": "2026 made inference/conclusion the dominant RC stem (12 of 23 RC items), mostly with 3–4 statements and codes such as '1 and 2 only | 2, 3 and 4'; Set B mirrors this.",
+     "related_pyq": [
+      "2026 Q6: valid conclusions on the Kalagram feature (4 statements)",
+      "2026 Q26: valid conclusions"
+     ]
+    },
+    {
+     "no": 76,
+     "text": "Passage :\n\nOn a summer afternoon, the air over a city's tin-roofed settlements can be four to six degrees hotter than the air over its leafy neighbourhoods. For the construction labourer, the street vendor and the delivery rider, this is not a matter of comfort but of earnings. Their work cannot be moved indoors, and a day lost to heat exhaustion is a day's wage lost. Heat action plans in several cities issue warnings and open cooling centres, but a warning means little to a worker who is paid by the piece, and cooling centres are rarely near the places where people work. Shifting outdoor working hours to the cooler parts of the day, shaded rest points at labour markets, and insurance that pays out automatically when temperatures cross a set threshold would reach these workers where they are. Heat is a labour issue before it is a weather event.\n\nWhich one of the following statements best reflects the crux of the passage?",
+     "options": {
+      "a": "Measures against urban heat should be designed around the working conditions and income risks of outdoor informal workers.",
+      "b": "Cities should build many more cooling centres to protect residents from heat waves.",
+      "c": "Informal workers should be shifted to indoor jobs during the summer months.",
+      "d": "Heat action plans have failed and should be abandoned."
+     },
+     "answer": "a",
+     "explanation": "The last line ('a labour issue before it is a weather event') and the proposed remedies (working hours, rest points, automatic insurance) point to (a). (b) is the approach the passage finds inadequate; (c) contradicts 'work cannot be moved indoors'; (d) is extreme.",
+     "topic": "CSAT · Reading Comprehension · Main idea (crux)",
+     "confidence": "high",
+     "why": "Crux/central-idea items are a staple every year (2023 Q13, Q32; 2025 Q33, Q72), though their share fell in 2026.",
+     "related_pyq": [
+      "2025 Q33: crux of the passage",
+      "2023 Q13: crux, food systems and nutrition"
+     ]
+    },
+    {
+     "no": 77,
+     "text": "In a certain code, GARDEN is written as IXTAGK. How is VILLAGE written in that code?",
+     "options": {
+      "a": "XGNJCEG",
+      "b": "SKINXIB",
+      "c": "XFNICDB",
+      "d": "XFNICDG"
+     },
+     "answer": "d",
+     "explanation": "G → I (+2), A → X (−3, going back past A to X), R → T (+2), D → A (−3), E → G (+2), N → K (−3): letters in odd positions move 2 forward, letters in even positions move 3 back.\n\nVILLAGE: V+2 = X, I−3 = F, L+2 = N, L−3 = I, A+2 = C, G−3 = D, E+2 = G → XFNICDG → (d). Trap: XFNICDB (applying −3 to the 7th letter).",
+     "topic": "CSAT · Logical Reasoning · Coding-decoding (alternating letter shifts)",
+     "confidence": "high",
+     "why": "Letter-shift coding every year: 2023 Q37 (ZERO → CHUR), 2026 Q67 (ZERO → ADSN, alternate +1/−1), 2024 Q77–78, 2025 Q56–57.",
+     "related_pyq": [
+      "2026 Q67: ZERO → ADSN, encode STOP",
+      "2023 Q37: ZERO → CHUR, encode PLAYER"
+     ]
+    },
+    {
+     "no": 78,
+     "text": "A bag contains 4 red and 6 blue balls. Two balls are drawn together at random. It is found that at least one of the two balls is red. What is the probability that both balls are red?",
+     "options": {
+      "a": "1/5",
+      "b": "2/15",
+      "c": "1/3",
+      "d": "2/5"
+     },
+     "answer": "a",
+     "explanation": "Pairs in all: C(10, 2) = 45. Pairs with no red: C(6, 2) = 15, so pairs with at least one red = 30. Pairs with both red: C(4, 2) = 6.\n\nP = 6/30 = 1/5 → (a). Traps: 2/15 (6/45, ignoring the given information), 1/3 (3/9, treating it as 'the first ball is red').",
+     "topic": "CSAT · Quantitative Aptitude · Probability (conditional)",
+     "confidence": "low",
+     "why": "Probability is rare in CSAT (2023 Q6 derangements of letters is the nearest recent item); include one conditional item as a hedge in the harder set.",
+     "related_pyq": [
+      "2023 Q6: letters put into envelopes at random"
+     ]
+    },
+    {
+     "no": 79,
+     "text": "For how many integers x (positive, negative or zero; x ≠ 2) is (3x + 40)/(x − 2) an integer?",
+     "options": {
+      "a": "4",
+      "b": "5",
+      "c": "7",
+      "d": "More than 7"
+     },
+     "answer": "d",
+     "explanation": "(3x + 40)/(x − 2) = 3 + 46/(x − 2). So x − 2 must divide 46: x − 2 ∈ {±1, ±2, ±23, ±46}.\n\nx = 3, 1, 4, 0, 25, −21, 48, −44: 8 values → more than 7 → (d). Traps: 4 (positive divisors only), 5 (positive x only), 7 (dropping x = 0).",
+     "topic": "CSAT · Quantitative Aptitude · Divisibility & remainders (integer-valued expression)",
+     "confidence": "medium",
+     "why": "2023 Q25 (x divides 7x + 96, key 12) is the parent type; divisor-count logic recurs in 2023 Q45 and 2024 Q18.",
+     "related_pyq": [
+      "2023 Q25: 7x + 96 divisible by x",
+      "2023 Q45: divisors giving remainder 31 from 1186"
+     ]
+    },
+    {
+     "no": 80,
+     "text": "The average of the marks of a class, as recorded, was 58. One student's marks had been recorded as 46 instead of 64; when this was corrected, the class average went up by 0·5. Later it was found that another student's marks had been recorded as 72 instead of 27. What is the correct average of the class?",
+     "options": {
+      "a": "59·75",
+      "b": "58·5",
+      "c": "57·5",
+      "d": "57·25"
+     },
+     "answer": "d",
+     "explanation": "First correction adds 18 marks and raises the average by 0·5 → class size = 18/0·5 = 36.\n\nSecond correction removes 45 marks → average falls by 45/36 = 1·25.\n\nCorrect average = 58 + 0·5 − 1·25 = 57·25 → (d). Trap: 59·75 (adding the second correction instead of subtracting).",
+     "topic": "CSAT · Quantitative Aptitude · Averages (two corrections)",
+     "confidence": "medium",
+     "why": "2026 Q25 (average up by 4 after correcting a score, then a second correction) is the direct model; averages appear in 2022 Q80, 2024 Q36 and 2025 Q78.",
+     "related_pyq": [
+      "2026 Q25: class average after two score corrections"
+     ]
+    }
+   ]
+  }
+ ],
+ "notes": "**What this set is.** An original 80-item CSAT paper calibrated to about the **2023/2026** level (harder): the data-sufficiency block (Q1–6) opens the paper, more multi-condition integer puzzles, and 2026-style RC with 3–4 statement conclusion and \"not correct\" items. The blueprint mirrors the trend analysis on the *CSAT: Patterns & Trends* page. It has 25 RC items, 33 quantitative items, 6 data-sufficiency items, 13 reasoning items and 3 decision-making/communication items. About half of the quantitative items are number-system or integer puzzles. Difficulty tags: 25 easy, 36 moderate and 19 hard. Solving every item at a steady pace needs about 128 minutes.\n\n**Every answer was checked.** Each maths, reasoning and data-sufficiency item was solved and verified with a short brute-force script, so exactly one option is correct. The passages are original and draw on 2025–26 themes from the current-affairs digests.\n\n**How to use it**\n\n1. Sit it in one go: 120 minutes, OMR-style, no calculator. Score +2·5 for a right answer and −0·83 for a wrong one. The qualifying mark is **66**.\n2. Mark every item 1, 2 or 3 in the first 60 seconds (see the pass map below). Then answer in pass order and fill the OMR as you go.\n3. Afterwards, look at the questions you got wrong and the ones you skipped. Did you skip the right ones? Each item's *Why this is predicted* note links it to the past-year question it imitates.\n\n**Safe 66+ attempt order (pass map for this set)**\n\n- **Pass 1, about 44 min of work.** RC items that are not hard, plus arithmetic, coding, calendar/clock and communication items: Q8, Q9, Q10, Q13, Q14, Q20, Q21, Q24, Q25, Q27, Q28, Q30, Q32, Q33, Q34, Q38, Q40, Q46, Q47, Q50, Q52, Q53, Q54, Q56, Q59, Q61, Q63, Q65, Q66, Q67, Q68, Q69, Q73, Q75, Q76, Q77, Q78, Q80.\n- **Pass 2, about 44 min.** Number-system items that look routine, easier data sufficiency, series and logic: Q1, Q3, Q4, Q5, Q6, Q7, Q12, Q15, Q19, Q22, Q26, Q29, Q31, Q36, Q37, Q39, Q41, Q42, Q44, Q48, Q49, Q57, Q58, Q60, Q70, Q79.\n- **Pass 3, skip unless time is left, about 40 min.** Cryptarithms, integer-solution counts, multi-scenario speed, cubes and cuts, and long data sufficiency: Q2, Q11, Q16, Q17, Q18, Q23, Q35, Q43, Q45, Q51, Q55, Q62, Q64, Q71, Q72, Q74.\n\n**Timing plan.** Skim 0–2 min. Pass 1 to about 55 min. Pass 2 to about 95 min. Pass 3 and educated guesses (only after removing two options) to about 112 min. OMR check to 120 min. A blind guess is worth 0 marks on average. After removing one option it is worth +0·28, and after removing two it is worth +0·83.\n\n**Target.** Aim for 80+ on paper, about 35 right with no more than 10 wrong, so that slips cannot pull you under 66. If you score below 66, find whether RC assumption items or maths slips cost you more, and drill that first.\n\n*The \"likelihood\" tag on each question shows how likely that TYPE of item is to appear in 2027, based on 2016–2026 frequency. It does not measure how sure we are of the answer. All answers are verified.*"
+}

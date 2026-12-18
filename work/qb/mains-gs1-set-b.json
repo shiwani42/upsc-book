@@ -1,0 +1,403 @@
+{
+ "exam": "mains",
+ "paper": "GS1",
+ "set": "B",
+ "order": 21,
+ "title": "Mains 2027 · GS I · Set B",
+ "description": "Predicted GS Paper I (History & Culture, Geography, Society): 20 questions in UPSC's exact layout, each with an answer outline, rationale and related past questions. Complements Set A.",
+ "code": "PREDICTED SET B · CSE (M) 2027",
+ "paper_title": "General Studies (Paper–I)",
+ "subtitle": "Civil Services (Main) Examination, 2027 · Predicted",
+ "time": "Three Hours",
+ "max_marks": 250,
+ "instructions": [
+  "There are TWENTY questions printed both in HINDI and in ENGLISH.",
+  "All questions are compulsory.",
+  "The number of marks carried by a question/part is indicated against it.",
+  "Answers must be written in the medium authorized in the Admission Certificate which must be stated clearly on the cover of this Question-cum-Answer (QCA) Booklet in the space provided. No marks will be given for answers written in a medium other than the authorized one.",
+  "**Answers to Question Nos. 1 to 10 should be in 150 words, whereas answers to Question Nos. 11 to 20 should be in 250 words.**",
+  "Keep the word limit indicated in the questions in mind.",
+  "Any page or portion of the page left blank in the Question-cum-Answer Booklet must be clearly struck off."
+ ],
+ "sections": [
+  {
+   "name": "",
+   "note": "",
+   "questions": [
+    {
+     "no": 1,
+     "text": "Bring out the main features of society and economy of the Sangam age as reflected in Sangam literature and archaeological evidence.",
+     "marks": 10,
+     "words": 150,
+     "topic": "GS1: Art & Culture · Ancient India (Sangam age)",
+     "confidence": "medium",
+     "answer_outline": "**Intro:** The Sangam corpus (*Tolkappiyam*, *Ettuthokai*, *Pattuppattu*; c. 3rd century BCE to 3rd century CE) describes the Tamil country under the Chera, Chola and Pandya kings and chieftains (*velir*).\n\n**Body: society**\n- The ***tinai*** **landscapes:** *kurinji* (hills), *mullai* (forest), *marutam* (farmland), *neytal* (coast) and *palai* (dry land). Each was linked to particular occupations, deities and poetic moods, an early ecology of society.\n- Bards (*panar*, *pulavar*) and women poets (Avvaiyar). Hero stones (*nadukal*) for warriors killed in battle. Brahmanical influence was growing but caste was not yet rigid.\n\n**Body: economy**\n- Wet-rice farming in the Kaveri and Vaigai valleys, and tank irrigation.\n- Crafts: textiles, beads, pearl fishing in the Gulf of Mannar.\n- **Indo-Roman trade:** pepper and gems exported, Roman gold coins and amphorae imported. Ports: Muziris (Pattanam), Arikamedu, Puhar. The trade is described in the *Periplus* and by Pliny.\n- Towns: Madurai and Kaveripattinam (Puhar).\n\n**Body: archaeological evidence**\n- Tamil-Brahmi inscriptions, the industrial site at Kodumanal, Arikamedu's Roman wares, and Keeladi's brick structures and pottery graffiti, which suggest early urban life.\n\n**Conclusion:** The Sangam age shows a second, southern urbanisation linked to Indian Ocean trade, alongside the Gangetic north.",
+     "why": "Q1 has been an ancient-India question four years running, but early South Indian history (the Sangam age) has never been asked. Archaeology on Tamil antiquity and the return of the Chola Anaimangalam copper plates (May 2026) keep South Indian heritage in the news.",
+     "related_pyq": [
+      "2024 Q1: Changes from the Rig Vedic to the later Vedic period",
+      "2023 Q11: Features of Vedic society and religion",
+      "2023 Q1: Geographical factors and the development of ancient India"
+     ],
+     "sources": []
+    },
+    {
+     "no": 2,
+     "text": "Discuss how geography shaped the military architecture and strategy of the Marathas.",
+     "marks": 10,
+     "words": 150,
+     "topic": "GS1: Art & Culture · Medieval architecture (Maratha forts)",
+     "confidence": "medium",
+     "answer_outline": "**Intro:** The 12 forts inscribed in 2025 (11 in Maharashtra plus Gingee in Tamil Nadu) show how the Marathas turned terrain into a military system.\n\n**Body**\n- **The Sahyadri escarpment and Deccan Trap mesas:** flat-topped basalt hills with sheer scarps were natural sites for hill forts (*giri-durga*): Raigad, Rajgad, Shivneri, Pratapgad, Salher, Lohagad, Panhala.\n- **Forts on ghats and trade routes:** they controlled the passes between the Konkan and the Deccan plateau, and the revenue and supply lines that ran through them.\n- **Coastal geography:** island forts (*jala-durga*) at Sindhudurg, Suvarnadurg and Khanderi, and coastal Vijaydurg. These supported a navy (later under Kanhoji Angre) against the Siddis, Portuguese and English.\n- **Strategy:** guerrilla warfare (*ganimi kava*) that used forest cover, broken terrain and mobility. The monsoon shaped the campaign season.\n- **Design features:** terraced *machis*, double walls, hidden zig-zag gateways (*gomukhi*), and rock-cut water cisterns that let a fort hold out under siege.\n- **Gingee:** a southern refuge where Rajaram held out against Mughal siege (1689–98).\n- *Map:* the forts along the Western Ghats and the Konkan coast.\n\n**Conclusion:** Maratha power rested on 'geography as strategy'. The forts are UNESCO's recognition of a landscape-based defence system.",
+     "why": "Maratha Military Landscapes became India's 44th World Heritage Site in July 2025, and UPSC has not yet used it. GS1 likes questions linking geography and history (2023 geography and ancient India; 2023 Purvaiya and culture).",
+     "related_pyq": [
+      "2023 Q1: Geographical factors in the development of ancient India",
+      "2026 Q11: Vijayanagara architecture",
+      "2023 Q7: Purvaiya winds and the cultural ethos of Bhojpur"
+     ],
+     "sources": [
+      "https://whc.unesco.org/en/decisions/?id_decision=8950",
+      "https://www.newsonair.gov.in/maratha-military-landscapes-of-india-inscribed-in-unescos-world-heritage-list"
+     ]
+    },
+    {
+     "no": 3,
+     "text": "Examine the significance of the Mahad Satyagraha (1927) in Dr. B.R. Ambedkar's struggle for the civic rights of the depressed classes.",
+     "marks": 10,
+     "words": 150,
+     "topic": "GS1: Modern History · Social reform and Dalit movement",
+     "confidence": "medium",
+     "answer_outline": "**Intro:** In 1923 the Bombay Legislative Council passed the Bole resolution opening public water sources to the 'untouchables'. In practice, caste Hindus still kept them out. On 20 March 1927 Ambedkar led thousands to drink water from the Chavdar tank at Mahad.\n\n**Body: significance**\n- **Civic rights, not charity:** it asserted equal access to public goods as a citizen's right, unlike reform handed down from above.\n- **Self-organisation:** the Bahishkrit Hitakarini Sabha (1924) and the *Bahishkrit Bharat* newspaper (1927) mobilised the depressed classes themselves.\n- **Confronting scriptural sanction:** after caste Hindus 'purified' the tank, the second conference burned the *Manusmriti* (25 December 1927), a direct challenge to the ideology behind untouchability.\n- **The legal route:** a long court case that the depressed classes eventually won (Bombay High Court, 1937).\n- **Effects:** temple-entry campaigns (Kalaram, Nashik, 1930). Ambedkar's case for separate political representation, which led to the Poona Pact (1932). A difference with the Gandhian approach of reforming Hindus from within.\n- **Constitutional legacy:** Article 15(2) (access to public places), Article 17 (abolition of untouchability) and the Protection of Civil Rights Act.\n\n**Conclusion:** Mahad was the turning point where the anti-caste struggle became a movement for dignity and equal citizenship. Its centenary is a reminder of how much remains unfinished.",
+     "why": "The Mahad Satyagraha's centenary falls on 20 March 2027. UPSC tied 2025 Q11 to Phule and 2026 Q2 to Macaulay. Reformers and social movements recur (2019, 2021, 2025), and 2024 asked about the limits of affirmative action.",
+     "related_pyq": [
+      "2025 Q11: Jotirao Phule and the subaltern classes",
+      "2021 Q2: Socio-religious reform movements",
+      "2024 Q18: Underprivileged sections and affirmative action"
+     ],
+     "sources": []
+    },
+    {
+     "no": 4,
+     "text": "Explain the meteorological conditions that cause heatwaves over north and central India. Why are they becoming more frequent and intense?",
+     "marks": 10,
+     "words": 150,
+     "topic": "GS1: Physical Geography · Climatology (heatwaves)",
+     "confidence": "high",
+     "answer_outline": "**Intro:** IMD declares a heatwave when the plains reach at least 40 °C and the temperature is at least 4.5 °C above normal, or when it reaches 45 °C or more. April–June is the peak season over north-west, central and eastern India.\n\n**Body: causes**\n- High sun and long days before the monsoon, clear skies and very dry air.\n- **Sinking air under upper-level anticyclones** (a 'heat dome'), which warms the air by compression and blocks cloud formation.\n- Hot, dry north-westerly winds from the Thar (the *loo*), and fewer western disturbances or pre-monsoon thunderstorms.\n- Dry soils that cannot cool themselves by evaporation, and a delayed monsoon onset (in El Niño years).\n- Urban heat islands: concrete, little green cover, and waste heat from air-conditioners and vehicles.\n\n**Body: why more frequent and intense**\n- Global warming: 2015–2025 were the 11 warmest years on record (WMO).\n- Land-use change and groundwater-irrigated landscapes drying out.\n- Rising humidity makes coastal and eastern India dangerous at lower temperatures (wet-bulb stress).\n- 2026: Banda reached 47.4 °C and Akola 46.9 °C, and South Asia had a regional heatwave.\n\n**Impacts:** deaths among outdoor workers, crop stress, peak power demand, water shortage.\n\n**Conclusion:** Heat Action Plans (Ahmedabad, 2013), cool roofs, shaded work hours and early warnings should become the norm, with heatwaves treated as a full disaster category.",
+     "why": "Climatology concept questions dominated 2024 and 2026, and heatwaves were never asked in 2019–26. The record pre-monsoon heatwave of April–May 2026 (Banda 47.4 °C) and the onset of El Niño put it at the centre of the 2026 news cycle.",
+     "related_pyq": [
+      "2026 Q14: Loo, Chinook and Foehn winds",
+      "2024 Q6: Cloudbursts",
+      "2022 Q17: The troposphere and weather processes"
+     ],
+     "sources": [
+      "https://www.aljazeera.com/news/2026/5/8/a-calamity-why-is-a-record-heatwave-sweeping-south-asia"
+     ]
+    },
+    {
+     "no": 5,
+     "text": "What are glacial lake outburst floods (GLOFs)? Why is the Himalayan region becoming increasingly vulnerable to them?",
+     "marks": 10,
+     "words": 150,
+     "topic": "GS1: Geophysical phenomena · Himalayan hazards",
+     "confidence": "medium",
+     "answer_outline": "**Intro:** A GLOF is the sudden release of water from a lake dammed by a glacier's moraine or by ice. It sends a destructive flood of water and debris down the valley.\n\n**Body: triggers**\n- Ice or rock avalanches and landslides falling into the lake, cloudbursts and extreme rain, earthquakes, and seepage that weakens the moraine dam.\n\n**Body: why vulnerability is rising**\n- **Glacier retreat** creates more and larger lakes. NDMA has identified about 189 high-risk lakes.\n- **Cascading hazards:** in Chamoli (2021), a rock-ice avalanche became a debris flood. South Lhonak (Oct 2023) breached the Teesta-III dam. Dharali (Aug 2025) was a debris flow down a fan, and its exact cause is still disputed.\n- **Exposure:** hotels, roads, pilgrimage routes and hydropower built on floodplains and alluvial fans. Tourism has surged (Char Dham), and in Kedarnath (2013) Chorabari lake breached.\n- **Weak monitoring:** remote, high-altitude terrain and gaps in data shared across borders.\n- *Diagram:* a moraine-dammed lake, the trigger, the breach and the debris flow downstream.\n\n**Mitigation:** NDMA's GLOF guidelines (2020), lowering lake levels (siphoning or pipes), automatic early-warning stations, hazard-zone maps for land use, and setbacks from river channels.\n\n**Conclusion:** The hazard is climate-driven, but disasters come from where and how people build. Assessing carrying capacity must come before expanding connectivity in Himalayan valleys.",
+     "why": "Himalayan hazards were asked in 2020 (glaciers), 2021 (landslides) and 2024 (cloudbursts). The Dharali (Aug 2025) and Kishtwar disasters were in the news, and 2025 was the International Year of Glaciers' Preservation.",
+     "related_pyq": [
+      "2020 Q6: Melting of Himalayan glaciers and India's water resources",
+      "2021 Q4: Landslides in the Himalaya and Western Ghats",
+      "2024 Q6: Cloudbursts"
+     ],
+     "sources": [
+      "https://en.wikipedia.org/wiki/2025_Uttarakhand_flash_flood",
+      "https://en.wikipedia.org/wiki/International_Year_of_Glaciers%27_Preservation"
+     ]
+    },
+    {
+     "no": 6,
+     "text": "What is geo-heritage? Discuss the significance of India's geo-heritage sites with suitable examples.",
+     "marks": 10,
+     "words": 150,
+     "topic": "GS1: Physical Geography · Geology and geo-heritage",
+     "confidence": "low",
+     "answer_outline": "**Intro:** Geo-heritage means geological features (rocks, fossils, landforms, sequences) of scientific, educational, cultural or scenic value that record Earth's history.\n\n**Body: examples**\n- **Deccan Traps, Panchgani–Mahabaleshwar:** Cretaceous flood basalts linked to the mass extinction at the end of the Cretaceous.\n- **St Mary's Island (Udupi):** columnar basalt joints.\n- **Naga Hill Ophiolite:** ocean crust pushed onto land, marking the Indian–Burmese plate suture.\n- **Mawmluh cave (Meghalaya):** the global reference point (GSSP) for the Meghalayan Age of the Holocene.\n- **Erra Matti Dibbalu (Visakhapatnam)** red sand dunes. **Tirumala's** Eparchaean Unconformity and the Silathoranam natural arch. **Varkala** cliffs.\n- **Barren Island and Narcondam** (subduction volcanoes) and **Baratang** mud volcanoes.\n\n**Body: significance**\n- Records of plate tectonics, past climates and mass extinctions.\n- Field laboratories for education, geotourism and local livelihoods.\n- Cultural links (sacred geology at Tirumala).\n\n**Body: threats**\n- Quarrying, construction and vandalism. India has no dedicated law yet (a draft Geo-heritage Sites and Geo-relics Bill circulated in 2022). India has no UNESCO Global Geopark.\n\n**Conclusion:** A legal framework, GSI-led inventories and geoparks can turn these sites from neglected rocks into conserved national assets.",
+     "why": "Seven geo-heritage sites were added to India's UNESCO Tentative List in September 2025, and the Andaman volcanoes and mud volcanoes in October 2026. 2022 asked about primary rocks and Deccan Trap resources. The topic links physical geography with heritage, a typical GS1 crossover.",
+     "related_pyq": [
+      "2022 Q4: Characteristics and types of primary rocks",
+      "2022 Q6: Natural resource potential of the Deccan Trap",
+      "2025 Q16: Tectonic movements and continents"
+     ],
+     "sources": [
+      "https://www.newsonair.gov.in/indias-unesco-tentative-list-grows-to-69-with-seven-new-natural-sites",
+      "https://www.insightsonindia.com/2026/10/21/3-new-addition-to-the-unesco-world-heritage-tentative-list/"
+     ]
+    },
+    {
+     "no": 7,
+     "text": "Discuss the factors that govern the location of nuclear power plants in India, with suitable examples.",
+     "marks": 10,
+     "words": 150,
+     "topic": "GS1: Resources & Industry location · Energy (nuclear)",
+     "confidence": "low",
+     "answer_outline": "**Intro:** Nuclear plants need conditions that few sites meet together. That is why India's reactors are clustered at particular coastal and riverside locations.\n\n**Body: location factors**\n- **Cooling water:** coastal sites (Tarapur, Kalpakkam, Kudankulam, Jaitapur planned, Kovvada) or reservoirs and rivers and canals (Rawatbhata on the Chambal's Rana Pratap Sagar, Narora on the Ganga, Kakrapar, Kaiga on the Kali).\n- **Geology and seismicity:** a stable foundation and avoidance of Zone V. Jaitapur's seismic concerns were a point of controversy.\n- **Population and safety:** an exclusion zone (about 1.6 km) and low surrounding density, plus emergency evacuation planning.\n- **Grid and demand:** closeness to load centres and transmission lines, especially in states short of coal (south and west).\n- **Land, security and fuel logistics**, and public acceptance (protests at Kudankulam and Jaitapur).\n- **Inland sites:** Gorakhpur (Haryana) and Mahi Banswara (Rajasthan) show reactors moving inland using canal water.\n- *Map:* India's operating and planned nuclear plants.\n\n**Body: new context**\n- The SHANTI Act 2025 repealed the Atomic Energy Act 1962 and the nuclear liability law (CLNDA 2010). Private and joint-venture plants are now allowed, and the AERB becomes a statutory body.\n- Small modular reactors could be sited at retiring coal plants, reusing their grid connection and land.\n\n**Conclusion:** Siting must balance energy security with safety and local consent. Independent regulation is essential as the private sector enters.",
+     "why": "Energy has been asked in 2020, 2022 and 2025, but always about solar, wind or oil, never nuclear. The SHANTI Act (Dec 2025) opened nuclear power to private players and targets 100 GW by 2047, which makes siting a live question.",
+     "related_pyq": [
+      "2020 Q16: Solar energy potential and regional variations",
+      "2022 Q7: Wind energy potential and limited spatial spread",
+      "2025 Q6: Ecological and economic benefits of solar energy"
+     ],
+     "sources": [
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2206598",
+      "https://www.drishtiias.com/daily-updates/daily-news-analysis/shanti-bill-2025"
+     ]
+    },
+    {
+     "no": 8,
+     "text": "Rising income and wealth inequality can erode social cohesion. Examine in the Indian context.",
+     "marks": 10,
+     "words": 150,
+     "topic": "GS1: Women, Population, Poverty & Urbanization · Poverty and inequality",
+     "confidence": "medium",
+     "answer_outline": "**Intro:** The World Inequality Report 2026 finds that India's top 10% earn about 58% of national income and the bottom 50% about 15%. The top 1% take about 22.6% of income (the highest since Independence) and hold about 40% of wealth.\n\n**Body: how inequality erodes cohesion**\n- **Relative deprivation** and frustrated aspirations, especially among educated, unemployed young people.\n- **Overlap with social cleavages:** where inequality follows caste, region, religion or gender, economic grievances become identity conflicts (job-quota agitations, migrant–host tensions).\n- **Spatial segregation:** gated enclaves next to informal settlements, and unequal public services. The middle class exits public schools and hospitals.\n- **Political capture** and declining trust in institutions. Conspicuous consumption feeds resentment.\n- **Well-being:** the World Happiness Report 2026 ranks India 116th, with weak social support.\n\n**Body: the counter-view**\n- Multidimensional poverty has fallen sharply (NITI estimates about 24.8 crore people escaped it between 2013-14 and 2022-23).\n- Consumption inequality is lower than income inequality. Welfare transfers (DBT, food security) cushion the poor.\n\n**Way forward:** progressive taxation, broad public education and health, jobs in labour-intensive sectors, women's work, and fair regional transfers.\n\n**Conclusion:** Growth sustains cohesion only when people feel it is fair. Narrowing gaps in opportunity matters more than redistribution alone.",
+     "why": "Poverty and development were asked in 2020, 2023, 2024 and 2025, and 2024 asked about the link between diversity and marginality. The World Inequality Report 2026 found the top 1% share of income at its highest since Independence.",
+     "related_pyq": [
+      "2023 Q16: Why human development failed to keep pace with economic development",
+      "2024 Q20: Cultural diversities and socio-economic marginalities",
+      "2025 Q19: Sustainable growth versus poor people's needs"
+     ],
+     "sources": [
+      "https://scroll.in/latest/1089182/inequality-in-india-among-highest-in-the-world-top-1-holds-40-wealth-study",
+      "https://www.drishtiias.com/daily-updates/daily-news-analysis/world-happiness-report-2026/print_manually"
+     ]
+    },
+    {
+     "no": 9,
+     "text": "Why are Particularly Vulnerable Tribal Groups (PVTGs) at greater risk from development projects? Discuss with reference to island and forest communities.",
+     "marks": 10,
+     "words": 150,
+     "topic": "GS1: Indian Society · Tribes",
+     "confidence": "medium",
+     "answer_outline": "**Intro:** India has 75 PVTGs, identified by pre-agricultural technology, low literacy, stagnant or declining population and remoteness. Odisha has the most.\n\n**Body: why the risk is greater**\n- **Very small populations:** a single epidemic or displacement can threaten a group's survival (the decline of the Onge).\n- **Isolation:** little immunity to outside diseases, and dependence on specific territory for foraging.\n- **Loss of land and forest:** many lack recorded rights, so they are not counted when compensation is paid.\n- **Cultural shock** and exploitation: the Andaman Trunk Road brought tourists and outsiders into Jarawa land.\n\n**Body: examples**\n- **Island:** the Shompen and the Great Nicobar project (port, airport, township on forest land). The Jarawa and road traffic.\n- **Forest:** the Dongria Kondh and Niyamgiri, where gram sabhas rejected bauxite mining in 2013. The Baiga, whose habitat rights were recognised in Madhya Pradesh.\n\n**Body: safeguards**\n- Habitat rights under FRA Section 3(1)(e), PESA, the Andaman & Nicobar Protection of Aboriginal Tribes Regulation (1956), and PM-JANMAN (2023).\n\n**Way forward:** free, prior and informed consent; development that protects tribes rather than integrating them by force (Nehru's *Panchsheel* for tribal areas); health care that respects cultural norms; and limits on outsiders.\n\n**Conclusion:** For PVTGs, the test of development is whether the group survives with its identity intact, not just whether services reach it.",
+     "why": "Tribes were asked in 2021, 2022, 2023 (history) and 2025 (displacement and rehabilitation). The Forest Rights Act turns 20 in December 2026, Birsa Munda's 150th anniversary was in 2025–26, and the Great Nicobar–Shompen debate continues.",
+     "related_pyq": [
+      "2025 Q20: Tribal development, displacement and rehabilitation",
+      "2022 Q10: Tribal diversity versus a single category",
+      "2021 Q9: Uniqueness of tribal knowledge systems"
+     ],
+     "sources": [
+      "https://en.wikipedia.org/wiki/Great_Nicobar_Island_Development_Project",
+      "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251114692801.pdf"
+     ]
+    },
+    {
+     "no": 10,
+     "text": "Is the Indian family disintegrating or merely adapting to social change? Give your opinion with examples.",
+     "marks": 10,
+     "words": 150,
+     "topic": "GS1: Indian Society · Family",
+     "confidence": "medium",
+     "answer_outline": "**Intro:** The family is India's core institution of socialisation and security. Urbanisation, migration, women's education and technology are reshaping it.\n\n**Body: signs of disintegration**\n- Nuclear households and elderly people living alone. Rising divorce, and courts accepting irretrievable breakdown of marriage (*Shilpa Sailesh*, 2023).\n- Live-in relationships (Uttarakhand's UCC requires them to be registered). Intergenerational conflict, and loneliness (weak social support in the World Happiness Report 2026).\n\n**Body: signs of adaptation**\n- **'Functionally joint' families** (I.P. Desai): kin support continues across separate households.\n- Transnational and translocal families kept together by remittances and video calls.\n- Dual-career couples and more shared parenting. Women marrying later and having more say in choosing a partner.\n- Arranged marriage persisting in new forms (matrimonial apps). Families as safety nets during COVID and job loss.\n\n**Body: law and policy**\n- The Maintenance and Welfare of Parents Act (2007), the Domestic Violence Act (2005), and creche provisions.\n\n**Opinion:** the family is changing, not disintegrating. Its structure is shifting from joint to nuclear and networked, its values from hierarchy to negotiation, and its functions are shared with the state and the market.\n\n**Conclusion:** Policy should support care work (for children and the elderly), gender equality within the home, and community institutions so the family keeps adapting.",
+     "why": "Family and marriage questions came in 2022 (work from home), 2023 (marriage as a sacrament; child cuddling) and 2024 (women migrants and the family). 'Give your opinion' and 'Do you think' stems recur (2025 Q10, Q20).",
+     "related_pyq": [
+      "2023 Q8: Is marriage as a sacrament losing its value in modern India?",
+      "2022 Q8: Work From Home and family relationships",
+      "2024 Q19: Migration of young women and relationship with family"
+     ],
+     "sources": [
+      "https://www.drishtiias.com/daily-updates/daily-news-analysis/world-happiness-report-2026/print_manually"
+     ]
+    },
+    {
+     "no": 11,
+     "text": "Trace the evolution of Mughal painting and examine how it influenced the Rajput and Pahari schools of painting.",
+     "marks": 15,
+     "words": 250,
+     "topic": "GS1: Art & Culture · Painting",
+     "confidence": "medium",
+     "answer_outline": "**Intro:** Mughal painting began when Humayun brought the Safavid masters Mir Sayyid Ali and Abd al-Samad to India. It fused Persian technique with Indian artists' observation and colour.\n\n**Body: evolution**\n- **Akbar:** an imperial workshop (*tasvir khana*) employing Hindu and Muslim artists (Basawan, Daswanth). Illustrated manuscripts: the *Hamzanama*, *Razmnama* (Mahabharata) and *Akbarnama*. Dynamic narrative scenes.\n- **Jahangir (the peak of naturalism):** portraits, studies of birds and animals (Mansur), allegorical imperial portraits (Abul Hasan), haloes and European perspective drawn from Jesuit prints.\n- **Shah Jahan:** formal, jewel-like court portraits and *darbar* scenes.\n- **Aurangzeb:** court patronage declined and artists moved to provincial and Rajput courts.\n\n**Body: influence on Rajput (Rajasthani) schools**\n- Mewar, Bundi, Kota and Kishangarh (Nihal Chand's *Bani Thani*). They took Mughal portraiture, fine line and court scenes.\n- They kept their own bold flat colour, Krishna-*lila*, *ragamala* and *barahmasa* themes.\n\n**Body: influence on Pahari schools**\n- Basohli (intense colours). Guler–Kangra (lyrical naturalism, Nainsukh, the *Gita Govinda*). Chamba. Artist families trained in Mughal technique carried it into the hills.\n\n**Contrast:** Mughal painting was secular, realistic and documentary. Rajput and Pahari painting was devotional, poetic and emotional.\n\n**Conclusion:** Mughal painting worked as a stylistic 'grammar' that regional schools adapted to their own devotional and courtly traditions, giving rise to India's miniature traditions.",
+     "why": "Painting was never asked in 2019–26, though 'art forms' is the first line of the syllabus. Sculpture and architecture have been used heavily, so painting is the most overdue art form. 2020 (Persian sources) and 2025 (Akbar's syncretism) show interest in Mughal culture.",
+     "related_pyq": [
+      "2025 Q3: Chandella sculptors",
+      "2025 Q2: Akbar's religious syncretism",
+      "2020 Q12: Persian literary sources of medieval India"
+     ],
+     "sources": []
+    },
+    {
+     "no": 12,
+     "text": "Land reforms in post-independence India were more successful in abolishing intermediaries than in redistributing land. Critically examine.",
+     "marks": 15,
+     "words": 250,
+     "topic": "GS1: Post-independence · Consolidation (land reforms)",
+     "confidence": "medium",
+     "answer_outline": "**Intro:** At Independence, *zamindari*, *mahalwari* and *ryotwari* systems had produced absentee landlords, insecure tenants and very unequal holdings. Land reform was central to 'land to the tiller' and to planning.\n\n**Body: abolishing intermediaries (largely successful)**\n- Zamindari Abolition Acts in UP, Bihar and other states in the early 1950s. The First Amendment (1951) created the Ninth Schedule to protect them from legal challenge.\n- Millions of tenants came into direct contact with the state. This weakened feudal power and widened the tax base.\n\n**Body: tenancy reform (mixed)**\n- It succeeded in West Bengal (Operation Barga, 1978) and Kerala (1969–70).\n- Elsewhere landlords evicted tenants, leases stayed oral, and 'voluntary surrenders' were common.\n\n**Body: ceiling and redistribution (largely failed)**\n- Ceilings were high, *benami* transfers were common, and exemptions were many. Little surplus land was declared and even less was distributed. Vinoba Bhave's Bhoodan (1951) produced more pledges than actual land.\n\n**Body: consolidation of holdings**\n- Successful in Punjab, Haryana and western UP, which laid the ground for the Green Revolution.\n\n**Body: why redistribution failed**\n- Landed elites in legislatures and the bureaucracy, poor land records, litigation over property rights, and little political mobilisation outside Kerala and Bengal. The consequences included agrarian unrest (Naxalbari, 1967).\n\n**Conclusion:** The reforms ended feudal intermediaries but not land inequality. Today's agenda is clear land titles (DILRMP, SVAMITVA), legal tenancy and women's land rights.",
+     "why": "Post-independence had 2 questions in both 2025 and 2026 (consolidation, civil service ethos, linguistic states, planning). Land reforms are the obvious consolidation theme not yet asked, and they pair with the 2026 question on planning.",
+     "related_pyq": [
+      "2026 Q13: Planned economy and regional imbalances",
+      "2025 Q12: India's consolidation in the early phase of independence",
+      "2021 Q3: Integration of princely states"
+     ],
+     "sources": []
+    },
+    {
+     "no": 13,
+     "text": "Boundaries drawn by colonial powers continue to generate conflicts in Asia and Africa. Discuss with examples.",
+     "marks": 15,
+     "words": 250,
+     "topic": "GS1: World History · Colonialism and the redrawal of boundaries",
+     "confidence": "medium",
+     "answer_outline": "**Intro:** Colonial powers drew borders to suit their strategy and their mapmakers, not ethnicity or geography. After independence, the 'uti possidetis' principle (the OAU's 1964 resolution) froze these lines.\n\n**Body: how the lines were drawn**\n- The Berlin Conference (1884–85) and the 'Scramble for Africa', which produced many straight-line boundaries.\n- Sykes–Picot (1916) in West Asia, the Durand Line (1893), the McMahon Line (1914) and the Radcliffe Line (1947).\n\n**Body: Asian examples**\n- **The Durand Line:** Afghanistan does not recognise it. Pashtun communities live on both sides, and Pakistan declared 'open war' in February 2026.\n- **Thailand–Cambodia:** the Preah Vihear dispute over a 1907 French map versus the watershed line (ICJ 1962 and 2013), with renewed fighting in 2025.\n- **India–China:** the McMahon Line and Aksai Chin. **Kashmir.**\n\n**Body: African and West Asian examples**\n- Sudan and South Sudan (the Abyei area). Ethiopia–Eritrea. Nigeria–Cameroon over Bakassi (ICJ 2002). Somali irredentism (the Ogaden).\n- The Kurds divided among four states. Iraq–Kuwait (1990).\n\n**Body: why conflicts persist**\n- Ethnic groups split across borders, resources along the frontier (oil, water, minerals), ambiguous maps, and weak states.\n\n**Resolution:** ICJ rulings, the African Union Border Programme, joint management of cross-border resources, and soft borders.\n- *Map:* examples of colonial boundaries in Asia and Africa.\n\n**Conclusion:** Colonial cartography remains one of empire's longest-lasting legacies. Regional cooperation, more than redrawing maps, offers the way out.",
+     "why": "The syllabus lists 'redrawal of national boundaries' and 'colonization, decolonization', neither asked in 2019–26. World history had no question in 2026. The 2026 Afghanistan–Pakistan war along the Durand Line and the Thailand–Cambodia fighting near Preah Vihear (a 1907 French map line) make the topic live.",
+     "related_pyq": [
+      "2024 Q12: First World War and the balance of power",
+      "2021 Q13: Challenge to the democratic state system between the wars",
+      "2019 Q13: American and French Revolutions and the modern world"
+     ],
+     "sources": [
+      "https://www.aljazeera.com/news/2026/2/27/pakistan-bombs-kabul-why-are-afghanistan-and-pakistan-fighting",
+      "https://www.npr.org/2025/12/27/g-s1-103785/thailand-cambodia-new-ceasefire-agreement"
+     ]
+    },
+    {
+     "no": 14,
+     "text": "“Critical minerals are the new oil.” Examine the global distribution of critical minerals and the challenges India faces in securing them.",
+     "marks": 15,
+     "words": 250,
+     "topic": "GS1: Resources & Industry location · Critical minerals",
+     "confidence": "high",
+     "answer_outline": "**Intro:** Critical minerals are economically vital and face supply risk. India's 2023 list has 30. They are essential for batteries, electronics, defence and renewable energy.\n\n**Body: global distribution**\n- **Lithium:** hard-rock mines in Australia, brine in the 'lithium triangle' (Chile, Argentina, Bolivia), with China dominant in refining.\n- **Cobalt:** about 70% from the DR Congo. **Nickel:** Indonesia.\n- **Rare earths:** China dominates mining and especially processing. Myanmar, the US and Australia are smaller producers.\n- **Graphite:** China. **Platinum-group metals:** South Africa.\n- **Key point:** processing is even more concentrated than mining, which creates geopolitical leverage. China imposed rare-earth export curbs in April 2025.\n- *Map:* where each mineral is concentrated.\n\n**Body: India's position**\n- Lithium at Salal-Haimana (Reasi), whose block drew no bids, and Katghora (Korba).\n- Rare earths in monazite beach sands (Kerala, Odisha, Tamil Nadu; IREL). Graphite in Odisha and Jharkhand.\n- **Challenges:** little exploration, no processing technology, environmental and social clearances, investor risk, import dependence.\n\n**Body: strategy**\n- The National Critical Mineral Mission (₹16,300 crore plus PSU investment), and auctions under the MMDR Amendment 2023 (tranche 8 in July 2026, tranche 9 in November 2026).\n- KABIL's overseas assets (lithium in Argentina), the ₹7,280-crore rare-earth magnet scheme targeting 6,000 tonnes a year, the Minerals Security Partnership, recycling, and deep-sea minerals.\n\n**Conclusion:** 'Resources are not, they become' (Zimmermann). India needs to build processing capability and trusted supply chains, not just secure mines.",
+     "why": "'Distribution of key natural resources across the world' is a syllabus line. Minerals were asked in 2021 (Gondwanaland), and oil in 2021 and 2025. Critical minerals were a top-12 theme of 2026: the National Critical Mineral Mission, auction tranches 8 and 9, and the rare-earth magnet scheme after China's export curbs.",
+     "related_pyq": [
+      "2021 Q5: Gondwanaland and the mining industry's share of GDP",
+      "2021 Q16: Uneven distribution of mineral oil",
+      "2025 Q14: Off-shore oil reserves of the world"
+     ],
+     "sources": [
+      "https://www.aninews.in/news/business/govt-launches-9th-round-of-critical-mineral-auctions-20-blocks-across-8-states-put-up-for-bidding20261106113612/",
+      "https://indianpsu.com/ministry-of-mines-launches-8th-tranche-critical-strategic-mineral-block-auctions/",
+      "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-rs-7280-crore-scheme-to-promote-manufacturing-of-sintered-rare-earth-permanent-magnets-repm"
+     ]
+    },
+    {
+     "no": 15,
+     "text": "The Indian monsoon is marked by sharp spatial and temporal variability. Explain the factors responsible, with reference to the 2025 and 2026 seasons.",
+     "marks": 15,
+     "words": 250,
+     "topic": "GS1: Physical Geography · Indian monsoon",
+     "confidence": "high",
+     "answer_outline": "**Intro:** The long-period average is 868.6 mm. In 2025 India got 108% of it (NW India 127%, East and NE India 80%). In 2026 it got 87% (East and NE India 74%, the lowest since 1901; South Peninsula 76%).\n\n**Body: spatial factors**\n- Where the monsoon trough lies. The tracks and number of Bay of Bengal low-pressure systems (none formed in June 2026).\n- Relief: the Western Ghats and NE hills get heavy rain, while rain-shadow areas stay dry.\n- Interaction with western disturbances, which explains NW India's excess in September 2026.\n- A long-term drying trend over East and NE India.\n\n**Body: temporal factors**\n- Onset timing: early in 2025 (Kerala, 24 May) and late in 2026 (4 June).\n- Active and break spells, driven by intraseasonal oscillations (MJO, BSISO). Withdrawal timing.\n\n**Body: year-to-year drivers**\n- ENSO: El Niño in 2026. The IOD, which was neutral in 2026 and so gave no offset. Eurasian snow cover, and Atlantic and Pacific teleconnections.\n\n**Body: paradoxes**\n- Floods inside a deficient season (Assam, July 2026, set off by a cloudburst in Nagaland). Fewer rainy days but more extreme events, plus aerosol effects.\n\n**Implications:** rain-fed agriculture, reservoirs and groundwater, power demand, and inflation. Forecasting is being upgraded (Mission Mausam, the Bharat Forecast System).\n- *Map:* rainfall departure by subdivision for 2025 and 2026.\n\n**Conclusion:** Variability is built into the monsoon and climate change is amplifying it. Adaptation needs local forecasts, water storage and crop diversification.",
+     "why": "A 2025 surplus (108% of LPA) followed by a 2026 deficit (87%), with East and NE India at their lowest since 1901, is the climatology story of the cycle. The monsoon is GS1's perennial topic but has not been asked directly since 2023 (Purvaiya).",
+     "related_pyq": [
+      "2023 Q7: South-West monsoon called 'Purvaiya' in the Bhojpur region",
+      "2022 Q17: Troposphere and weather processes",
+      "2021 Q14: Mountain ranges and local weather"
+     ],
+     "sources": [
+      "https://mausam.imd.gov.in/Forecast/marquee_data/Salient%20Features%20of%20the%20MONSOON%20%202025.pdf",
+      "https://internal.imd.gov.in/press_release/20260930_pr_5361.pdf",
+      "https://factly.in/indias-monsoon-in-2026-less-rain-in-30-of-36-subdivisions/"
+     ]
+    },
+    {
+     "no": 16,
+     "text": "Account for the emergence of deep-water transshipment ports in India. Discuss their geographical advantages and challenges with reference to Vizhinjam and Great Nicobar.",
+     "marks": 15,
+     "words": 250,
+     "topic": "GS1: Resources & Industry location · Transport geography (ports)",
+     "confidence": "low",
+     "answer_outline": "**Intro:** Transshipment hubs move containers between large mainline ships and smaller feeder ships. Much of India's transshipment cargo has been handled abroad (Colombo, Singapore, Salalah), which costs time and foreign exchange.\n\n**Body: why these ports are emerging**\n- Ships are getting bigger (24,000 TEU), needing depths of more than 18 m.\n- Sagarmala and logistics policy, and the goals of strategic autonomy and a blue economy.\n\n**Body: geographical advantages**\n- **Vizhinjam:** about 24 m of natural depth close to the shore, only about 10 nautical miles from the east–west shipping route, and little littoral drift, so it needs little dredging. India's first deep-water transshipment port (2025).\n- **Great Nicobar (Galathea Bay):** close to the Six Degree Channel and the approach to Malacca, with deep water and a strategic location.\n- **Vadhavan (a gateway port):** about 20 m of depth, with a hinterland served by the freight corridor and the expressway.\n\n**Body: challenges**\n- **Ecological:** coral and leatherback turtle nesting at Galathea, large-scale forest clearance, and coastal erosion (the Vizhinjam shoreline).\n- **Social:** the Shompen and Nicobarese, and fishers (at Vadhavan, the Dahanu eco-sensitive area).\n- **Hazards:** Seismic Zone V and tsunami exposure (2004) in the Nicobars.\n- **Economic:** competing with established hubs, and the need for hinterland connections.\n- *Map:* the ports and the main shipping lanes.\n\n**Conclusion:** Geography gives India natural transshipment sites, but ports built at the cost of ecology and indigenous rights carry long-term risks.",
+     "why": "Port geography fits the syllabus line on locating tertiary-sector activity. 2022 (straits) and 2026 (Indo-Pacific trade) show interest in maritime trade. Vizhinjam was inaugurated in May 2025, and Vadhavan and the Great Nicobar project are in the news.",
+     "related_pyq": [
+      "2026 Q16: Global trade shifting to the Indo-Pacific",
+      "2022 Q16: Straits and isthmus in international trade",
+      "2023 Q14: Resource potential of India's coastline"
+     ],
+     "sources": [
+      "https://en.wikipedia.org/wiki/Vizhinjam_International_Seaport",
+      "https://en.wikipedia.org/wiki/Great_Nicobar_Island_Development_Project",
+      "https://en.wikipedia.org/wiki/Vadhavan_Port"
+     ]
+    },
+    {
+     "no": 17,
+     "text": "The melting Arctic is opening a new frontier of sea routes and resources. Discuss its geographical and geopolitical implications, including for India.",
+     "marks": 15,
+     "words": 250,
+     "topic": "GS1: Geophysical phenomena · Changes in ice-caps",
+     "confidence": "low",
+     "answer_outline": "**Intro:** The Arctic is warming nearly four times faster than the global average (Arctic amplification). Winter sea-ice extent in 2026 tied 2025 as the lowest on record.\n\n**Body: geographical implications**\n- Sea routes open for longer: the Northern Sea Route, the Northwest Passage and possibly a future transpolar route. They cut the distance between Europe and East Asia.\n- Thawing permafrost could become a net source of CO₂, damage infrastructure and expose indigenous communities.\n- Ecosystem change and fisheries moving north. Feedback to global climate through the ice–albedo effect.\n\n**Body: resources**\n- Oil and gas (Russia's Yamal LNG), rare earths in Greenland (Kvanefjeld, Tanbreez), fisheries.\n\n**Body: geopolitics**\n- Russia's militarisation of its Arctic coast. China calls itself a 'near-Arctic state' and promotes a 'Polar Silk Road'.\n- The US–Denmark–Greenland deal (2026) gives the US new defence areas, after an annexation row strained NATO.\n- Competing continental-shelf claims under UNCLOS. The Arctic Council has stalled.\n\n**Body: India's stakes**\n- The Arctic Policy (2022), the Himadri research station at Ny-Ålesund, and Arctic Council observer status (2013).\n- Teleconnections to the monsoon, sea-level rise along India's coast, shipping and energy diversification, and science diplomacy.\n- *Map:* Arctic routes and the main bases.\n\n**Conclusion:** The opening Arctic is an opportunity built on a climate warning. India should press for science-led, rules-based governance that also reflects how warming will affect its own monsoon and coasts.",
+     "why": "Changes in ice caps were asked in 2020, 2021, 2023 (fjords) and 2026 (tundra), and the syllabus names 'ice-caps'. Arctic winter sea ice tied the record low in both 2025 and 2026. The US–Denmark–Greenland security deal was ratified on 19 November 2026.",
+     "related_pyq": [
+      "2021 Q15: Arctic ice and Antarctic glaciers",
+      "2026 Q5: Tundra regions fragile but economically important",
+      "2022 Q16: Straits and isthmus in international trade"
+     ],
+     "sources": [
+      "https://climate.copernicus.eu/sea-ice-cover-march-2026",
+      "https://www.aljazeera.com/news/2026/11/19/denmark-parliament-approves-security-deal-with-greenland-and-us"
+     ]
+    },
+    {
+     "no": 18,
+     "text": "“Near-parity in education and health has not translated into economic and political parity for Indian women.” Examine this statement.",
+     "marks": 15,
+     "words": 250,
+     "topic": "GS1: Women, Population, Poverty & Urbanization · Role of women",
+     "confidence": "high",
+     "answer_outline": "**Intro:** The Global Gender Gap Index 2026 puts India at 131 of 145. It scores 96.6% on education and 95.6% on health, but only 41.2% on economic participation and 24.5% on political empowerment.\n\n**Body: the economic gap**\n- Female LFPR was 40% in 2025 against 79.1% for men (PLFS, usual status). Much of the recent rise is self-employment and unpaid family work.\n- **Causes:** the burden of unpaid care, norms of safety and mobility, marriage and child-bearing pushing women out of jobs, too few suitable jobs near home, occupational segregation, wage gaps, and an 'income effect' as household incomes rise.\n\n**Body: the political gap**\n- About 74 women MPs (about 14%) in the 2024 Lok Sabha, and few women ministers.\n- Parties hesitate to nominate women. Reservation in panchayats sometimes yields 'sarpanch-pati' proxy rule.\n- The 2023 reservation law is tied to delimitation after Census 2027, and the 131st Amendment Bill, which would have brought it forward, was defeated in April 2026.\n\n**Body: why education and health gains have not carried over**\n- Norms change more slowly than access does. Education is used for the marriage market rather than for careers. The structure of jobs does not suit women.\n\n**Measures:** childcare and creches, safe transport, flexible and remote work, skills linked to local jobs, SHGs moving into enterprise, gender budgeting, time-use surveys, and timely implementation of the quota.\n\n**Conclusion:** Capability is no longer the main constraint. Opportunity, norms and political will are. Turning near-parity into real parity is India's biggest untapped source of growth.",
+     "why": "Women's questions appeared in 6 of 8 years, but none in 2026. The WEF Global Gender Gap Index 2026 ranked India 131/145 (economic participation 41.2%, political empowerment 24.5%). PLFS 2025 put female LFPR at 40%, and women's reservation stalled after the 131st Amendment Bill was defeated.",
+     "related_pyq": [
+      "2024 Q8: Gender equality, equity and empowerment; gender in programme design",
+      "2021 Q10: Gig economy and women's empowerment",
+      "2019 Q19: Continued challenges for women against time and space"
+     ],
+     "sources": [
+      "https://www.drishtiias.com/daily-updates/daily-news-analysis/global-gender-gap-index-2026",
+      "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246009",
+      "https://www.livelaw.in/amp/top-stories/lok-sabha-rejects-constitution-131st-bill-2026-on-delimitation-530736"
+     ]
+    },
+    {
+     "no": 19,
+     "text": "Regional differences in demographic transition are creating a North–South divide in India. Examine its social, economic and political consequences.",
+     "marks": 15,
+     "words": 250,
+     "topic": "GS1: Women, Population, Poverty & Urbanization · Population",
+     "confidence": "high",
+     "answer_outline": "**Intro:** India's TFR is 1.9, but it ranges from about 2.9 in Bihar (SRS 2024) to about 1.2 in Delhi (SRS 2023). Most southern states fell below replacement level decades ago.\n\n**Body: causes**\n- Differences in female literacy, health systems, urbanisation, social reform movements and governance.\n\n**Body: social consequences**\n- An ageing South (the elderly-care burden) next to a young North with a large youth population.\n- Large migration of workers from north to south, with cultural and linguistic friction.\n\n**Body: economic consequences**\n- The demographic dividend comes at different times: it is ending in the South and only now opening in the North.\n- Labour shortages in the South. Disputes over fiscal transfers, because population weighs heavily in the Finance Commission formula.\n\n**Body: political consequences**\n- The allocation of seats has been frozen on the 1971 census until the first census after 2026, so Census 2027 triggers delimitation.\n- Southern states fear losing seat share. The 131st Amendment Bill (an 850-seat Lok Sabha) was defeated 298–230 in April 2026.\n- Women's reservation is tied to the same delimitation.\n\n**Way forward:** enlarge the House rather than reallocate seats, weight seats or use a formula that protects states that controlled population, a federal compromise, policy for migrant workers, and investment in health and education in the North.\n- *Map:* TFR by state.\n\n**Conclusion:** Demography is becoming geopolitics within India. A fair federal bargain must reward the states that succeeded without silencing the states that are growing.",
+     "why": "Population was asked in 2024 (demographic winter) and 2026 (demographic transition). Census 2027 and the delimitation debate (the 131st Amendment Bill was defeated in April 2026) are among the top three themes of the cycle. This question links society to political geography.",
+     "related_pyq": [
+      "2026 Q19: Challenges of demographic transition",
+      "2024 Q7: Demographic winter",
+      "2024 Q17: Regional disparity in India"
+     ],
+     "sources": [
+      "https://visionias.in/current-affairs/news-today/2026-05-22/society/sample-registration-system-srs-statistical-report-2024-released",
+      "https://visionias.in/current-affairs/news-today/2025-09-05/society/sample-registration-system-srs-statistical-report-2023-released",
+      "https://www.livelaw.in/amp/top-stories/lok-sabha-rejects-constitution-131st-bill-2026-on-delimitation-530736",
+      "https://www.drishtiias.com/daily-updates/daily-news-analysis/defeat-of-the-constitution-131st-amendment-bill-2026/print_manually"
+     ]
+    },
+    {
+     "no": 20,
+     "text": "Globalization has made international labour migration a lifeline for many Indian households but has also made them vulnerable. Discuss with reference to migration to the Gulf.",
+     "marks": 15,
+     "words": 250,
+     "topic": "GS1: Globalization & Society · Migration and remittances",
+     "confidence": "medium",
+     "answer_outline": "**Intro:** India is the world's top remittance recipient, about US$150 billion in 2025 by World Bank estimates. The Gulf corridor, built on the 1970s oil boom, transformed regions such as Kerala.\n\n**Body: a lifeline**\n- Higher household incomes, housing, education and health spending. Remittances smooth consumption when local crops fail.\n- Social mobility for communities shut out at home (Kerala Migration Survey evidence).\n- Women heading 'Gulf households' gain more say. Ideas and skills come back with returning migrants.\n\n**Body: vulnerability**\n- The *kafala* system, wage theft, confiscated passports, and poor housing and heat stress for workers.\n- Dependence on oil-price cycles and geopolitics. The 2026 Iran war killed Indian seafarers and disrupted flights and jobs.\n- Mass returns (COVID, the Vande Bharat Mission in 2020) with little help to reintegrate.\n- **Social costs:** children and elderly left behind, mental-health strain, dowry inflation, and debt to recruiting agents.\n\n**Body: policy**\n- eMigrate, the Pravasi Bharatiya Bima Yojana, the MADAD portal, Indian Community Welfare Funds, pre-departure orientation.\n- Mobility agreements with Europe and Japan to diversify destinations. A new emigration law.\n\n**Conclusion:** Migration is globalisation from below. Protecting migrants' rights and diversifying where they go would let households gain from it without the same exposure.",
+     "why": "There has been a globalisation question in Q18–20 every year. Women's migration was asked in 2024, but international labour migration and remittances are untested. India remained the top remittance recipient in 2025, and the 2026 Gulf war exposed migrants' vulnerability.",
+     "related_pyq": [
+      "2024 Q19: Globalization and urban migration of young women",
+      "2019 Q20: Losing local identity for the global identity",
+      "2024 Q5: Large cities and migrants in developing countries"
+     ],
+     "sources": [
+      "https://sambadenglish.com/economy/india-receives-record-1507-billion-in-remittances-in-2025-12787069",
+      "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis"
+     ]
+    }
+   ]
+  }
+ ],
+ "notes": "**How these two sets were built.** Both sets follow the analysis of all 160 GS Paper I questions from 2019–2026 (see *Mains GS I: Patterns & Trends*).\n\n- **Layout:** every real paper since 2019 puts history and culture in Q1–3 and Q11–13, geography in Q4–7 and Q14–17, and society in Q8–10 and Q18–20. Both sets copy this exactly: 20 questions, 10 × 10 marks (150 words) plus 10 × 15 marks (250 words), 250 marks.\n- **Voice:** the 2025–26 style. Directive verbs (Elucidate, Examine, Comment, Critically examine) rather than bare 'What is…?' questions, a few quotation-led stems, 'with examples', and Q1 on ancient India.\n- **Choice of themes:** each question combines (1) a recurring cluster (resources and industry location, globalisation, urbanisation, caste, women, the Gandhian era and reformers, temple and dynastic art), (2) a 'due' gap (world history, painting, performing arts, Indo-Islamic architecture, earthquakes, women's organisations, decolonisation and colonial boundaries), and (3) a verified news hook from the Nov 2025–Nov 2026 digests. Items tagged [unverified], [Wiki-only] or [conflict] were not used.\n- **Complementarity:** Set A and Set B contain 40 different question ideas. High-probability areas are split across them. Climatology: El Niño in A, monsoon variability and heatwaves in B. Hazards: earthquakes and cyclones in A, GLOFs in B. Resources: chokepoints, semiconductors and deep-sea minerals in A; critical minerals, nuclear siting and ports in B. Society: caste census, urbanisation and ageing in A; women's parity, the North–South demographic divide and inequality in B. History: Sarnath, Indo-Islamic architecture, Partition refugees and decolonisation in A; the Sangam age, Mughal painting, land reforms and colonial boundaries in B.\n\n**Confidence** is how likely the *theme* is to appear in 2027, not this exact wording. *High* means a recurring cluster plus a strong 2026 hook. *Medium* means pattern support or a strong hook, but not both. *Low* means a plausible gap-filler.\n\n**How to use them.** Write each set as a timed 3-hour mock (about 7 minutes per 10-marker and 11 per 15-marker). Then compare your answer with the outline. Check that you answered the directive (Comment and Examine need a verdict), used Indian examples, and drew a map or diagram where the outline suggests one. Revise the related past questions listed with each question. They show how UPSC re-angles the same cluster."
+}

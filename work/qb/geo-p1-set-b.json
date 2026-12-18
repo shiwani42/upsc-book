@@ -1,0 +1,357 @@
+{
+ "exam": "mains",
+ "paper": "GeoP1",
+ "set": "B",
+ "order": 61,
+ "title": "Mains 2027 · Geography Optional Paper I · Set B",
+ "description": "Predicted Geography Optional Paper I (Principles of Geography), Set B: a second full paper covering ideas not in Set A, with outlines, models, diagrams and rationale.",
+ "code": "PREDICTED SET B · CSE (M) 2027",
+ "paper_title": "Geography (Paper I)",
+ "subtitle": "Civil Services (Main) Examination, 2027 · Predicted",
+ "time": "Three Hours",
+ "max_marks": 250,
+ "instructions": [
+  "There are **EIGHT** questions divided in **TWO SECTIONS** and printed both in **HINDI** and in **ENGLISH**.",
+  "Candidate has to attempt **FIVE** questions in all.",
+  "Question Nos. **1** and **5** are compulsory and out of the remaining, **THREE** are to be attempted choosing at least **ONE** question from each Section.",
+  "The number of marks carried by a question/part is indicated against it.",
+  "Answers must be written in the medium authorized in the Admission Certificate which must be stated clearly on the cover of this Question-cum-Answer (QCA) Booklet in the space provided. No marks will be given for answers written in a medium other than the authorized one.",
+  "Word limit in questions, wherever specified, should be adhered to.",
+  "Illustrate your answers with suitable sketches/maps and diagrams, wherever considered necessary. These shall be drawn in the space provided for answering the question itself.",
+  "Attempts of questions shall be counted in sequential order. Unless struck off, attempt of a question shall be counted even if attempted partly. Any page or portion of the page left blank in the Question-cum-Answer Booklet must be clearly struck off."
+ ],
+ "notes": "**How these two sets were built.** Both sets come from a tagged analysis of all 224 sub-parts of Paper I from 2019–2026 (see the *Geography Optional: Patterns & Trends* page).\n\n- **Format copied exactly.** There are 8 questions in two sections. Q1 and Q5 are compulsory and each has five 10-mark parts of about 150 words. Every other question is 20 + 15 + 15. The paper prints 400 marks and you answer 250. The cover instructions are verbatim from the 2025–26 papers.\n- **Section A is physical; Section B is human.** In each set, Section A spreads its 200 marks across Geomorphology, Climatology, Oceanography, Biogeography and Environmental Geography, the way the real paper does (Climatology and Geomorphology about 45–50 marks each).\n- **Weighted by the patterns.** About half the parts come from the \"due\" list: syllabus items not asked in 2019–26 or missing for 3+ years.\n  - Weber (absent since 2021)\n  - boundaries (asked every year 2019–23, absent since)\n  - Atlantic floor (Pacific and Indian already asked)\n  - salinity and ocean temperature\n  - jet streams and ENSO\n  - Trewartha\n  - Marx on population\n  - determinism, humanistic, feminist and post-modern approaches\n  - ocean deposits, tides, biomes\n  - functional classification of towns, satellite towns, sphere of influence\n  - famine, Boudeville, multi-level planning\n\n  The rest follow the 2–7-year repeat cycle: DTM, Davis vs Penck, Heartland, Myrdal and Hirschman, Rostow, coral reefs, air masses and the heat budget, and tropical vs temperate cyclones.\n- **Theory in every question.** Every 2026 question had a model or thinker. So almost every sub-part here names one: Weber, Hartshorne, Burgess/Hoyt/Harris–Ullman, Zelinsky, Reilly, Sen, Howard, Jenny, MacArthur–Wilson, Myers, King and others. Population and settlement *measurement* (Lorenz curve, LQ, population potential, Reilly's breaking point, Harris and Nelson) follows the 2026 shift to quantitative techniques.\n- **Complementary, not overlapping.** Set A and Set B share no idea. A takes ENSO, salinity, the Atlantic floor, Davis–Penck, arid landforms, soil classification, hazard paradigms, Köppen–Trewartha, coral reefs and Wallace's Line. B takes ophiolites, heat domes, ocean deposits, island biogeography, the Himalayan orogen, Earth's Energy Imbalance, ocean temperature, tropical cyclones, paraglacial fans, Jenny, hotspots, tides and biomes. Section B is split the same way.\n- **Current affairs as hooks, not as content.** Paper I takes only 11–35% of its marks from news, so news appears only as an illustration: Tibet M7.0 normal-fault quake, El Niño 2026, cyclones Senyar and Arnab, the Dharali debris flow, WMO's Energy Imbalance indicator, Census 2027, SRS 2024, the Hormuz closure, the Greenland deal and CBAM. They come from the team's verified digests; items marked unverified, Wiki-only or conflict were not used.\n- **Confidence** is the chance that the *idea* is examined in 2027, not these exact words.\n\n**How to use them.** Sit each set as a 3-hour mock: Q1, Q5 and any three others, with at least one from each section. Draw at least one diagram per answer. Then compare with the outline: did you name the model, draw the diagram and give one world and one Indian example? Afterwards, write the questions you skipped as 20-minute practice answers.\n",
+ "sections": [
+  {
+   "name": "SECTION A",
+   "questions": [
+    {
+     "no": 1,
+     "text": "Answer the following in about 150 words each : 10×5=50",
+     "marks": 50,
+     "subparts": [
+      {
+       "label": "(a)",
+       "text": "What is an ophiolite? Explain its significance as evidence of plate convergence with reference to the Naga Hills.",
+       "marks": 10,
+       "words": 150
+      },
+      {
+       "label": "(b)",
+       "text": "What is a 'heat dome'? Explain the role of a blocking anticyclone in producing prolonged heatwaves.",
+       "marks": 10,
+       "words": 150
+      },
+      {
+       "label": "(c)",
+       "text": "Classify ocean deposits on the basis of their origin and distribution.",
+       "marks": 10,
+       "words": 150
+      },
+      {
+       "label": "(d)",
+       "text": "Explain the equilibrium theory of island biogeography proposed by MacArthur and Wilson.",
+       "marks": 10,
+       "words": 150
+      },
+      {
+       "label": "(e)",
+       "text": "Discuss the role of environmental education and environmental legislation in environmental management.",
+       "marks": 10,
+       "words": 150
+      }
+     ],
+     "topic": "GeoP1 · Geomorphology, Climatology, Oceanography, Biogeography, Environmental Geography",
+     "confidence": "high",
+     "answer_outline": "**(a) Ophiolite**\n- A slice of oceanic lithosphere (pelagic sediments → pillow basalts → sheeted dykes → gabbro → ultramafic peridotite) thrust onto continental crust (obduction). Draw the column.\n- Significance: it marks suture zones, i.e. vanished oceans. Indian examples: Naga Hills–Manipur (the Indo-Burman collision of the Indian and Burma plates), the Indus–Tsangpo suture in Ladakh, the Andaman ophiolite. Economic value: chromite, nickel, magnesite. Geo-heritage value (Tentative List 2025).\n\n**(b) Heat dome**\n- A persistent upper-level ridge or blocking anticyclone. Subsidence causes adiabatic warming, clear skies and strong insolation; the dry soil feeds back (sensible heat). Omega blocks in the jet stream hold the pattern in place.\n- Examples: the 2026 South Asian pre-monsoon heatwave (Banda 47.4 °C, Apr 2026); Western Europe's record June–July 2026; Pacific NW 2021. India's IMD heatwave criteria; Heat Action Plans (Ahmedabad model). Draw the ridge with subsidence arrows.\n\n**(c) Ocean deposits**\n- Terrigenous (from land): gravel, sand, mud, volcanic material; on shelves and slopes.\n- Pelagic: oozes, either calcareous (globigerina, pteropod; above the CCD) or siliceous (radiolarian, diatom), and red clay in the deep abyss.\n- Others: authigenic (manganese nodules), cosmogenic. Murray & Renard's classification. Distribution map: Central Indian Ocean Basin nodules (India's ISA contract area).\n\n**(d) Island biogeography**\n- MacArthur & Wilson (1967): species number is set by the balance of immigration (falls with distance from the mainland) and extinction (falls with island size). Draw the two crossing curves for near/far and large/small islands.\n- The species–area relation S = cA^z. Applications: the SLOSS debate and protected-area design; habitat fragmentation as 'islands'. Indian examples: A&N endemism (Narcondam hornbill, Nicobar megapode); sky islands of the Western Ghats.\n\n**(e) Education and legislation**\n- Education: awareness, behaviour change, the Tbilisi Declaration (1977), the Supreme Court's M. C. Mehta order for compulsory environmental education, Mission LiFE.\n- Legislation: Stockholm 1972 → India's Wildlife (Protection) Act 1972, Water Act 1974, Air Act 1981, Environment (Protection) Act 1986, Biological Diversity Act 2002, NGT Act 2010, Forest (Conservation) Amendment 2023.\n- Interaction: laws need informed citizens. Gaps: enforcement and dilution. Conclude with Sustainable Development Goals.",
+     "why": "One 10-marker from each physical unit, as in every Q1 from 2019 to 2026.\n- **(a)** The Naga Hill ophiolite was added to the Tentative List in Sept 2025. Plate-tectonics evidence is asked almost every year (2021, 2023, 2024).\n- **(b)** South Asia's record pre-monsoon heatwave of 2026 was linked to a persistent anticyclone. Anticyclones were asked in 2023 Q2b.\n- **(c)** Ocean deposits are a syllabus item not asked in 2019–26.\n- **(d)** Island biogeography is a model-based Biogeography item. The island-ecology debates (Great Nicobar) make it topical.\n- **(e)** 'Environmental education and legislation' is a syllabus line never asked.",
+     "related_pyq": [
+      "2023 Q2(a): palaeomagnetism and sea floor spreading",
+      "2023 Q2(b): anticyclones",
+      "2023 Q4(c): temperature inversion",
+      "2021 Q1(d): gene pool centres",
+      "2023 Q1(d): deep vs shallow ecology"
+     ],
+     "sources": [
+      "https://www.newsonair.gov.in/indias-unesco-tentative-list-grows-to-69-with-seven-new-natural-sites",
+      "https://www.aljazeera.com/news/2026/5/8/a-calamity-why-is-a-record-heatwave-sweeping-south-asia"
+     ]
+    },
+    {
+     "no": 2,
+     "text": "",
+     "marks": 50,
+     "subparts": [
+      {
+       "label": "(a)",
+       "text": "Explain the evolution of the Himalaya–Tibet orogen in the light of plate tectonics. Why are the syntaxial bends and the 'seismic gap' of the Himalaya significant for hazards in the region?",
+       "marks": 20
+      },
+      {
+       "label": "(b)",
+       "text": "Explain the heat budget of the Earth. What is meant by Earth's Energy Imbalance, and why is it rising?",
+       "marks": 15
+      },
+      {
+       "label": "(c)",
+       "text": "Discuss the horizontal and vertical distribution of temperature in the oceans. How are marine heatwaves altering the thermal structure of the oceans?",
+       "marks": 15
+      }
+     ],
+     "topic": "GeoP1 · Geomorphology, Climatology, Oceanography",
+     "confidence": "high",
+     "answer_outline": "**(a) Himalaya–Tibet (20)**\n- Stages: Neo-Tethys closure; India–Eurasia collision ~50 Ma; crustal thickening; the thrust sequence (ITSZ → MCT → MBT → MFT), younging southward; Tibetan Plateau uplift and E–W extension.\n- Syntaxes: the Nanga Parbat (west) and Namcha Barwa (east) bends, with rapid uplift, deep gorges (Indus, Siang Great Bend) and antecedent drainage. Exhumation is very fast, so slopes are unstable.\n- Seismic gap: the central Himalaya has had no great (M8+) quake since 1505/1803, so a large slip deficit has built up. Contrast 1897 Shillong, 1934 Bihar–Nepal, 1950 Assam–Tibet and 2015 Gorkha.\n- Hazards: earthquakes, landslides, GLOFs. Building dams in active zones (Medog, Paizhen fault). The BIS 2025 Zone VI proposal was withdrawn in Mar 2026. Draw a cross-section and a map of the syntaxes.\n\n**(b) Heat budget (15)**\n- Incoming 100 units: about 30 reflected (albedo); the rest absorbed by atmosphere and surface, then re-radiated as longwave, sensible and latent heat. Global balance; latitudinal imbalance (surplus 40°N–40°S) drives circulation. Draw the energy-flow diagram.\n- EEI = absorbed solar − outgoing longwave ≈ +1 W/m² and rising, because of greenhouse gases and lower aerosol and cloud albedo. More than 90% of the excess heat goes into the ocean. WMO 2025: record EEI and ocean heat content.\n\n**(c) Ocean temperature (15)**\n- Horizontal: falls from the equator to the poles; isotherms bend with currents (warm Gulf Stream, cold Canaries current); land–sea and upwelling effects; the N. Hemisphere is warmer.\n- Vertical: three layers, the mixed layer, the thermocline and the deep cold layer (~2–4 °C). Draw profiles for low and high latitudes.\n- Marine heatwaves: longer, stronger and deeper. They raise stratification, weaken nutrient upwelling, bleach corals, and drive rapid cyclone intensification (Bay of Bengal, 2025–26). Bay of Biscay and Mediterranean heatwaves, July 2026.",
+     "why": "- **(a)** Plate tectonics and mountain building are the most frequent big Geomorphology items (2019, 2020, 2021, 2023, 2024; 2025 'Himalaya is still rising'). The Medog mega-dam (begun Jul 2025) at the Great Bend around Namcha Barwa, the active Paizhen fault reported in 2026, and the BIS Zone-VI controversy make the Himalayan syntaxes and seismic gap topical.\n- **(b)** Heat-budget questions came in 2022 Q4b and 2025 Q4b. WMO added **Earth's Energy Imbalance** as a headline indicator in its State of the Climate 2025 report (Mar 2026), with ocean heat content at a record for the 9th year.\n- **(c)** Ocean temperature distribution has never been asked in 2019–26: a 'due' item.",
+     "related_pyq": [
+      "2025 Q3(c): the Himalaya is still rising",
+      "2024 Q2(a): recent views on mountain building",
+      "2022 Q4(b): energy from sun and short-term temperature variation",
+      "2025 Q4(b): distribution and balance of energy",
+      "2021 Q1(c): hazards of SST rise"
+     ],
+     "sources": [
+      "https://sandrp.in/2026/11/13/the-riskiest-place-to-dam-a-river-medog-sump-and-the-untamed-yarlung-tsangpo-gorge/",
+      "https://wmo.int/news/media-centre/earths-climate-swings-increasingly-out-of-balance"
+     ]
+    },
+    {
+     "no": 3,
+     "text": "",
+     "marks": 50,
+     "subparts": [
+      {
+       "label": "(a)",
+       "text": "Describe the conditions of origin, structure and associated weather of tropical cyclones. Why do tropical cyclones rarely form within about 5° of the equator? Explain with reference to recent cyclones in the Bay of Bengal and the Strait of Malacca.",
+       "marks": 20
+      },
+      {
+       "label": "(b)",
+       "text": "What is a paraglacial landscape? Explain the hazards associated with debris cones and alluvial fans in the Higher Himalaya.",
+       "marks": 15
+      },
+      {
+       "label": "(c)",
+       "text": "Explain the role of the five soil-forming factors identified by H. Jenny in soil genesis.",
+       "marks": 15
+      }
+     ],
+     "topic": "GeoP1 · Climatology, Geomorphology, Biogeography",
+     "confidence": "high",
+     "answer_outline": "**(a) Tropical cyclones (20)**\n- Conditions: SST >26.5 °C to ~50 m depth; Coriolis force (>5° latitude); low vertical wind shear; a pre-existing disturbance; mid-level humidity; upper divergence.\n- Structure: eye, eyewall, spiral rain bands, outflow. Draw a cross-section. Weather: storm surge, extreme rain, wind.\n- Near-equator: the Coriolis force is ~0, so there is no rotation. Rare exceptions: Vamei (2001, ~1.4°N) and Senyar (Nov 2025, Strait of Malacca).\n- Bay of Bengal 2025–26: Arnab's rapid intensification (+74 km/h in 24 h) and Fujiwhara interaction; Montha, Murasu and Akvan on the same AP–Odisha coast. Funnel-shaped bay, warm SST, weak shear after the monsoon. Bimodal season (pre- and post-monsoon). Odisha's preparedness model.\n\n**(b) Paraglacial hazards (15)**\n- Paraglacial (Church & Ryder, 1972): landscapes conditioned by recent deglaciation, with abundant unstable sediment (moraines, debris) reworked by mass movement and floods.\n- Fans and debris cones form where tributaries meet the trunk valley. They are flat land, so they attract settlement and roads, but are prone to debris flows, cloudburst floods and GLOFs.\n- Dharali (Uttarkashi), 5 Aug 2025: a Kheer Ganga debris flow buried a settlement built on a fan. Also Kedarnath 2013, Chamoli 2021. Management: fan-hazard mapping, setback lines, early warning, carrying-capacity norms.\n\n**(c) Jenny's factors (15)**\n- S = f(cl, o, r, p, t): climate, organisms, relief (topography), parent material, time (Jenny 1941). Active factors: climate and organisms; passive: relief, parent material, time.\n- Examples: laterite (tropical leaching), podzol (coniferous, cold-humid), chernozem (grassland), black soil on Deccan basalt, catena on slopes. Time: immature Entisols vs mature Oxisols. Humans as a sixth factor (anthrosols).",
+     "why": "- **(a)** Cyclones are asked almost every year in Paper I, but mostly temperate ones (2024 Q1b, 2026 Q4b). Tropical cyclones are due as a full 20-marker. The 2025–26 season was unusual: Senyar became only the second recorded cyclone in the Strait of Malacca; Arnab intensified rapidly and showed a Fujiwhara-type interaction; three landfalls hit the AP–Odisha coast within four weeks.\n- **(b)** Applied geomorphology and hazards are a recurring item (2022 Q2b, 2026 Q2a). The Dharali debris flow (Aug 2025) was triggered on a fan in the Bhagirathi valley.\n- **(c)** Soil genesis (Jenny's clorpt) complements Set A's soil classification and catena.",
+     "related_pyq": [
+      "2026 Q4(b): axis of dilation and temperate cyclones",
+      "2024 Q1(b): temperate cyclone and axis of dilation",
+      "2021 Q1(c): SST rise hazards",
+      "2026 Q2(a): environmental geomorphology",
+      "2023 Q1(c): soil enrichment"
+     ],
+     "sources": [
+      "https://www.downtoearth.org.in/climate-change/indonesia-hit-by-rare-november-cyclone-as-senyar-forms-unexpectedly",
+      "https://science.nasa.gov/earth/earth-observatory/arnab-strikes-india/",
+      "https://en.wikipedia.org/wiki/2025_Uttarakhand_flash_flood"
+     ]
+    },
+    {
+     "no": 4,
+     "text": "",
+     "marks": 50,
+     "subparts": [
+      {
+       "label": "(a)",
+       "text": "Explain the concept of biodiversity hotspots. Critically examine the hotspot approach to conservation with reference to the hotspots in India.",
+       "marks": 20
+      },
+      {
+       "label": "(b)",
+       "text": "Critically examine the theories that explain the origin of tides.",
+       "marks": 15
+      },
+      {
+       "label": "(c)",
+       "text": "With the help of a climate–biome diagram, explain the distribution of the major terrestrial biomes of the world.",
+       "marks": 15
+      }
+     ],
+     "topic": "GeoP1 · Environmental Geography, Oceanography, Biogeography",
+     "confidence": "medium",
+     "answer_outline": "**(a) Hotspots (20)**\n- Myers (1988, 2000): at least 1,500 endemic vascular plants and at least 70% of original habitat lost. 36 hotspots globally, covering ~2.4% of land but half of plant endemism.\n- India: Himalaya, Indo-Burma, Western Ghats–Sri Lanka, Sundaland (Nicobar). Endemics: lion-tailed macaque, Nilgiri tahr, Namdapha flying squirrel, Nicobar megapode. Draw a map.\n- Merits: priority-setting and funding (CEPF). Critique: plant-centric; ignores ecosystem services, poor people and non-hotspot regions such as grasslands and deserts (cf. Project Cheetah and the Great Indian Bustard); species-richness bias. Alternatives: the Global 200 ecoregions, key biodiversity areas, OECMs.\n- Indian policy: the Western Ghats ESA (7th draft, Jul 2026); the Great Nicobar project's ecological trade-offs; community conservation (sacred groves).\n\n**(b) Tides (15)**\n- Newton's equilibrium theory: two bulges from lunar and solar gravitation and centrifugal force; spring and neap tides. It fails for real tidal ranges and timings.\n- Whewell's progressive wave theory: tides as waves moving from the Southern Ocean. Harris's stationary wave theory: oscillation of basins about amphidromic points. Modern dynamic theory (Laplace).\n- Examples: the Bay of Fundy; the Gulf of Khambhat (high range, tidal energy potential); the Hooghly tidal bore. Draw a diagram of the bulges and amphidromic system.\n\n**(c) Biomes (15)**\n- Whittaker's diagram: mean annual temperature vs precipitation. Tropical rainforest, savanna, desert, temperate grassland, temperate deciduous forest, taiga, tundra.\n- For each: climate, vegetation adaptations, soils, fauna, human use. Draw a world map.\n- Altitudinal analogue (Himalayan zonation). Biome shifts under warming (tundra shrubification).",
+     "why": "- **(a)** 'Biodiversity and sustainable development' is a core Environmental Geography line. Questions came in 2019 Q2a (genetic diversity), 2024 Q3c (PAVE) and 2024 Q4c (latitudinal gradient), but hotspots never. The Great Nicobar debate (Sundaland hotspot), the Western Ghats ESA's 7th draft (Jul 2026) and Indo-Burma connectivity make it topical.\n- **(b)** Tides came only as a comparison (2025 Q1e). The tidal theories (equilibrium, progressive wave, stationary wave) are model-based and untested.\n- **(c)** Biomes (Whittaker) are the standard biogeography diagram question. 2026 Q4a asked about climate effects on plants and animals; the biome synthesis is the logical next question.",
+     "related_pyq": [
+      "2024 Q4(c): latitudinal gradient in species richness",
+      "2019 Q2(a): genetic diversity and protected areas",
+      "2025 Q1(e): wave, current and tide",
+      "2026 Q4(a): temperature, precipitation and plant growth",
+      "2022 Q3(a): plants and animals adjusting to habitat"
+     ],
+     "sources": [
+      "https://en.wikipedia.org/wiki/Great_Nicobar_Island_Development_Project"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SECTION B",
+   "questions": [
+    {
+     "no": 5,
+     "text": "Answer the following in about 150 words each : 10×5=50",
+     "marks": 50,
+     "subparts": [
+      {
+       "label": "(a)",
+       "text": "Explain the main features of the feminist approach in geography.",
+       "marks": 10,
+       "words": 150
+      },
+      {
+       "label": "(b)",
+       "text": "Explain the concepts of 'threshold population' and 'range of a good' in central place theory.",
+       "marks": 10,
+       "words": 150
+      },
+      {
+       "label": "(c)",
+       "text": "What is counter-urbanisation? Discuss its causes with examples.",
+       "marks": 10,
+       "words": 150
+      },
+      {
+       "label": "(d)",
+       "text": "Explain the concept of the 'resource curse'. Illustrate with suitable examples.",
+       "marks": 10,
+       "words": 150
+      },
+      {
+       "label": "(e)",
+       "text": "Explain the concept of the city-region and its significance in regional planning.",
+       "marks": 10,
+       "words": 150
+      }
+     ],
+     "topic": "GeoP1 · Perspectives, Models (central place), Settlement, Economic Geography, Regional Planning",
+     "confidence": "high",
+     "answer_outline": "**(a) Feminist geography**\n- Origins in the 1970s–80s (Women and Geography Study Group; Gillian Rose, Doreen Massey, Janice Monk, Susan Hanson).\n- Ideas: gender as a social construct that shapes space; public/private divide; women's mobility and safety; care work; intersectionality; situated knowledge.\n- Indian examples: women's access to urban transport, water collection, female LFPR. Critique and contribution.\n\n**(b) Threshold and range**\n- Threshold: the minimum population or purchasing power needed to support a function. Range: the maximum distance people will travel for a good (outer range); lower range = threshold distance.\n- Low-order goods have small thresholds and ranges (groceries); high-order goods large ones (specialist hospitals). Together they produce a hierarchy and hexagonal market areas (K=3). Draw concentric circles of threshold and range.\n- Indian example: the periodic market (haat) system fills a low-threshold gap.\n\n**(c) Counter-urbanisation**\n- Berry (1976): population moves down the urban hierarchy, from metros to small towns and rural areas. It is net deconcentration, unlike suburbanisation.\n- Causes: transport and telecommunication, remote work (post-COVID), quality of life, retirement migration, high metro costs, decentralised industry.\n- Examples: the US 1970s, the UK, and post-COVID 'work from hills' (Dehradun, Goa). Contrast with differential urbanisation theory.\n\n**(d) Resource curse**\n- Auty (1993): resource-rich countries often grow slower. Mechanisms: Dutch disease (currency appreciation hurts manufacturing), volatility, rent-seeking and conflict, weak institutions.\n- Examples: Nigeria and Venezuela vs Norway and Botswana. Indian intra-national case: mineral-rich Jharkhand and Odisha districts with poverty and Left-Wing Extremism; District Mineral Foundations as a remedy.\n\n**(e) City-region**\n- A core city plus its functionally linked hinterland (commuting, markets); Dickinson's concept; Friedmann. Used in metropolitan planning (NCR, MMRDA) and in the global city-regions debate (Scott).\n- Significance: integrates transport, housing and water across municipal borders; agglomeration economies.\n- India: Budget 2026-27 City Economic Regions (₹5,000 crore per CER over 5 years, chosen by challenge mode). Issues: fragmented governance and weak MPCs under the 74th Amendment.",
+     "why": "Five thinker- or concept-based 10-markers, none asked in 2019–26:\n- **(a)** Feminist geography is the one major approach not yet asked; behavioural, welfare, radical and quantitative have all come.\n- **(b)** Central place came in 2021 (relevance), 2023 (Lösch) and 2024 (complementary regions). Threshold and range are the basic building blocks and suit a 10-marker.\n- **(c)** Counter-urbanisation is in the 'urban' cluster (fringe 2023, CBD decline 2024).\n- **(d)** The resource curse (Auty) fits 'world resources' (critical minerals 2025, oil 2025).\n- **(e)** City-regions are topical after Budget 2026-27 announced City Economic Regions selected by challenge mode.",
+     "related_pyq": [
+      "2024 Q8(a): complementary region (Christaller)",
+      "2021 Q5(e): relevance of Christaller",
+      "2024 Q5(c): decline of CBDs",
+      "2025 Q7(a): oil and energy security",
+      "2024 Q5(d): gender-sensitive regional development"
+     ],
+     "sources": [
+      "https://www.drishtiias.com/daily-updates/daily-news-analysis/union-budget-2026-27"
+     ]
+    },
+    {
+     "no": 6,
+     "text": "",
+     "marks": 50,
+     "subparts": [
+      {
+       "label": "(a)",
+       "text": "Explain the demographic transition model. Critically examine its applicability to the developing world. Are some Indian states entering a 'second demographic transition'?",
+       "marks": 20
+      },
+      {
+       "label": "(b)",
+       "text": "Explain the concept of the sphere of urban influence. Discuss the methods of its delimitation, including Reilly's law of retail gravitation.",
+       "marks": 15
+      },
+      {
+       "label": "(c)",
+       "text": "Discuss the impact of post-modernism on the philosophy and methodology of geography.",
+       "marks": 15
+      }
+     ],
+     "topic": "GeoP1 · Models, Theories & Laws; Population & Settlement Geography; Perspectives",
+     "confidence": "high",
+     "answer_outline": "**(a) DTM and second DT (20)**\n- Thompson (1929) and Notestein (1945). Stages: high stationary → early expanding → late expanding → low stationary → (declining). Draw the birth/death-rate curve with population.\n- Applicability to the developing world: mortality fell through imported medicine, not development; fertility fell faster in East Asia; 'stalled' transitions in Sub-Saharan Africa; ignores migration and culture. Caldwell's wealth-flows theory.\n- India: state divergence. Bihar TFR 2.9 vs Delhi 1.2 (SRS); national TFR 1.9 (SRS 2024).\n- Second demographic transition (Lesthaeghe & van de Kaa): sub-replacement fertility driven by values (individual autonomy, later marriage, cohabitation, childlessness). Early signs in Kerala, Tamil Nadu and urban Maharashtra: urban TFR ~1.5, rising age at marriage, ageing (60+ ~9.7%). UNFPA: an 'agency' crisis, not a numbers one. Conclude: India is mixed, with stage 3 in the north and early stage 5 in the south.\n\n**(b) Sphere of influence (15)**\n- Umland or hinterland: the area served by a town (retail, services, newspapers, bus services, commuting).\n- Methods: empirical (Green's bus-service method, newspaper circulation, hospital catchments, F. H. W. Green); theoretical (Reilly's law: breaking point = d/(1+√(P_b/P_a))); Huff's probability model; Thiessen polygons; GIS network analysis.\n- Worked example. India: Lucknow vs Kanpur shopping trade areas; mandi catchments.\n\n**(c) Post-modernism (15)**\n- 1980s–90s (Dear, Soja's 'Postmodern Geographies', Harvey's 'Condition of Postmodernity' as a critique).\n- Ideas: rejects meta-narratives and grand theory; stresses difference, plurality, local narratives, representation, the cultural turn; landscape as text; the 'LA school'.\n- Methodology: discourse analysis, qualitative and ethnographic methods.\n- Critique: relativism, political paralysis. Its influence on cultural geography is lasting.",
+     "why": "- **(a)** The DTM was asked in 2020 Q8b, 2023 Q7c and 2025 Q8b (Paper II 2020 Q6c and 2026 Q6a): a near-annual model. New data feed it: SRS 2024 (TFR 1.9 for the fifth year), UNFPA SWOP 2025 ('real fertility crisis') and Census 2027.\n- **(b)** Sphere of influence is a syllabus line ('sphere of urban influence'); it was touched only in 2025 Q7b (primate cities). Reilly's law gives the model element.\n- **(c)** Post-modernism is the second 'Perspectives' item never asked (after humanistic and feminist).",
+     "related_pyq": [
+      "2025 Q8(b): demographic transition theory and global variation",
+      "2023 Q7(c): stages of DT and uneven development",
+      "2020 Q8(b): world population transition",
+      "2025 Q7(b): primate cities and spheres of influence",
+      "2022 Q7(b): quantitative revolution"
+     ],
+     "sources": [
+      "https://visionias.in/current-affairs/news-today/2026-05-22/society/sample-registration-system-srs-statistical-report-2024-released",
+      "https://india.unfpa.org/en/publications/state-world-population-2025-real-fertility-crisis"
+     ]
+    },
+    {
+     "no": 7,
+     "text": "",
+     "marks": 50,
+     "subparts": [
+      {
+       "label": "(a)",
+       "text": "Explain W. Zelinsky's hypothesis of mobility transition. Examine its relevance in understanding international labour migration from India to the Gulf region.",
+       "marks": 20
+      },
+      {
+       "label": "(b)",
+       "text": "Analyse the changing location pattern of the world's iron and steel industry. How will decarbonisation pressures reshape it?",
+       "marks": 15
+      },
+      {
+       "label": "(c)",
+       "text": "What is multi-level planning? Discuss its significance in regional development with suitable examples.",
+       "marks": 15
+      }
+     ],
+     "topic": "GeoP1 · Population & Settlement Geography, Economic Geography, Regional Planning",
+     "confidence": "medium",
+     "answer_outline": "**(a) Zelinsky (20)**\n- Zelinsky (1971): mobility changes systematically with modernisation, in parallel with the DTM. Five phases: premodern traditional society (little mobility) → early transitional (rural–urban, frontier, emigration) → late transitional → advanced (urban–urban, circulation) → super-advanced (commuting, communication replacing movement). Draw the phase graph.\n- India–Gulf: a late-transitional pattern of temporary contract labour (Kerala, UP, Bihar), remittance economies (Kerala Migration Survey), circular migration, and the kafala system.\n- Critique: linear and Eurocentric; ignores policy, conflict and forced migration. Shocks: the 2026 Iran war showed how corridors depend on geopolitics. Also mention Lee and new economics of labour migration (Stark).\n\n**(b) Iron and steel (15)**\n- Classic location: coalfields (Ruhr, Pittsburgh, Donbas, Damodar), then ore and coast (Lorraine; tidewater plants such as IJmuiden and Japan), then the shift to Asia (China is more than half of world output; India is the 2nd-largest producer).\n- Drivers: ore quality, coking coal imports, ports, mini-mills (EAF, scrap) that are market-oriented.\n- Decarbonisation: EU CBAM (from 2026), green hydrogen DRI (Sweden's HYBRIT), EAF shift. Plants will move towards cheap renewables and H2 (Australia, Middle East, coastal India). The CCTS sets intensity targets in India. Draw a world map.\n\n**(c) Multi-level planning (15)**\n- A planning hierarchy: national → state → district → block → village. Each level plans its own subjects, with vertical and horizontal integration.\n- India: the Gadgil formula era; Dantwala Committee (block), Hanumantha Rao Committee (district); District Planning Committees under the 73rd and 74th Amendments; Gram Panchayat Development Plans; Aspirational Districts and Blocks.\n- Significance: local needs, participation, efficiency. Problems: weak DPCs, line-department silos, data gaps (GIS and Gati Shakti help).",
+     "why": "- **(a)** Migration appears every year (2022–2026), but always through Lee or Ravenstein. Zelinsky's mobility transition is the untested model that links the DTM to migration. The Gulf corridor was disrupted by the 2026 Iran war; India received record remittances (~US$135 bn, RBI FY25).\n- **(b)** 'World industries: location patterns and problems' was asked only as semiconductors (2024). Iron and steel is a classic case, and is topical because of the EU CBAM (definitive phase from 1 Jan 2026) and steel decarbonisation.\n- **(c)** Multi-level planning is a syllabus line (Regional Planning) not asked in 2019–26.",
+     "related_pyq": [
+      "2024 Q7(b): transnationalism and diaspora",
+      "2026 Q5(c): migrants go only a short distance",
+      "2024 Q8(b): semiconductor manufacturing patterns",
+      "2021 Q7(a): criteria for delimiting formal regions",
+      "2024 Q7(c): criteria for selecting planning regions"
+     ],
+     "sources": [
+      "https://sambadenglish.com/economy/india-receives-record-1507-billion-in-remittances-in-2025-12787069",
+      "https://www.economicdiplomacy.in/post/india-uk-ceta-first-three-months"
+     ]
+    },
+    {
+     "no": 8,
+     "text": "",
+     "marks": 50,
+     "subparts": [
+      {
+       "label": "(a)",
+       "text": "Explain Amartya Sen's entitlement approach to famines. How does it differ from the 'food availability decline' explanation? Illustrate with suitable examples.",
+       "marks": 20
+      },
+      {
+       "label": "(b)",
+       "text": "Explain the concepts of satellite towns and new towns. Discuss the influence of Ebenezer Howard's 'Garden City' idea on town planning.",
+       "marks": 15
+      },
+      {
+       "label": "(c)",
+       "text": "Critically examine Rostow's model of the stages of economic growth in the light of the dependency theory.",
+       "marks": 15
+      }
+     ],
+     "topic": "GeoP1 · Economic Geography; Population & Settlement Geography; Models, Theories & Laws",
+     "confidence": "medium",
+     "answer_outline": "**(a) Sen and famines (20)**\n- FAD view: famine = a fall in food supply (drought, war) per capita; Malthusian.\n- Sen (Poverty and Famines, 1981): famines result from a collapse of **entitlements**, i.e. command over food through production, trade, labour or transfers. Food can be available but unaffordable.\n- Cases: the Bengal famine 1943 (output not much lower; wartime inflation and wage collapse); Ethiopia 1973 (Wollo); Bangladesh 1974. India has had no famine since independence because of democracy, a free press and relief (Maharashtra 1972–73 EGS).\n- Critique: ignores conflict and governance (de Waal), and climate shocks. Today: Sudan and Gaza; India's NFSA, PDS and ONORC. Draw an entitlement-map flow diagram.\n\n**(b) Satellite and new towns (15)**\n- Satellite towns: self-contained towns near a metro that absorb its overspill (Navi Mumbai, Gurugram, Noida, Salt Lake). New towns: planned towns (UK New Towns Act 1946: Stevenage, Harlow; India: Chandigarh, Bhubaneswar, Gandhinagar, Naya Raipur, Amaravati).\n- Howard (1898): 'Garden Cities of To-morrow'; the three magnets; a town of ~32,000 surrounded by a green belt; Letchworth and Welwyn. Influence: green belts, neighbourhood units (Perry), Patrick Geddes in India, Chandigarh's sectors. Draw Howard's diagram.\n- Problems in India: dormitory towns, poor jobs-housing balance.\n\n**(c) Rostow and dependency (15)**\n- Rostow (1960): traditional society → preconditions → take-off → drive to maturity → high mass consumption. A linear path; investment rising to 10% of income.\n- Dependency (Frank: 'development of underdevelopment'; Wallerstein's world-systems; Amin): core–periphery exploitation explains underdevelopment, so stages are not universal.\n- Evidence: the East Asian tigers (partly Rostow); Latin America (dependency). India: mixed (services-led leapfrogging). Conclude with institutional and new economic geography views.",
+     "why": "- **(a)** 'Famine: causes, consequences and remedies' is in the Economic Geography syllabus but has never been asked. Food and nutrition questions come almost every year (2019–2023). Sen is the anchoring thinker.\n- **(b)** Satellite towns are a syllabus line not yet asked; urban planning was asked in 2026 Q8a.\n- **(c)** Rostow was asked in 2024 Q5e (10 marks). Pairing it with dependency theory (Frank, Wallerstein) is the typical second-cycle upgrade to 15 marks.",
+     "related_pyq": [
+      "2023 Q5(b): food and nutrition problems",
+      "2021 Q6(b): accessibility and affordability in food security",
+      "2026 Q8(a): principles of urban planning",
+      "2024 Q5(e): Rostow's model",
+      "2022 Q7(a): climate change and food security"
+     ]
+    }
+   ]
+  }
+ ]
+}
