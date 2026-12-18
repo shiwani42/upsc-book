@@ -218,17 +218,9 @@ def render_question(q, prelims, slug=""):
 
 def render_qb(d):
     prelims = d.get("exam") == "prelims"
-    head = [f'<header class="paper-head"><p class="paper-code">{esc(d.get("code", ""))}</p>',
-            f'<h1>{esc(d.get("paper_title", d.get("title", "")))}</h1>',
-            f'<p class="paper-sub">{esc(d.get("subtitle", ""))}</p>',
-            '<div class="paper-tm">']
-    if d.get("time"):
-        head.append(f'<span>Time Allowed: {esc(d["time"])}</span>')
-    if d.get("max_marks"):
-        head.append(f'<span>Maximum Marks: {esc(str(d["max_marks"]))}</span>')
-    head.append("</div></header>")
+    head = []
     if d.get("instructions"):
-        head.append('<details class="instructions"><summary>Question paper instructions</summary><h2>Question paper specific instructions</h2><p class="lead">Please read each of the following instructions carefully before attempting questions:</p><ul>')
+        head.append(f'<details class="instructions"><summary>Question paper instructions</summary><p class="paper-code">{esc(d.get("code", ""))}</p><h2>Question paper specific instructions</h2><p class="lead">Please read each of the following instructions carefully before attempting questions:</p><ul>')
         head += [f"<li>{md_inline(i)}</li>" for i in d["instructions"]]
         head.append("</ul></details>")
     if prelims:
@@ -334,7 +326,7 @@ def topper_block(aid, label="", level=None, backlinks="", more=False):
         f'<img src="assets/toppers/{esc(f)}" width="{w}" height="{h}" loading="lazy" decoding="async" '
         f'alt="Page {k + 1} of {esc(c.get("name", "the topper"))}\'s handwritten {esc(paper)} answer"></a>'
         for k, (f, w, h) in enumerate(pg))
-    hint = f'<p class="tp-hint">{len(pg)} pages · swipe or scroll sideways · tap a page to open it full size</p>' if len(pg) > 1 else '<p class="tp-hint">Tap the page to open it full size</p>'
+    hint = f'<p class="tp-hint">{len(pg)} pages · swipe or scroll sideways · tap to view and zoom</p>' if len(pg) > 1 else '<p class="tp-hint">Tap to view and zoom</p>'
     notes = ""
     if n:
         bits = []
@@ -358,7 +350,7 @@ def topper_block(aid, label="", level=None, backlinks="", more=False):
         if cnt > 1:
             src += (f'<p class="tp-more"><a href="topper-answers.html#{sid}">{cnt} topper answers on {esc(sname)} '
                     f'({esc(paper)}) →</a></p>')
-    return (f'<section class="tp-ans"><div class="tp-head">{lab}{lvl}'
+    return (f'<section class="tp-ans" data-answer="{esc(aid)}"><div class="tp-head">{lab}{lvl}'
             f'<p class="tp-q"><span class="tp-ql">The topper answered</span>{esc(q)}</p></div>'
             f'<div class="tp-pages">{imgs}</div>{hint}{notes}{src}</section>')
 
@@ -499,13 +491,6 @@ def topper_library():
 
 # ---------- page shell ----------
 
-FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
-         '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500'
-         '&family=Plus+Jakarta+Sans:wght@600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">')
-
-
-
-
 def total_marks(q):
     if q.get("marks"):
         try:
@@ -537,11 +522,21 @@ def render_meta(q, prelims=False, marks=0):
 
 
 def topbar(group=None):
-    nav = "".join(f'<a href="index.html#{g[0]}"{" aria-current=\"true\"" if g[0] == group else ""}>{esc(g[3])}</a>' for g in GROUPS if g[0] != "reference")
+    sections = [("concepts", "Library"), ("qb-prelims", "Prelims"), ("qb-mains", "Mains"),
+                ("trends", "Paper analysis"), ("current", "Current affairs")]
+    nav = "".join(f'<a href="index.html#{key}" data-section="{key}"'
+                  + (' aria-current="page"' if key == (group or "concepts") else '')
+                  + f'>{name}</a>' for key, name in sections)
     return (f'<header class="topbar"><div class="wrap bar">'
-            f'<a class="brand" href="index.html"><span class="mark">27</span><span class="bt">UPSC 2027 Desk<small>Prelims · Mains · Geography optional</small></span></a>'
+            '<a class="brand" href="index.html"><svg width="34" height="32" viewBox="0 0 34 32" aria-hidden="true">'
+            '<path fill="currentColor" d="M1 5l14 5v19L1 24zm32 0L19 10v19l14-5z"/>'
+            '<path fill="#d74926" d="M7 0l10 4 10-4v4L17 8 7 4z"/></svg>UPSC Book</a>'
             f'<div class="tools"><button type="button" class="iconbtn" data-search aria-label="Search (press /)"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="lbl">Search</span></button>'
-            f'<a class="iconbtn" href="saved.html" aria-label="Saved questions"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg><span class="lbl">Saved</span><span class="badge" data-saved-count hidden></span></a></div>'
+            f'<a class="iconbtn" href="saved.html" aria-label="Saved questions"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg><span class="lbl">Saved</span><span class="badge" data-saved-count hidden></span></a>'
+            '<button class="iconbtn theme-switch" type="button" aria-label="Toggle color theme">'
+            '<svg class="ico moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/></svg>'
+            '<svg class="ico sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>'
+            '</button></div>'
             f'<nav class="mainnav" aria-label="Sections">{nav}</nav></div><div class="progress" aria-hidden="true"></div></header>')
 
 
@@ -571,14 +566,44 @@ FOOT = ('<footer class="foot"><div class="wrap"><p>Built from official UPSC pape
         '<p><a href="index.html">All documents</a> · <a href="#top">Back to top</a></p></div></footer>')
 
 
-def shell(title, desc, group, body, toc="", full=True, slug="", kind="doc"):
+def chapter_header(page):
+    slug, group, title = page["slug"], page["group"], page["title"]
+    illustrations = (
+        ("polity|gs2|prelims-gs1", 0), ("international|overview", 1), ("history|mains-gs1", 2),
+        ("geo", 3), ("economy|csat", 4), ("environment", 5), ("science|gs3", 6), ("ethics|gs4", 7)
+    )
+    art = next((i for pattern, i in illustrations if re.search(pattern, slug)), 8)
+    meta = page["eyebrow"][:]
+    if page.get("qb"):
+        _, subject, version = title.split(" · ")
+        title = subject.replace("GS ", "General Studies ")
+        if title == "CSAT":
+            title = "CSAT · Paper II"
+        meta.insert(0, version)
+    elif group == "concepts":
+        title, _, qualifier = title.partition(": ")
+        part = re.search(r"(?:Part |[(])([123])", qualifier)
+        if part:
+            meta.insert(0, "Part " + part.group(1))
+    elif group == "current":
+        title = title.removeprefix("Current Affairs: ")
+    elif group == "trends":
+        title = title.removesuffix(": Patterns & Trends")
+    return (f'<header class="chapter"><div class="wrap chapter-in"><div>{eyebrow(group, meta)}'
+            f'<h1>{esc(title)}</h1><p>{esc(page["desc"])}</p></div>'
+            f'<div aria-hidden="true" class="engraving art-{art}"></div></div></header>')
+
+
+def shell(title, desc, group, body, toc="", full=True, slug="", kind="doc", chapter=""):
     mobile_toc = f'<details class="toc-mobile"><summary>On this page</summary>{toc}</details>' if toc else ""
     aside = f'<aside class="rail" aria-label="On this page"><p class="toc-h">On this page</p>{toc}</aside>' if toc else ""
-    main = (f'<a id="top"></a>{topbar(group)}'
+    main = (f'<a id="top"></a>{topbar(group)}{chapter}'
             f'<div class="wrap layout{" has-toc" if toc else ""}"><main class="doc{" home" if kind == "home" else ""}" data-page="{esc(slug)}" data-kind="{kind}" data-title="{esc(title)}">{mobile_toc}{body}</main>{aside}</div>'
             f'{FOOT}<script src="assets/app.js" defer></script>')
     headbits = (f'<title>{esc(title)}</title><meta name="claude:viewport-fit-sides" content="cover">'
-                f'<meta name="description" content="{esc(desc)}">{FONTS}<link rel="stylesheet" href="assets/style.css">')
+                f'<meta name="description" content="{esc(desc)}">'
+                '<script>try{document.documentElement.dataset.theme=localStorage.getItem("desk:theme")||"light"}catch(e){}</script>'
+                '<link rel="stylesheet" href="assets/style.css">')
     if not full:
         return headbits + main
     return ('<!doctype html><html lang="en"><head><meta charset="utf-8">'
@@ -632,9 +657,51 @@ def read_mins(text):
     return max(1, round(len(re.findall(r"\w+", text)) / 220))
 
 
+def practice_rows(pages):
+    papers = {}
+    extras = []
+    for page in pages:
+        slug = page["slug"]
+        if "-set-" not in slug:
+            extras.append(f'<a class="example" href="{slug}.html">{esc(page["title"])} →</a>')
+            continue
+        key, version = slug.rsplit("-set-", 1)
+        papers.setdefault(key, []).append((page, version.upper()))
+
+    artwork = {"prelims-gs1": 0, "prelims-csat": 4, "mains-essay": 8, "mains-gs1": 2,
+               "mains-gs2": 0, "mains-gs3": 6, "mains-gs4": 7, "geo-p1": 3, "geo-p2": 1}
+    rows = []
+    for key, versions in papers.items():
+        first = versions[0][0]
+        title = first["title"].split(" · ")[1].replace("GS ", "General Studies ")
+        if key == "prelims-csat":
+            title = "CSAT · Paper II"
+        meta = " · ".join(first["chips"][:2])
+        links = "".join(
+            f'<a href="{page["slug"]}.html" data-slug="{page["slug"]}" aria-label="{esc(title)}, Set {version}" title="{esc(page["desc"])}">'
+            f'<span>Set {version}　→</span><span class="it-m"></span></a>' for page, version in versions)
+        rows.append(f'<li><i class="spot spot-{artwork.get(key, 8)}"></i>'
+                    f'<div><h3>{esc(title)}</h3><small>{esc(meta)}</small></div>{links}</li>')
+    return "".join(extras) + '<ul class="items papers">' + "".join(rows) + '</ul>'
+
+
+def reading_rows(group, pages):
+    art = [0, 6, 3] if group == "current" else [1, 0, 4, 2, 0, 6, 7, 8, 3]
+    rows = []
+    for i, page in enumerate(pages):
+        title = page["title"].removeprefix("Current Affairs: ").removesuffix(": Patterns & Trends")
+        duration = " · ".join(page["chips"][:1])
+        rows.append(f'<li><a href="{page["slug"]}.html" data-slug="{page["slug"]}">'
+                    f'<i class="spot spot-{art[i % len(art)]}"></i><span><b>{esc(title)}</b>'
+                    f'<span class="it-d">{esc(page["desc"])}</span></span>'
+                    f'<span class="it-m">{esc(duration)}</span></a></li>')
+    return '<ul class="items readings">' + "".join(rows) + '</ul>'
+
+
 def main():
     os.makedirs(os.path.join(OUT, "assets"), exist_ok=True)
     shutil.copy(os.path.join(ROOT, "tools", "style.css"), os.path.join(OUT, "assets", "style.css"))
+    shutil.copytree(os.path.join(ROOT, "tools", "assets"), os.path.join(OUT, "assets"), dirs_exist_ok=True)
     pages = []
 
     for fn in sorted(os.listdir(DOCS)) if os.path.isdir(DOCS) else []:
@@ -646,6 +713,9 @@ def main():
         group = meta.get("group", "reference")
         md = markdown.Markdown(extensions=["extra", "toc", "admonition", "sane_lists"],
                                extension_configs={"toc": {"toc_depth": "2-3", "permalink": False}})
+        # Some digests use top-level headings for sections below an introduction.
+        if not text.lstrip().startswith("# "):
+            text = re.sub(r"^# ", "## ", text, flags=re.M)
         body_html = flags(md.convert(charts(text)))
         mins = read_mins(re.sub(r"```(heatmap|bars).*?```", "", text, flags=re.S))
         desc = meta.get("description", "")
@@ -694,30 +764,52 @@ def main():
         for i, p in enumerate(items):
             pg = pager(items[i - 1] if i else None, items[i + 1] if i + 1 < len(items) else None)
             if p.get("qb"):
-                body = eyebrow(p["group"], p["eyebrow"]) + f'<div class="qb">{p["body"]}{pg}</div>'
+                body = f'<div class="qb">{p["body"]}{pg}</div>'
             else:
-                body = eyebrow(p["group"], p["eyebrow"]) + p["body"] + FINISH + pg
+                body = re.sub(r'^<h1.*?</h1>(?:<p class="dek">.*?</p>)?', "", p["body"], count=1) + FINISH + pg
             open(os.path.join(OUT, p["slug"] + ".html"), "w", encoding="utf-8").write(
-                shell(p["title"], p["desc"], p["group"], body, p["toc"], slug=p["slug"],
+                shell(p["title"], p["desc"], p["group"], body, p["toc"], slug=p["slug"], chapter=chapter_header(p),
                       kind=("prelims" if p["group"] == "qb-prelims" else "mains") if p.get("qb") else "doc"))
 
-    # index (main page: no doctype skeleton, per artifact contract)
+    # Home page
     cards = []
     for g, label, blurb, _ in GROUPS:
         items = sorted([p for p in pages if p["group"] == g], key=lambda p: (p["order"], p["title"]))
         if not items:
             continue
-        lis = "".join(
+        rows_html = [
             f'<li data-ex="{exams_for(p["slug"])}"><a href="{esc(p["slug"])}.html" data-slug="{esc(p["slug"])}"><span class="it-t">{esc(p["title"])}</span><span class="it-d">{esc(p["desc"])}</span>'
-            f'<span class="it-m">{"".join(f"<span class=pill>{esc(c)}</span>" for c in p["chips"][:2])}</span></a></li>' for p in items)
-        cards.append(f'<section class="grp" id="{g}"><div class="grp-h"><span class="grp-ico">{icon(g)}</span>'
-                     f'<h2>{esc(label)}<span class="cnt">{len(items)}</span><span class="grp-prog" hidden></span></h2><p>{esc(blurb)}</p></div><ul class="items">{lis}</ul></section>')
-    hero = open(os.path.join(ROOT, "tools", "index_hero.html"), encoding="utf-8").read() if os.path.exists(os.path.join(ROOT, "tools", "index_hero.html")) else ""
-    idx = shell("UPSC 2027 Desk", "Predicted question banks, trend analysis and concept guides for UPSC CSE 2027.", None,
-                hero + "".join(cards), full=False, slug="index", kind="home")
-    open(os.path.join(OUT, "index.html"), "w", encoding="utf-8").write(idx)
-    saved = ('<p class="eyebrow"><span>Your revision list</span></p><h1>Saved questions</h1>'
-             '<p class="dek">Questions you saved from any question bank, newest first. They are kept on this device.</p><div id="saved-list"></div>')
+            f'<span class="it-m">{"".join(f"<span class=pill>{esc(c)}</span>" for c in p["chips"][:2])}</span></a></li>' for p in items]
+        if g == "concepts":
+            label = "Subject guides"
+            grouped = {}
+            for page, row in zip(items, rows_html):
+                subject = page["title"].split(":")[0]
+                grouped.setdefault(subject, []).append(row)
+            lis = "".join(
+                f'<details class="subject" name="subject"><summary><i class="spot spot-{i}"></i>'
+                f'<span>{esc(subject)}<small>{len(rows)} {"guides" if len(rows) > 1 else "guide"}</small></span></summary>'
+                f'<ul class="items">{"".join(rows)}</ul></details>'
+                for i, (subject, rows) in enumerate(grouped.items()))
+            content = f'<div class="subjects">{lis}</div>'
+        elif g in ("qb-prelims", "qb-mains"):
+            label = "Predicted papers"
+            content = practice_rows(items)
+        elif g in ("trends", "current"):
+            label = "Past papers · 2016–2026" if g == "trends" else "Subject digests"
+            content = reading_rows(g, items)
+        else:
+            content = f'<p>{esc(blurb)}</p><ul class="items">{"".join(rows_html)}</ul>'
+        cards.append(f'<section class="grp" id="{g}"><h2>{esc(label)}</h2>{content}</section>')
+    with open(os.path.join(ROOT, "tools", "index_hero.html"), encoding="utf-8") as template:
+        template_html = template.read()
+        home = template_html.replace("{{sections}}", "".join(cards))
+    idx = shell("UPSC Book · Civil Services 2027", "Practice papers, trend analysis and subject guides for UPSC CSE 2027.", None,
+                home, slug="index", kind="home")
+    with open(os.path.join(OUT, "index.html"), "w", encoding="utf-8") as output:
+        output.write(idx)
+    saved = template_html.split("</section>", 1)[0].replace("Study library", "Saved questions") + "</section>"
+    saved += '<div id="saved-list"></div>'
     open(os.path.join(OUT, "saved.html"), "w", encoding="utf-8").write(
         shell("Saved questions", "Your revision list.", "saved", saved, slug="saved", kind="saved"))
     shutil.copy(os.path.join(ROOT, "tools", "app.js"), os.path.join(OUT, "assets", "app.js"))
