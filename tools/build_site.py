@@ -594,6 +594,33 @@ def chapter_header(page):
             f'<div aria-hidden="true" class="engraving art-{art}"></div></div></header>')
 
 
+SITE_URL = "https://upsc-2027-desk.vercel.app"
+
+
+def social_meta(title, desc, slug, kind):
+    url = SITE_URL + ("/" if kind == "home" else f"/{slug}.html")
+    image = f"{SITE_URL}/assets/upsc-book-2027.png"
+    alt = "UPSC Book, Civil Services 2027. Two hikers on a Himalayan trail at sunrise."
+    properties = {
+        "og:site_name": "UPSC Book",
+        "og:type": "article" if kind == "doc" else "website",
+        "og:locale": "en_IN",
+        "og:url": url,
+        "og:title": title,
+        "og:description": desc,
+        "og:image": image,
+        "og:image:type": "image/png",
+        "og:image:width": "1200",
+        "og:image:height": "630",
+        "og:image:alt": alt,
+    }
+    twitter = {"card": "summary_large_image", "title": title, "description": desc,
+               "image": image, "image:alt": alt}
+    return (f'<link rel="canonical" href="{esc(url)}">'
+            + "".join(f'<meta property="{k}" content="{esc(v)}">' for k, v in properties.items())
+            + "".join(f'<meta name="twitter:{k}" content="{esc(v)}">' for k, v in twitter.items()))
+
+
 def shell(title, desc, group, body, toc="", full=True, slug="", kind="doc", chapter=""):
     mobile_toc = f'<details class="toc-mobile"><summary>On this page</summary>{toc}</details>' if toc else ""
     aside = f'<aside class="rail" aria-label="On this page"><p class="toc-h">On this page</p>{toc}</aside>' if toc else ""
@@ -601,7 +628,7 @@ def shell(title, desc, group, body, toc="", full=True, slug="", kind="doc", chap
             f'<div class="wrap layout{" has-toc" if toc else ""}"><main class="doc{" home" if kind == "home" else ""}" data-page="{esc(slug)}" data-kind="{kind}" data-title="{esc(title)}">{mobile_toc}{body}</main>{aside}</div>'
             f'{FOOT}<script src="assets/app.js" defer></script>')
     headbits = (f'<title>{esc(title)}</title><meta name="claude:viewport-fit-sides" content="cover">'
-                f'<meta name="description" content="{esc(desc)}">'
+                f'<meta name="description" content="{esc(desc)}">{social_meta(title, desc, slug, kind)}'
                 '<script>try{document.documentElement.dataset.theme=localStorage.getItem("desk:theme")||"light"}catch(e){}</script>'
                 '<link rel="stylesheet" href="assets/style.css">')
     if not full:
